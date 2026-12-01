@@ -21,7 +21,6 @@
 		<tickerType>Normal</tickerType>
 		<techLevel>Medieval</techLevel>
 		<comps>
-			<li Class="CompProperties_Breakdownable"/>
 			<li Class="CompProperties_Forbiddable"/>
 			<li Class="CompProperties_Mannable">
 				<manWorkType>Violent</manWorkType>
