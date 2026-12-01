@@ -81,7 +81,6 @@
 		<size>(1,1)</size>
 		<minifiedDef>MinifiedThing</minifiedDef>
 		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
-		<stealable>false</stealable>
 		<building>
 			<turretGunDef>Mousekin_TurretWeapon_Ballista</turretGunDef>
 			<turretBurstCooldownTime>1</turretBurstCooldownTime>
