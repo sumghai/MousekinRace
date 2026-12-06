@@ -89,6 +89,9 @@
 			<MaxHitPoints>180</MaxHitPoints>
 			<Mass>65</Mass>
 		</statBases>
+		<thingCategories>
+			<li>BuildingsSecurity</li>
+		</thingCategories>
 		<size>(1,1)</size>
 		<minifiedDef>MinifiedThing</minifiedDef>
 		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
