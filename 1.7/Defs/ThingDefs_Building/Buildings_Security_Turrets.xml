@@ -7,9 +7,6 @@
 			<graphicClass>Graphic_Multi</graphicClass>
 		</graphicData>
 		<drawerType>MapMeshAndRealTime</drawerType>
-		<thingCategories>
-			<li>BuildingsSecurity</li>
-		</thingCategories>
 		<altitudeLayer>Building</altitudeLayer> 
 		<stealable>false</stealable>
 		<rotatable>true</rotatable>
@@ -24,6 +21,9 @@
 			<li Class="CompProperties_Forbiddable"/>
 			<li Class="CompProperties_Mannable">
 				<manWorkType>Violent</manWorkType>
+				<planetLayerWhitelist>
+					<li>Surface</li>
+				</planetLayerWhitelist>
 			</li>
 		</comps>
 		<passability>PassThroughOnly</passability>
@@ -47,6 +47,17 @@
 		<placeWorkers>
 			<li>PlaceWorker_PreventInteractionSpotOverlap</li>
 			<li>PlaceWorker_ShowTurretRadius</li>
+			<li>PlaceWorker_TurretTop</li>
+		</placeWorkers>
+	</ThingDef>
+	
+	<ThingDef Name="Mousekin_IndirectFireTurretBase" ParentName="Mousekin_TurretBase" Abstract="true">
+		<building>
+			<ai_combatDangerous Inherit="false" />
+		</building>
+		<placeWorkers Inherit="false">
+			<li>PlaceWorker_PreventInteractionSpotOverlap</li>
+			<li>PlaceWorker_NotUnderRoof</li>
 			<li>PlaceWorker_TurretTop</li>
 		</placeWorkers>
 	</ThingDef>
