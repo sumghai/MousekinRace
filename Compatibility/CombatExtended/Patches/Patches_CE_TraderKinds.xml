@@ -39,6 +39,17 @@
 				</value>
 			</li>
 			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/TraderKindDef[defName="Mousekin_TraderSettlement_Kingdom"]/stockGenerators</xpath>
+				<value>
+					<li Class="StockGenerator_Tag">
+						<tradeTag>CE_TradeTag_Mousekin_Ammo_CatapultStoneChunks</tradeTag>
+						<countRange>200~200</countRange>
+						<price>Cheap</price>
+					</li>
+				</value>
+			</li>
+			
 			<!-- Patch Mousekin Kingdom faction base and Ironmonger caravan traders to specifically also sell Mousekin ballista bolt ammo -->
 
 			<li Class="PatchOperationAdd">

@@ -16,6 +16,15 @@
 				</value>
 			</li>
 			
+			<!-- Allow Catapult Boulder ammo to be purchased from Mousekin traders -->
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[@Name="CatapultShellBase"]/tradeTags</xpath>
+				<value>
+					<li>CE_TradeTag_Mousekin_Ammo_CatapultStoneChunks</li>
+				</value>
+			</li>
+			
 			<!-- Make existing Musket (Lead Ball) projectile compatible with CE -->
 
 			<li Class="PatchOperationAttributeSet">
