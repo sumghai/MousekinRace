@@ -15,7 +15,9 @@
 					defName="Mousekin_TurretBallista"
 				]/comps/li[@Class = "CompProperties_Refuelable"]</xpath>
 			</li>
-		
+			
+			<!-- Mousekin ballista -->
+			
 			<li Class="CombatExtended.PatchOperationMakeGunCECompatible">
 				<defName>Mousekin_TurretWeapon_Ballista</defName>
 				<statBases>
@@ -46,6 +48,75 @@
 					<aiAimMode>AimedShot</aiAimMode>
 					<noSingleShot>false</noSingleShot>
 				</FireModes>
+			</li>
+			
+			<!-- Mousekin onager -->
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="Mousekin_TurretOnager"]/statBases</xpath>
+				<value>
+					<SightsEfficiency>0.5</SightsEfficiency>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="Mousekin_TurretWeapon_Onager"]/comps/li[@Class="CompProperties_ChangeableProjectile"]</xpath>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="Mousekin_TurretWeapon_Onager"]/comps</xpath>
+				<value>
+					<li Class="CombatExtended.CompProperties_Charges">
+						<chargeSpeeds>
+							<li>30</li>
+							<li>50</li>
+							<li>70</li>
+							<li>90</li>
+						</chargeSpeeds>
+					</li>
+					<li Class="CombatExtended.CompProperties_AmmoUser">
+						<magazineSize>1</magazineSize>
+						<reloadTime>12</reloadTime>
+						<ammoSet>AmmoSet_Catapult</ammoSet>
+					</li>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="Mousekin_TurretWeapon_Onager"]/building/fixedStorageSettings/filter/categories/li</xpath>
+				<value>
+					<li>AmmoCatapult</li>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="Mousekin_TurretWeapon_Onager"]/building/defaultStorageSettings/filter/categories/li</xpath>
+				<value>
+					<li>AmmoCatapult</li>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="Mousekin_TurretWeapon_Onager"]/verbs</xpath>
+				<value>
+					<verbs>
+						<li Class="CombatExtended.VerbPropertiesCE">
+							<verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+							<defaultProjectile>Projectile_CatapultBullet_Boulder</defaultProjectile>
+							<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+							<hasStandardCommand>true</hasStandardCommand>
+							<warmupTime>4.0</warmupTime>
+							<minRange>14.9</minRange>
+							<range>199.9</range>
+							<burstShotCount>1</burstShotCount>
+							<soundCast>Bow_Large</soundCast>
+							<muzzleFlashScale>0</muzzleFlashScale>
+							<targetParams>
+								<canTargetLocations>true</canTargetLocations>
+							</targetParams>
+						</li>
+					</verbs>
+				</value>
 			</li>
 		
 		</operations>
