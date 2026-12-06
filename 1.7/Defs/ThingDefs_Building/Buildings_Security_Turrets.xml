@@ -157,5 +157,103 @@
 			</li>
 		</verbs>
 	</ThingDef>
+	
+	<ThingDef ParentName="Mousekin_IndirectFireTurretBase">
+		<defName>Mousekin_TurretOnager</defName>
+		<label>Mousekin onager</label>
+		<description>A manually-operated catapult turret that stores mechanical potential energy in twisted fiber or sinew bundles, using their sudden release to swing a heavy wooden throwing arm and hurl stone chunks at distant targets. Unlike the larger, primarily siege-oriented onagers favored by humans, Mousekin variants are compact enough to be mounted on rotating turntables, allowing them to traverse a wider firing arc. A windlass-cranked reduction gear lets a single Mousekin both tension the throwing mechanism and adjust the turret's aim, making the weapon surprisingly effective as a defensive emplacement despite its relatively modest size.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/Mousekin_TurretBaseMedium</texPath>
+			<drawSize>(4,4)</drawSize>
+			<shadowData>
+				<volume>(2.2, 0.5, 2.2)</volume>
+				<offset>(0, 0, 0)</offset>
+			</shadowData>
+		</graphicData>
+		<uiIconPath>Things/Building/Security/Mousekin_TurretOnager_MenuIcon</uiIconPath>
+		<costList>
+			<WoodLog>200</WoodLog>
+			<Steel>50</Steel>
+			<Mousekin_WoolGiantCavy>100</Mousekin_WoolGiantCavy>
+		</costList>
+		<statBases>
+			<WorkToBuild>24000</WorkToBuild>
+			<MaxHitPoints>250</MaxHitPoints>
+			<Mass>450</Mass>
+		</statBases>
+		<size>(3,3)</size>
+		<interactionCellOffset>(1,0,-2)</interactionCellOffset>
+		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+		<inspectorTabs>
+			<li>ITab_Shells</li>
+		</inspectorTabs>
+		<building>
+			<turretGunDef>Mousekin_TurretWeapon_Onager</turretGunDef>
+			<turretTopDrawSize>3</turretTopDrawSize>
+			<turretBurstCooldownTime>12</turretBurstCooldownTime>
+		</building>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+	</ThingDef>
+	
+	<ThingDef ParentName="BaseWeaponTurret">
+		<defName>Mousekin_TurretWeapon_Onager</defName>
+		<label>Mousekin onager</label>
+		<description>Turret weapon of a Mousekin onager.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/Mousekin_TurretOnager</texPath>
+		</graphicData>
+		<statBases>
+			<AccuracyTouch>0.5</AccuracyTouch>
+			<AccuracyShort>0.65</AccuracyShort>
+			<AccuracyMedium>0.7</AccuracyMedium>
+			<AccuracyLong>0.65</AccuracyLong>
+			<RangedWeapon_Cooldown>1.98</RangedWeapon_Cooldown>
+			<Mass>300</Mass>
+		</statBases>
+		<soundInteract>Bow_Large</soundInteract>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<defaultProjectile>Bullet_Mousekin_StoneChunk</defaultProjectile>
+				<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+				<hasStandardCommand>true</hasStandardCommand>
+				<warmupTime>4.0</warmupTime>
+				<forcedMissRadius>3.9</forcedMissRadius>
+				<requireLineOfSight>false</requireLineOfSight>
+				<isMortar>true</isMortar>
+				<minRange>14.9</minRange>
+				<range>199.9</range>
+				<burstShotCount>1</burstShotCount>
+				<soundCast>Bow_Large</soundCast>
+				<muzzleFlashScale>0</muzzleFlashScale>
+				<consumeFuelPerShot>1</consumeFuelPerShot>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CompProperties_ChangeableProjectile"/>
+		</comps>
+		<building>
+			<fixedStorageSettings>
+				<filter>
+					<categories>
+						<li>StoneChunks</li>
+					</categories>
+				</filter>
+			</fixedStorageSettings>
+			<defaultStorageSettings>
+				<filter>
+					<categories>
+						<li>StoneChunks</li>
+					</categories>
+				</filter>
+			</defaultStorageSettings>
+		</building>
+		<modExtensions>
+			<li Class="MousekinRace.StoneChunkThrower" />
+		</modExtensions>
+	</ThingDef>
 
 </Defs>

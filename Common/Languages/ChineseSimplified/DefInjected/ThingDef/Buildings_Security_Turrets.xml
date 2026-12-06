@@ -25,4 +25,19 @@
 	<!-- EN: Mousekin ballista -->
 	<Mousekin_TurretWeapon_Ballista.verbs.Verb_Shoot.label>白鼠族弩炮</Mousekin_TurretWeapon_Ballista.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin onager -->
+	<Mousekin_TurretOnager.label>白鼠族投石器</Mousekin_TurretOnager.label>
+	
+	<!-- EN: A manually-operated catapult turret that stores mechanical potential energy in twisted fiber or sinew bundles, using their sudden release to swing a heavy wooden throwing arm and hurl stone chunks at distant targets. Unlike the larger, primarily siege-oriented onagers favored by humans, Mousekin variants are compact enough to be mounted on rotating turntables, allowing them to traverse a wider firing arc. A windlass-cranked reduction gear lets a single Mousekin both tension the throwing mechanism and adjust the turret's aim, making the weapon surprisingly effective as a defensive emplacement despite its relatively modest size. -->
+	<Mousekin_TurretOnager.description>一种手动操作的投石炮塔，利用扭绞的纤维或筋腱束储存机械势能，并通过其瞬间释放的能量挥动沉重的木制投掷臂，将石块抛向远处的目标。与人类偏好用于攻城的大型投石机不同，白鼠族的改良型体积较为紧凑，足以安装在旋转底座上，从而拥有更广泛的射击角度。通过绞盘驱动的减速齿轮，单名白鼠族便能同时拉紧投掷机构并调整炮塔的瞄准方向，使这种武器尽管体积相对小巧，仍能成为相当有效的防御据点。</Mousekin_TurretOnager.description>
+	
+	<!-- EN: Mousekin onager -->
+	<Mousekin_TurretWeapon_Onager.label>白鼠族投石器</Mousekin_TurretWeapon_Onager.label>
+	
+	<!-- EN: Turret weapon of a Mousekin onager. -->
+	<Mousekin_TurretWeapon_Onager.description>白鼠族投石器的炮塔武器。</Mousekin_TurretWeapon_Onager.description>
+	
+	<!-- EN: Mousekin onager -->
+	<Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>白鼠族投石器</Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>
+	
 </LanguageData>

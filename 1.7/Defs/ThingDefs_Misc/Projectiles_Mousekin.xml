@@ -37,6 +37,34 @@
 			<soundImpact>BulletImpact_Wood</soundImpact>
 		</projectile>
 	</ThingDef>
+	
+	<!-- Boulder -->
+	
+	<ThingDef ParentName="BaseProjectileNeolithic">
+		<defName>Bullet_Mousekin_StoneChunk</defName>
+		<label>boulder</label>
+		<graphicData>
+			<texPath>Things/Projectile/Mousekin_StoneChunk</texPath>
+			<!-- Randomly cycles through textures to emulate tumbling boulder -->
+			<graphicClass>Graphic_Flicker</graphicClass>
+		</graphicData>
+		<thingClass>Projectile_Explosive</thingClass>
+		<projectile>
+			<damageDef>Blunt</damageDef>
+			<damageAmountBase>25</damageAmountBase>
+			<stoppingPower>1.5</stoppingPower>
+			<armorPenetrationBase>0.15</armorPenetrationBase>
+			<explosionRadius>2.4</explosionRadius>
+			<flyOverhead>true</flyOverhead>
+			<preExplosionSpawnThingDef>Filth_RubbleRock</preExplosionSpawnThingDef>
+			<preExplosionSpawnChance>0.4</preExplosionSpawnChance>
+			<speed>28</speed>
+			<soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+			<soundExplode>MortarBomb_Explode</soundExplode>
+			<soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+			<soundAmbient>MortarRound_Ambient</soundAmbient>
+		</projectile>
+	</ThingDef>
 
 	<!-- Firecracker rockets -->
 

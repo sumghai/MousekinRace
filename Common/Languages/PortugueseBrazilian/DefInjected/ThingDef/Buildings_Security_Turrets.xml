@@ -25,4 +25,19 @@
 	<!-- EN: Mousekin ballista -->
 	<Mousekin_TurretWeapon_Ballista.verbs.Verb_Shoot.label>Balista Mousekin</Mousekin_TurretWeapon_Ballista.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin onager -->
+	<Mousekin_TurretOnager.label>Onagro Mousekin</Mousekin_TurretOnager.label>
+	
+	<!-- EN: A manually-operated catapult turret that stores mechanical potential energy in twisted fiber or sinew bundles, using their sudden release to swing a heavy wooden throwing arm and hurl stone chunks at distant targets. Unlike the larger, primarily siege-oriented onagers favored by humans, Mousekin variants are compact enough to be mounted on rotating turntables, allowing them to traverse a wider firing arc. A windlass-cranked reduction gear lets a single Mousekin both tension the throwing mechanism and adjust the turret's aim, making the weapon surprisingly effective as a defensive emplacement despite its relatively modest size. -->
+	<Mousekin_TurretOnager.description>Uma torre de catapulta operada manualmente que armazena energia potencial mecânica em feixes de fibras ou tendões retorcidos. A liberação repentina dessa energia movimenta um pesado braço lançador de madeira, arremessando fragmentos de pedra contra alvos distantes. Ao contrário dos onagros maiores, preferidos pelos humanos e voltados principalmente para cercos, as variantes Mousekin são compactas o suficiente para serem montadas em plataformas giratórias, permitindo cobrir um arco de disparo mais amplo. Um mecanismo de engrenagens redutoras acionado por uma manivela permite que um único Mousekin tensione o mecanismo de lançamento e ajuste a mira da torre, tornando essa arma surpreendentemente eficaz como posição defensiva, apesar de seu tamanho relativamente modesto.</Mousekin_TurretOnager.description>
+	
+	<!-- EN: Mousekin onager -->
+	<Mousekin_TurretWeapon_Onager.label>Onagro Mousekin</Mousekin_TurretWeapon_Onager.label>
+	
+	<!-- EN: Turret weapon of a Mousekin onager. -->
+	<Mousekin_TurretWeapon_Onager.description>Arma da torre de um Onagro Mousekin.</Mousekin_TurretWeapon_Onager.description>
+	
+	<!-- EN: Mousekin onager -->
+	<Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>Onagro Mousekin</Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>
+	
 </LanguageData>

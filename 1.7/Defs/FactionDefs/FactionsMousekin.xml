@@ -567,6 +567,7 @@
 				<tradePriceFactor>0.75</tradePriceFactor>
 				<factionRestrictedBuildableThingDefs>
 					<li>Mousekin_TurretBallista</li>
+					<li>Mousekin_TurretOnager</li>
 				</factionRestrictedBuildableThingDefs>
 				<factionRestrictedCraftableThingDefs>
 					<li>Mousekin_Ammo_BallistaBolt</li>

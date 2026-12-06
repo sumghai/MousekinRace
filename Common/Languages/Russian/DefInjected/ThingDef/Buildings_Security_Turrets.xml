@@ -25,4 +25,19 @@
 	<!-- EN: Mousekin ballista -->
 	<Mousekin_TurretWeapon_Ballista.verbs.Verb_Shoot.label>Мышкинская баллиста</Mousekin_TurretWeapon_Ballista.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin onager -->
+	<Mousekin_TurretOnager.label>Мышкинский онагр</Mousekin_TurretOnager.label>
+	
+	<!-- EN: A manually-operated catapult turret that stores mechanical potential energy in twisted fiber or sinew bundles, using their sudden release to swing a heavy wooden throwing arm and hurl stone chunks at distant targets. Unlike the larger, primarily siege-oriented onagers favored by humans, Mousekin variants are compact enough to be mounted on rotating turntables, allowing them to traverse a wider firing arc. A windlass-cranked reduction gear lets a single Mousekin both tension the throwing mechanism and adjust the turret's aim, making the weapon surprisingly effective as a defensive emplacement despite its relatively modest size. -->
+	<Mousekin_TurretOnager.description>Ручная катапультная турель, накапливающая механическую потенциальную энергию в скрученных пучках волокон или сухожилий. При резком высвобождении этой энергии тяжёлое деревянное метательное плечо приходит в движение и запускает каменные глыбы по удалённым целям. В отличие от более крупных онагров, предпочитаемых людьми и предназначенных преимущественно для осад, мышкинские варианты достаточно компактны, чтобы устанавливаться на поворотных платформах, обеспечивая более широкий сектор обстрела. Понижающий редуктор с приводом от воротка позволяет одному мышкину одновременно натягивать метательный механизм и регулировать направление турели, благодаря чему это оружие оказывается на удивление эффективным оборонительным сооружением, несмотря на сравнительно скромные размеры.</Mousekin_TurretOnager.description>
+	
+	<!-- EN: Mousekin onager -->
+	<Mousekin_TurretWeapon_Onager.label>Мышкинский онагр</Mousekin_TurretWeapon_Onager.label>
+	
+	<!-- EN: Turret weapon of a Mousekin onager. -->
+	<Mousekin_TurretWeapon_Onager.description>Турельное оружие Мышкинского онагра.</Mousekin_TurretWeapon_Onager.description>
+	
+	<!-- EN: Mousekin onager -->
+	<Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>Мышкинский онагр</Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>
+	
 </LanguageData>
