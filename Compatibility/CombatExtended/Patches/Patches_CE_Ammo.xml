@@ -15,15 +15,15 @@
 					<li>CE_TradeTag_Mousekin_Ammo_MusketBall</li>
 				</value>
 			</li>
-
-			<!-- Make existing Musket (Lead Ball) and Blunderbuss (Shot Pellet) projectiles compatible with CE -->
+			
+			<!-- Make existing Musket (Lead Ball) projectile compatible with CE -->
 
 			<li Class="PatchOperationAttributeSet">
 				<xpath>Defs/ThingDef[defName="Bullet_Mousekin_MusketBall"]</xpath>
 				<attribute>ParentName</attribute>
 				<value>MusketBallBullet</value>
 			</li>
-
+			
 			<li Class="PatchOperationReplace">
 				<xpath>Defs/ThingDef[defName="Bullet_Mousekin_MusketBall"]/projectile</xpath>
 				<value>
@@ -35,6 +35,8 @@
 					</projectile>
 				</value>
 			</li>
+			
+			<!-- Make existing Blunderbuss (Shot Pellet) projectile compatible with CE -->
 			
 			<li Class="PatchOperationAttributeSet">
 				<xpath>Defs/ThingDef[defName="Bullet_Mousekin_BlunderbussPellets"]</xpath>
@@ -56,15 +58,47 @@
 					</projectile>
 				</value>
 			</li>
-
+			
 			<li Class="PatchOperationReplace">
 				<xpath>Defs/ThingDef[defName="Bullet_Mousekin_BlunderbussPellets"]/graphicData/texPath</xpath>
 				<value>
 					<texPath>Things/Projectile/Mousekin_BlunderbussPelletSingle</texPath>
 				</value>
 			</li>
-
-			<!-- Restrict crafting of Firecracker Rocket ammo to players aligned with the Indy Town faction -->
+			
+			<!-- Patch Mousekin ballista bolt ammo item -->
+			
+			<li Class="PatchOperationAttributeAdd">
+				<xpath>Defs/ThingDef[defName="Mousekin_Ammo_BallistaBolt"]</xpath>
+				<attribute>Class</attribute>
+				<value>CombatExtended.AmmoDef</value>
+			</li>
+			
+			<li Class="PatchOperationAttributeSet">
+				<xpath>Defs/ThingDef[defName="Mousekin_Ammo_BallistaBolt"]</xpath>
+				<attribute>ParentName</attribute>
+				<value>AmmoBase</value>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="Mousekin_Ammo_BallistaBolt"]</xpath>
+				<value>
+					<ammoClass>Mousekin_AmmoCategory_BallistaBolt</ammoClass>
+					<tradeTags>
+						<li>CE_AutoEnableTrade</li>
+						<li>CE_TradeTag_Mousekin_Ammo_BallistaBolts</li>
+					</tradeTags>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="Mousekin_Ammo_BallistaBolt"]/statBases</xpath>
+				<value>
+					<Bulk>4</Bulk>
+				</value>
+			</li>
+			
+			<!-- Restrict crafting of Mousekin Firecracker Rocket ammo to players aligned with the Indy Town faction -->
 			
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/FactionDef[defName="Mousekin_FactionIndyTown"]/modExtensions/li[@Class="MousekinRace.AlliableFactionExtension"]/factionRestrictedCraftableThingDefs</xpath>
