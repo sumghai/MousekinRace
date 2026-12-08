@@ -5,7 +5,7 @@
 	<Mousekin_TurretBallista.label>マウスキンバリスタ</Mousekin_TurretBallista.label>
 	
 	<!-- EN: A manually-operated turret that elastically launches multiple large wooden bolts in quick succession at distant targets, using a windlass-cranked wind-up spring mechanism to automatically reload and fire the next shot. These are typically used for point defense of fortification entrances, and can be easily relocated between defensive positions. -->
-	<Mousekin_TurretBallista.description>遠方の目標に向けて、大型の木製ボルトを短時間に連続発射する手動操作式のタレットです。巻き上げ機でゼンマイ式のばね機構を巻き上げることで、次弾の自動装填と発射を行います.主に要塞の入口などの防衛拠点で使用され、防衛陣地間の移設も容易に行えます.</Mousekin_TurretBallista.description>
+	<Mousekin_TurretBallista.description>遠方の目標に向けて、大型の木製ボルトを短時間に連続発射する手動操作式のタレットです.巻き上げ機でゼンマイ式のばね機構を巻き上げることで、次弾の自動装填と発射を行います.主に要塞の入口などの防衛拠点で使用され、防衛陣地間の移設も容易に行えます.</Mousekin_TurretBallista.description>
 	
 	<!-- EN: Ballista bolts -->
 	<Mousekin_TurretBallista.comps.CompRefuelable.fuelGizmoLabel>バリスタボルト</Mousekin_TurretBallista.comps.CompRefuelable.fuelGizmoLabel>
@@ -29,13 +29,13 @@
 	<Mousekin_TurretOnager.label>マウスキンオナガー</Mousekin_TurretOnager.label>
 	
 	<!-- EN: A manually-operated catapult turret that stores mechanical potential energy in twisted fiber or sinew bundles, using their sudden release to swing a heavy wooden throwing arm and hurl stone chunks at distant targets. Unlike the larger, primarily siege-oriented onagers favored by humans, Mousekin variants are compact enough to be mounted on rotating turntables, allowing them to traverse a wider firing arc. A windlass-cranked reduction gear lets a single Mousekin both tension the throwing mechanism and adjust the turret's aim, making the weapon surprisingly effective as a defensive emplacement despite its relatively modest size. -->
-	<Mousekin_TurretOnager.description>手動操作式のカタパルトタレットです。繊維や腱を束ねてねじったものに機械的エネルギーを蓄え、そのエネルギーを一気に解放することで、重い木製の投擲アームを振り下ろし、遠方の目標に石塊を投げつけます。人間が好んで使用する、大型で主に攻城戦を目的としたオナガーとは異なり、マウスキン型は小型化されており、旋回台に搭載することで、より広い射角を確保できます。巻き上げ機で操作する減速歯車により、マウスキン一人で投擲機構の巻き上げとタレットの照準調整を同時に行うことができ、比較的小型ながらも、防衛拠点として驚くほど高い効果を発揮します。</Mousekin_TurretOnager.description>
+	<Mousekin_TurretOnager.description>手動操作式のカタパルトタレットです.繊維や腱を束ねてねじったものに機械的エネルギーを蓄え、そのエネルギーを一気に解放することで、重い木製の投擲アームを振り下ろし、遠方の目標に石塊を投げつけます.人間が好んで使用する、大型で主に攻城戦を目的としたオナガーとは異なり、マウスキン型は小型化されており、旋回台に搭載することで、より広い射角を確保できます.巻き上げ機で操作する減速歯車により、マウスキン一人で投擲機構の巻き上げとタレットの照準調整を同時に行うことができ、比較的小型ながらも、防衛拠点として驚くほど高い効果を発揮します.</Mousekin_TurretOnager.description>
 	
 	<!-- EN: Mousekin onager -->
 	<Mousekin_TurretWeapon_Onager.label>マウスキンオナガー</Mousekin_TurretWeapon_Onager.label>
 	
 	<!-- EN: Turret weapon of a Mousekin onager. -->
-	<Mousekin_TurretWeapon_Onager.description>マウスキンオナガーの砲塔兵器。</Mousekin_TurretWeapon_Onager.description>
+	<Mousekin_TurretWeapon_Onager.description>マウスキンオナガーの砲塔兵器.</Mousekin_TurretWeapon_Onager.description>
 	
 	<!-- EN: Mousekin onager -->
 	<Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>マウスキンオナガー</Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>
