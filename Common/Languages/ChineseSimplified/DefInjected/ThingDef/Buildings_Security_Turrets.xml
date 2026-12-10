@@ -40,4 +40,19 @@
 	<!-- EN: Mousekin onager -->
 	<Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>白鼠族扭力投石机</Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin trebuchet -->
+	<Mousekin_TurretTrebuchet.label>白鼠族配重式投石机</Mousekin_TurretTrebuchet.label>
+	
+	<!-- EN: A manually-operated catapult turret that stores mechanical potential energy in a heavy counterweight, using its descent to swing a heavy wooden throwing arm and hurl stone chunks at distant targets. Unlike the larger, primarily siege-oriented trebuchets favored by humans, Mousekin variants are compact enough to be mounted on rotating turntables, allowing them to traverse a wider firing arc. A windlass-cranked reduction gear lets a single Mousekin both hoist the counterweight and adjust the turret's aim, making the weapon surprisingly effective as a defensive emplacement despite its relatively modest size. Its counterweight-driven mechanism also gives it much greater range than the onager. -->
+	<Mousekin_TurretTrebuchet.description>一种手动操作的投石炮塔，利用沉重的配重块储存机械势能，并通过配重块下降时释放的能量挥动沉重的木制投掷臂，将石块抛向远处的目标。与人类偏好用于攻城的大型投石机不同，白鼠族的改良型体积较为紧凑，足以安装在旋转底座上，从而拥有更广泛的射击角度。通过绞盘驱动的减速齿轮，单名白鼠族便能同时升起配重块并调整炮塔的瞄准方向，使这种武器尽管体积相对小巧，仍能成为相当有效的防御据点。其配重驱动的机构也使其射程远胜于扭力投石机。</Mousekin_TurretTrebuchet.description>
+	
+	<!-- EN: Mousekin trebuchet -->
+	<Mousekin_TurretWeapon_Trebuchet.label>白鼠族配重式投石机</Mousekin_TurretWeapon_Trebuchet.label>
+	
+	<!-- EN: Turret weapon of a Mousekin trebuchet. -->
+	<Mousekin_TurretWeapon_Trebuchet.description>白鼠族配重式投石机的炮塔武器。</Mousekin_TurretWeapon_Trebuchet.description>
+	
+	<!-- EN: Mousekin trebuchet -->
+	<Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>白鼠族配重式投石机</Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>
+	
 </LanguageData>

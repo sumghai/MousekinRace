@@ -40,4 +40,19 @@
 	<!-- EN: Mousekin onager -->
 	<Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>マウスキンオナガー</Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin trebuchet -->
+	<Mousekin_TurretTrebuchet.label>マウスキントレビュシェット</Mousekin_TurretTrebuchet.label>
+	
+	<!-- EN: A manually-operated catapult turret that stores mechanical potential energy in a heavy counterweight, using its descent to swing a heavy wooden throwing arm and hurl stone chunks at distant targets. Unlike the larger, primarily siege-oriented trebuchets favored by humans, Mousekin variants are compact enough to be mounted on rotating turntables, allowing them to traverse a wider firing arc. A windlass-cranked reduction gear lets a single Mousekin both hoist the counterweight and adjust the turret's aim, making the weapon surprisingly effective as a defensive emplacement despite its relatively modest size. Its counterweight-driven mechanism also gives it much greater range than the onager. -->
+	<Mousekin_TurretTrebuchet.description>手動操作式のカタパルトタレットです.重いカウンターウェイトに機械的エネルギーを蓄え、その下降によって生じる力で重い木製の投擲アームを振り下ろし、遠方の目標に石塊を投げつけます.人間が好んで使用する、大型で主に攻城戦を目的としたトレビュシェットとは異なり、マウスキン型は小型化されており、旋回台に搭載することで、より広い射角を確保できます.巻き上げ機で操作する減速歯車により、マウスキン一人でカウンターウェイトの巻き上げとタレットの照準調整を同時に行うことができ、比較的小型ながらも、防衛拠点として驚くほど高い効果を発揮します.また、カウンターウェイトを利用した機構により、射程はオナガーを大きく上回ります.</Mousekin_TurretTrebuchet.description>
+	
+	<!-- EN: Mousekin trebuchet -->
+	<Mousekin_TurretWeapon_Trebuchet.label>マウスキントレビュシェット</Mousekin_TurretWeapon_Trebuchet.label>
+	
+	<!-- EN: Turret weapon of a Mousekin trebuchet. -->
+	<Mousekin_TurretWeapon_Trebuchet.description>マウスキントレビュシェットの砲塔兵器.</Mousekin_TurretWeapon_Trebuchet.description>
+	
+	<!-- EN: Mousekin trebuchet -->
+	<Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>マウスキントレビュシェット</Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>
+	
 </LanguageData>

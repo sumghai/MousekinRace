@@ -40,4 +40,19 @@
 	<!-- EN: Mousekin onager -->
 	<Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>Onagro Mousekin</Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin trebuchet -->
+	<Mousekin_TurretTrebuchet.label>Trebuchete Mousekin</Mousekin_TurretTrebuchet.label>
+	
+	<!-- EN: A manually-operated catapult turret that stores mechanical potential energy in a heavy counterweight, using its descent to swing a heavy wooden throwing arm and hurl stone chunks at distant targets. Unlike the larger, primarily siege-oriented trebuchets favored by humans, Mousekin variants are compact enough to be mounted on rotating turntables, allowing them to traverse a wider firing arc. A windlass-cranked reduction gear lets a single Mousekin both hoist the counterweight and adjust the turret's aim, making the weapon surprisingly effective as a defensive emplacement despite its relatively modest size. Its counterweight-driven mechanism also gives it much greater range than the onager. -->
+	<Mousekin_TurretTrebuchet.description>Uma torre de catapulta operada manualmente que armazena energia potencial mecânica em um pesado contrapeso. Sua descida libera essa energia, movimentando um pesado braço lançador de madeira que arremessa fragmentos de pedra contra alvos distantes. Ao contrário dos trabucos maiores, preferidos pelos humanos e voltados principalmente para cercos, as variantes Mousekin são compactas o suficiente para serem montadas em plataformas giratórias, permitindo cobrir um arco de disparo mais amplo. Um mecanismo de engrenagens redutoras acionado por uma manivela permite que um único Mousekin eleve o contrapeso e ajuste a mira da torre, tornando essa arma surpreendentemente eficaz como posição defensiva, apesar de seu tamanho relativamente modesto. Seu mecanismo acionado por contrapeso também proporciona um alcance muito maior que o do onagro.</Mousekin_TurretTrebuchet.description>
+	
+	<!-- EN: Mousekin trebuchet -->
+	<Mousekin_TurretWeapon_Trebuchet.label>Trebuchete Mousekin</Mousekin_TurretWeapon_Trebuchet.label>
+	
+	<!-- EN: Turret weapon of a Mousekin trebuchet. -->
+	<Mousekin_TurretWeapon_Trebuchet.description>Arma da torre de um trabuco Mousekin.</Mousekin_TurretWeapon_Trebuchet.description>
+	
+	<!-- EN: Mousekin trebuchet -->
+	<Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>Trebuchete Mousekin</Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>
+	
 </LanguageData>

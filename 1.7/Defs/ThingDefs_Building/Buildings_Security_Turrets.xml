@@ -255,5 +255,98 @@
 			<li Class="MousekinRace.StoneChunkThrower" />
 		</modExtensions>
 	</ThingDef>
+	
+	<ThingDef ParentName="Mousekin_IndirectFireTurretBase">
+		<defName>Mousekin_TurretTrebuchet</defName>
+		<label>Mousekin trebuchet</label>
+		<description>A manually-operated catapult turret that stores mechanical potential energy in a heavy counterweight, using its descent to swing a heavy wooden throwing arm and hurl stone chunks at distant targets. Unlike the larger, primarily siege-oriented trebuchets favored by humans, Mousekin variants are compact enough to be mounted on rotating turntables, allowing them to traverse a wider firing arc. A windlass-cranked reduction gear lets a single Mousekin both hoist the counterweight and adjust the turret's aim, making the weapon surprisingly effective as a defensive emplacement despite its relatively modest size. Its counterweight-driven mechanism also gives it much greater range than the onager.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/Mousekin_TurretBaseLarge</texPath>
+			<drawSize>(6,6)</drawSize>
+		</graphicData>
+		<uiIconPath>Things/Building/Security/Mousekin_TurretTrebuchet_MenuIcon</uiIconPath>
+		<costList>
+			<WoodLog>500</WoodLog>
+			<Steel>100</Steel>
+		</costList>
+		<statBases>
+			<WorkToBuild>48000</WorkToBuild>
+			<MaxHitPoints>400</MaxHitPoints>
+			<Mass>800</Mass>
+		</statBases>
+		<size>(5,5)</size>
+		<interactionCellOffset>(2,0,-3)</interactionCellOffset>
+		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+		<inspectorTabs>
+			<li>ITab_Shells</li>
+		</inspectorTabs>
+		<building>
+			<turretGunDef>Mousekin_TurretWeapon_Trebuchet</turretGunDef>
+			<turretTopDrawSize>6</turretTopDrawSize>
+			<turretBurstCooldownTime>25</turretBurstCooldownTime>
+		</building>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+	</ThingDef>
+	
+	<ThingDef ParentName="BaseWeaponTurret">
+		<defName>Mousekin_TurretWeapon_Trebuchet</defName>
+		<label>Mousekin trebuchet</label>
+		<description>Turret weapon of a Mousekin trebuchet.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/Mousekin_TurretTrebuchet</texPath>
+		</graphicData>
+		<statBases>
+			<AccuracyTouch>0.5</AccuracyTouch>
+			<AccuracyShort>0.65</AccuracyShort>
+			<AccuracyMedium>0.7</AccuracyMedium>
+			<AccuracyLong>0.65</AccuracyLong>
+			<RangedWeapon_Cooldown>3.5</RangedWeapon_Cooldown>
+			<Mass>650</Mass>
+		</statBases>
+		<soundInteract>Bow_Large</soundInteract>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<defaultProjectile>Bullet_Mousekin_StoneChunk</defaultProjectile>
+				<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+				<hasStandardCommand>true</hasStandardCommand>
+				<warmupTime>4.0</warmupTime>
+				<forcedMissRadius>6.5</forcedMissRadius>
+				<requireLineOfSight>false</requireLineOfSight>
+				<isMortar>true</isMortar>
+				<minRange>19.9</minRange>
+				<range>500</range>
+				<burstShotCount>1</burstShotCount>
+				<soundCast>Bow_Large</soundCast>
+				<muzzleFlashScale>0</muzzleFlashScale>
+				<consumeFuelPerShot>1</consumeFuelPerShot>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CompProperties_ChangeableProjectile"/>
+		</comps>
+		<building>
+			<fixedStorageSettings>
+				<filter>
+					<categories>
+						<li>StoneChunks</li>
+					</categories>
+				</filter>
+			</fixedStorageSettings>
+			<defaultStorageSettings>
+				<filter>
+					<categories>
+						<li>StoneChunks</li>
+					</categories>
+				</filter>
+			</defaultStorageSettings>
+		</building>
+		<modExtensions>
+			<li Class="MousekinRace.StoneChunkThrower" />
+		</modExtensions>
+	</ThingDef>
 
 </Defs>

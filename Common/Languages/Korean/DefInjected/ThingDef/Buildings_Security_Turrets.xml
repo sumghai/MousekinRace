@@ -40,4 +40,19 @@
 	<!-- EN: Mousekin onager -->
 	<Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>마우스킨 투석기</Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin trebuchet -->
+	<Mousekin_TurretTrebuchet.label>마우스킨 트레뷰셋</Mousekin_TurretTrebuchet.label>
+	
+	<!-- EN: A manually-operated catapult turret that stores mechanical potential energy in a heavy counterweight, using its descent to swing a heavy wooden throwing arm and hurl stone chunks at distant targets. Unlike the larger, primarily siege-oriented trebuchets favored by humans, Mousekin variants are compact enough to be mounted on rotating turntables, allowing them to traverse a wider firing arc. A windlass-cranked reduction gear lets a single Mousekin both hoist the counterweight and adjust the turret's aim, making the weapon surprisingly effective as a defensive emplacement despite its relatively modest size. Its counterweight-driven mechanism also gives it much greater range than the onager. -->
+	<Mousekin_TurretTrebuchet.description>수동으로 조작하는 투석기 포탑으로, 무거운 평형추에 기계적 위치 에너지를 저장한 뒤 평형추가 하강하면서 발생하는 힘으로 무거운 나무 투척 팔을 휘둘러 원거리의 목표물에 돌덩이를 날려 보냅니다. 인간이 주로 공성전에 사용하는 대형 트레뷰셋과 달리, 마우스킨 개량형은 크기가 작아 회전 받침대에 장착할 수 있으며, 이를 통해 더 넓은 사격 범위를 확보합니다. 윈들러스(권양기)로 작동하는 감속 기어 덕분에 마우스킨 한 명이 평형추를 들어 올리는 동시에 포탑의 조준 방향까지 조절할 수 있어, 비교적 작은 크기에도 불구하고 방어 거점으로서 놀라울 만큼 뛰어난 성능을 발휘합니다. 또한 평형추를 이용한 구조 덕분에 사거리가 오나거보다 훨씬 깁니다.</Mousekin_TurretTrebuchet.description>
+	
+	<!-- EN: Mousekin trebuchet -->
+	<Mousekin_TurretWeapon_Trebuchet.label>마우스킨 트레뷰셋</Mousekin_TurretWeapon_Trebuchet.label>
+	
+	<!-- EN: Turret weapon of a Mousekin trebuchet. -->
+	<Mousekin_TurretWeapon_Trebuchet.description>마우스킨 트레뷰셋의 포탑 무기.</Mousekin_TurretWeapon_Trebuchet.description>
+	
+	<!-- EN: Mousekin trebuchet -->
+	<Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>마우스킨 트레뷰셋</Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>
+	
 </LanguageData>

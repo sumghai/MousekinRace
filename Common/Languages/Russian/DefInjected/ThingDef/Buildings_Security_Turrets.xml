@@ -40,4 +40,19 @@
 	<!-- EN: Mousekin onager -->
 	<Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>Мышкинский онагр</Mousekin_TurretWeapon_Onager.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin trebuchet -->
+	<Mousekin_TurretTrebuchet.label>Мышкинский требушет</Mousekin_TurretTrebuchet.label>
+	
+	<!-- EN: A manually-operated catapult turret that stores mechanical potential energy in a heavy counterweight, using its descent to swing a heavy wooden throwing arm and hurl stone chunks at distant targets. Unlike the larger, primarily siege-oriented trebuchets favored by humans, Mousekin variants are compact enough to be mounted on rotating turntables, allowing them to traverse a wider firing arc. A windlass-cranked reduction gear lets a single Mousekin both hoist the counterweight and adjust the turret's aim, making the weapon surprisingly effective as a defensive emplacement despite its relatively modest size. Its counterweight-driven mechanism also gives it much greater range than the onager. -->
+	<Mousekin_TurretTrebuchet.description>Ручная катапультная турель, накапливающая механическую потенциальную энергию в тяжёлом противовесе. При опускании противовеса высвобождается накопленная энергия, приводящая в движение тяжёлое деревянное метательное плечо, которое запускает каменные глыбы по удалённым целям. В отличие от более крупных требушетов, предпочитаемых людьми и предназначенных преимущественно для осад, мышкинские варианты достаточно компактны, чтобы устанавливаться на поворотных платформах, обеспечивая более широкий сектор обстрела. Понижающий редуктор с приводом от воротка позволяет одному мышкину одновременно поднимать противовес и регулировать направление турели, благодаря чему это оружие оказывается на удивление эффективным оборонительным сооружением, несмотря на сравнительно скромные размеры. Механизм с противовесом также обеспечивает значительно большую дальность стрельбы по сравнению с онагром.</Mousekin_TurretTrebuchet.description>
+	
+	<!-- EN: Mousekin trebuchet -->
+	<Mousekin_TurretWeapon_Trebuchet.label>Мышкинский требушет</Mousekin_TurretWeapon_Trebuchet.label>
+	
+	<!-- EN: Turret weapon of a Mousekin trebuchet. -->
+	<Mousekin_TurretWeapon_Trebuchet.description>Турельное орудие Мышкинского требушета.</Mousekin_TurretWeapon_Trebuchet.description>
+	
+	<!-- EN: Mousekin trebuchet -->
+	<Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>Мышкинский требушет</Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>
+	
 </LanguageData>
