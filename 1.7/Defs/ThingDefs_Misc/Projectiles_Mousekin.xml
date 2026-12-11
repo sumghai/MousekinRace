@@ -96,6 +96,10 @@
 	<ThingDef ParentName="BaseBullet">
 		<defName>Bullet_Mousekin_MusketBall</defName>
 		<label>lead ball</label>
+		<graphicData>
+			<texPath>Things/Projectile/Mousekin_MusketBall</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
 		<projectile>
 			<damageDef>Bullet</damageDef>
 			<damageAmountBase>18</damageAmountBase>
@@ -103,10 +107,6 @@
 			<armorPenetrationBase>0.4</armorPenetrationBase>
 			<speed>56</speed>
 		</projectile>
-		<graphicData>
-			<texPath>Things/Projectile/Mousekin_MusketBall</texPath>
-			<graphicClass>Graphic_Single</graphicClass>
-		</graphicData>
 	</ThingDef>
 	
 	<!-- Shot Pellets -->

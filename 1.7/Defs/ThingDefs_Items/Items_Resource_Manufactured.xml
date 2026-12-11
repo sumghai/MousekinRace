@@ -141,8 +141,7 @@
 		</comps>
 	</ThingDef>
 	
-	<!-- Mousekin Ballista Bolt -->
-	
+	<!-- Mousekin ballista bolt -->
 	<ThingDef ParentName="ResourceBase">
 		<defName>Mousekin_Ammo_BallistaBolt</defName>
 		<label>Mousekin ballista bolt</label>
@@ -161,6 +160,7 @@
 			<Flammability>1.0</Flammability>
 			<DeteriorationRate>2</DeteriorationRate>
 		</statBases>
+		<projectileWhenLoaded>Bolt_Mousekin_TurretWeapon_Ballista</projectileWhenLoaded>
 		<thingCategories>
 			<li>Manufactured</li>
 		</thingCategories>
