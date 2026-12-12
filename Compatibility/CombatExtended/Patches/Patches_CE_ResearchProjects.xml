@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	<Operation Class="PatchOperationSequence">
+		<operations>
+		
+			<li Class="PatchOperationConditional">
+				<xpath>Defs/ResearchProjectDef[
+					defName="CE_Gunpowder" or
+					defName="Mousekin_ResearchGunpowder"
+				]/modExtensions</xpath>
+				<nomatch Class="PatchOperationAdd">
+					<xpath>Defs/ResearchProjectDef[
+						defName="CE_Gunpowder" or
+						defName="Mousekin_ResearchGunpowder"
+					]</xpath>
+					<value>
+						<modExtensions />
+					</value>
+				</nomatch>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ResearchProjectDef[defName="CE_Gunpowder"]/modExtensions</xpath>
+				<value>
+					<li Class="MousekinRace.EquivalentResearchExtension">
+						<linkedResearch>Mousekin_ResearchGunpowder</linkedResearch>
+					</li>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ResearchProjectDef[defName="Mousekin_ResearchGunpowder"]/modExtensions</xpath>
+				<value>
+					<li Class="MousekinRace.EquivalentResearchExtension">
+						<linkedResearch>CE_Gunpowder</linkedResearch>
+					</li>
+				</value>
+			</li>
+		
+		</operations>
+	</Operation>
+</Patch>

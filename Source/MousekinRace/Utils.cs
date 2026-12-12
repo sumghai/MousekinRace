@@ -175,5 +175,23 @@ namespace MousekinRace
                 Messages.Message("MousekinRace_MessageIdeoPreceptRegen_MustLoadSavegame".Translate(), MessageTypeDefOf.RejectInput, false);
             }
         }
+
+        // Automatically complete research projects associated with the current project (via a mod extension)
+        public static void CompleteEquivalentResearch(ResearchProjectDef proj)
+        {
+            EquivalentResearchExtension equivalentResearchExtension = proj.GetModExtension<EquivalentResearchExtension>();
+
+            if (equivalentResearchExtension?.linkedResearch == null)
+            {
+                return;
+            }
+
+            if (equivalentResearchExtension.linkedResearch.IsFinished)
+            {
+                return;
+            }
+
+            Find.ResearchManager.FinishProject(equivalentResearchExtension.linkedResearch, doCompletionLetter: false);
+        }
     }
 }
