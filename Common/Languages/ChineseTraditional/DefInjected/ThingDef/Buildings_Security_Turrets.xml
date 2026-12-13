@@ -55,4 +55,19 @@
 	<!-- EN: Mousekin trebuchet -->
 	<Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>白鼠族配重式投石機</Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin swivel gun -->
+	<Mousekin_TurretSwivelGun.label>白鼠族迴旋炮</Mousekin_TurretSwivelGun.label>
+	
+	<!-- EN: A small muzzle-loaded cast-iron cannon mounted on a swiveling stand, firing grapeshot at distant targets. These are typically used for point defense of fortification entrances, and can be easily relocated between defensive positions. Once fired, it must be reloaded before it can fire again. -->
+	<Mousekin_TurretSwivelGun.description>一門小型前裝式鑄鐵炮，安裝在可旋轉的炮架上，能向遠處的目標發射葡萄彈。這類火炮通常用於防守城防工事的入口，也能輕易移動至其他防禦位置。每次發射後，都必須重新裝填才能再次開火。</Mousekin_TurretSwivelGun.description>
+	
+	<!-- EN: Mousekin swivel gun -->
+	<Mousekin_TurretWeapon_SwivelGun.label>白鼠族迴旋炮</Mousekin_TurretWeapon_SwivelGun.label>
+	
+	<!-- EN: Turret weapon of a Mousekin swivel gun. -->
+	<Mousekin_TurretWeapon_SwivelGun.description>白鼠族迴旋炮的砲塔武器。</Mousekin_TurretWeapon_SwivelGun.description>
+	
+	<!-- EN: Mousekin swivel gun -->
+	<Mousekin_TurretWeapon_SwivelGun.verbs.Verb_Shoot.label>白鼠族迴旋炮</Mousekin_TurretWeapon_SwivelGun.verbs.Verb_Shoot.label>
+	
 </LanguageData>

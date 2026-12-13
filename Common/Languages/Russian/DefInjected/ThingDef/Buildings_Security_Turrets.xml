@@ -55,4 +55,19 @@
 	<!-- EN: Mousekin trebuchet -->
 	<Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>Мышкинский требушет</Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin swivel gun -->
+	<Mousekin_TurretSwivelGun.label>Мышкинская вертлюжная пушка</Mousekin_TurretSwivelGun.label>
+	
+	<!-- EN: A small muzzle-loaded cast-iron cannon mounted on a swiveling stand, firing grapeshot at distant targets. These are typically used for point defense of fortification entrances, and can be easily relocated between defensive positions. Once fired, it must be reloaded before it can fire again. -->
+	<Mousekin_TurretSwivelGun.description>Небольшая дульнозарядная пушка из чугуна, установленная на поворотном лафете и стреляющая картечью по удалённым целям. Такие орудия обычно используются для непосредственной обороны входов в укрепления и могут легко перемещаться между оборонительными позициями. После каждого выстрела пушку необходимо перезарядить, прежде чем стрелять снова.</Mousekin_TurretSwivelGun.description>
+	
+	<!-- EN: Mousekin swivel gun -->
+	<Mousekin_TurretWeapon_SwivelGun.label>Мышкинская вертлюжная пушка</Mousekin_TurretWeapon_SwivelGun.label>
+	
+	<!-- EN: Turret weapon of a Mousekin swivel gun. -->
+	<Mousekin_TurretWeapon_SwivelGun.description>Турельное орудие мышкинской вертлюжной пушки.</Mousekin_TurretWeapon_SwivelGun.description>
+	
+	<!-- EN: Mousekin swivel gun -->
+	<Mousekin_TurretWeapon_SwivelGun.verbs.Verb_Shoot.label>Мышкинская вертлюжная пушка</Mousekin_TurretWeapon_SwivelGun.verbs.Verb_Shoot.label>
+	
 </LanguageData>

@@ -294,4 +294,83 @@
 		</products>
 	</RecipeDef>
 	
+	<RecipeDef Name="MousekinMakeGrapeshotBase" Abstract="True">
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Smith</soundWorking>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Cloth</li>
+				<li>Steel</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<workSkill>Crafting</workSkill>
+		<skillRequirements>
+			<Crafting>3</Crafting>
+		</skillRequirements>
+		<recipeUsers>
+			<li>Mousekin_WorkbenchSmithy</li>
+		</recipeUsers>
+		<researchPrerequisite>Mousekin_ResearchGunpowder</researchPrerequisite>
+	</RecipeDef>
+	
+	<RecipeDef ParentName="MousekinMakeGrapeshotBase">
+		<defName>Mousekin_Make_GrapeshotBulkSmall</defName>
+		<label>Make Mousekin grapeshot x25</label>
+		<description>Make a small batch of grapeshot.</description>
+		<jobString>Making Mousekin grapeshot.</jobString>
+		<workAmount>600</workAmount>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Cloth</li>
+					</thingDefs>
+				</filter>
+				<count>3</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>13</count>
+			</li>
+		</ingredients>
+		<products>
+			<Mousekin_Ammo_Grapeshot>25</Mousekin_Ammo_Grapeshot>
+		</products>
+	</RecipeDef>
+	
+	<RecipeDef ParentName="MousekinMakeGrapeshotBase">
+		<defName>Mousekin_Make_GrapeshotBulkLarge</defName>
+		<label>Make Mousekin grapeshot x100</label>
+		<description>Make a large batch of grapeshot.</description>
+		<jobString>Making Mousekin grapeshot.</jobString>
+		<workAmount>2400</workAmount>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Cloth</li>
+					</thingDefs>
+				</filter>
+				<count>12</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>52</count>
+			</li>
+		</ingredients>
+		<products>
+			<Mousekin_Ammo_Grapeshot>100</Mousekin_Ammo_Grapeshot>
+		</products>
+	</RecipeDef>
+	
 </Defs>

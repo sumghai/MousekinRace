@@ -73,5 +73,23 @@
 	
 	<!-- EN: Making Mousekin ballista bolts. -->
 	<Mousekin_Make_BallistaBoltBulkLarge.jobString>Создание Мышкинский болт для баллисты</Mousekin_Make_BallistaBoltBulkLarge.jobString>
+	
+	<!-- EN: Make Mousekin grapeshot x25 -->
+	<Mousekin_Make_GrapeshotBulkSmall.label>Создать 25 Мышкинский картечь</Mousekin_Make_GrapeshotBulkSmall.label>
+	
+	<!-- EN: Make a small batch of grapeshot. -->
+	<Mousekin_Make_GrapeshotBulkSmall.description>Сделайте небольшую партию Мышкинский картечь.</Mousekin_Make_GrapeshotBulkSmall.description>
+	
+	<!-- EN: Making Mousekin grapeshot. -->
+	<Mousekin_Make_GrapeshotBulkSmall.jobString>Создание Мышкинский картечь</Mousekin_Make_GrapeshotBulkSmall.jobString>
+	
+	<!-- EN: Make Mousekin grapeshot x100 -->
+	<Mousekin_Make_GrapeshotBulkLarge.label>Создать 100 Мышкинский картечь</Mousekin_Make_GrapeshotBulkLarge.label>
+	
+	<!-- EN: Make a large batch of grapeshot. -->
+	<Mousekin_Make_GrapeshotBulkLarge.description>Сделайте большую партию Мышкинский картечь.</Mousekin_Make_GrapeshotBulkLarge.description>
+	
+	<!-- EN: Making Mousekin grapeshot. -->
+	<Mousekin_Make_GrapeshotBulkLarge.jobString>Создание Мышкинский картечь</Mousekin_Make_GrapeshotBulkLarge.jobString>
 
 </LanguageData>

@@ -55,4 +55,19 @@
 	<!-- EN: Mousekin trebuchet -->
 	<Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>Trebuchete Mousekin</Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin swivel gun -->
+	<Mousekin_TurretSwivelGun.label>Canhão giratório Mousekin</Mousekin_TurretSwivelGun.label>
+	
+	<!-- EN: A small muzzle-loaded cast-iron cannon mounted on a swiveling stand, firing grapeshot at distant targets. These are typically used for point defense of fortification entrances, and can be easily relocated between defensive positions. Once fired, it must be reloaded before it can fire again. -->
+	<Mousekin_TurretSwivelGun.description>Um pequeno canhão de ferro fundido, carregado pela boca e montado em uma base giratória, que dispara metralha contra alvos distantes. Essas peças de artilharia são geralmente usadas para defender entradas de fortificações e podem ser facilmente deslocadas entre posições defensivas. Após cada disparo, é necessário recarregá-las antes de atirar novamente.</Mousekin_TurretSwivelGun.description>
+	
+	<!-- EN: Mousekin swivel gun -->
+	<Mousekin_TurretWeapon_SwivelGun.label>Canhão giratório Mousekin</Mousekin_TurretWeapon_SwivelGun.label>
+	
+	<!-- EN: Turret weapon of a Mousekin swivel gun. -->
+	<Mousekin_TurretWeapon_SwivelGun.description>Arma da torre de um canhão giratório Mousekin.</Mousekin_TurretWeapon_SwivelGun.description>
+	
+	<!-- EN: Mousekin swivel gun -->
+	<Mousekin_TurretWeapon_SwivelGun.verbs.Verb_Shoot.label>Canhão giratório Mousekin</Mousekin_TurretWeapon_SwivelGun.verbs.Verb_Shoot.label>
+	
 </LanguageData>

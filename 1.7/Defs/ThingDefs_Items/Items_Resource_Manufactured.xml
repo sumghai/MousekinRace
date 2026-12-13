@@ -165,5 +165,30 @@
 			<li>Manufactured</li>
 		</thingCategories>
 	</ThingDef>
+	
+	<!-- Mousekin grapeshot -->
+	<ThingDef ParentName="ResourceBase">
+		<defName>Mousekin_Ammo_Grapeshot</defName>
+		<label>Mousekin grapeshot</label>
+		<description>Small-caliber round shots packed tightly in a canvas bag, crafted by Mousekin paws.</description>
+		<graphicData>
+			<texPath>Things/Items/Ammo/Mousekin_Grapeshot</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<soundInteract>Metal_Drop</soundInteract>
+		<soundDrop>Standard_Drop</soundDrop>
+		<stackLimit>25</stackLimit>
+		<healthAffectsPrice>false</healthAffectsPrice>
+		<statBases>
+			<MarketValue>20</MarketValue>
+			<Mass>0.5</Mass>
+			<Flammability>0.2</Flammability>
+			<DeteriorationRate>1</DeteriorationRate>
+		</statBases>
+		<projectileWhenLoaded>Bullet_Mousekin_Grapeshot</projectileWhenLoaded>
+		<thingCategories>
+			<li>Manufactured</li>
+		</thingCategories>
+	</ThingDef>
 
 </Defs>

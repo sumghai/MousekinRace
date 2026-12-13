@@ -55,4 +55,19 @@
 	<!-- EN: Mousekin trebuchet -->
 	<Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>マウスキントレビュシェット</Mousekin_TurretWeapon_Trebuchet.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin swivel gun -->
+	<Mousekin_TurretSwivelGun.label>マウスキン旋回砲</Mousekin_TurretSwivelGun.label>
+	
+	<!-- EN: A small muzzle-loaded cast-iron cannon mounted on a swiveling stand, firing grapeshot at distant targets. These are typically used for point defense of fortification entrances, and can be easily relocated between defensive positions. Once fired, it must be reloaded before it can fire again. -->
+	<Mousekin_TurretSwivelGun.description>旋回式の砲架に搭載された小型の前装式鋳鉄砲で、遠距離の目標にぶどう弾を発射します.この種の火砲は通常、城塞の出入口を防衛するために使用され、防御陣地間で容易に移動させることができます.発射後は、再び発射する前に装填し直す必要があります.</Mousekin_TurretSwivelGun.description>
+	
+	<!-- EN: Mousekin swivel gun -->
+	<Mousekin_TurretWeapon_SwivelGun.label>マウスキン旋回砲</Mousekin_TurretWeapon_SwivelGun.label>
+	
+	<!-- EN: Turret weapon of a Mousekin swivel gun. -->
+	<Mousekin_TurretWeapon_SwivelGun.description>	マウスキン旋回砲の砲塔兵器.</Mousekin_TurretWeapon_SwivelGun.description>
+	
+	<!-- EN: Mousekin swivel gun -->
+	<Mousekin_TurretWeapon_SwivelGun.verbs.Verb_Shoot.label>マウスキン旋回砲</Mousekin_TurretWeapon_SwivelGun.verbs.Verb_Shoot.label>
+	
 </LanguageData>

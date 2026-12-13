@@ -91,6 +91,30 @@
 		</projectile>
 	</ThingDef>
 
+	<!-- Grapeshot -->
+	
+	<ThingDef ParentName="BaseBullet">
+		<defName>Bullet_Mousekin_Grapeshot</defName>
+		<label>grapeshot</label>		
+		<graphicData>
+			<texPath>Things/Projectile/Mousekin_BlunderbussPellets</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+			<drawSize>1.4</drawSize>
+		</graphicData>
+		<thingClass>Projectile_Explosive</thingClass>
+		<projectile>
+			<damageDef>Bullet</damageDef>
+			<damageAmountBase>45</damageAmountBase>
+			<stoppingPower>6</stoppingPower>
+			<armorPenetrationBase>0.2</armorPenetrationBase>
+			<speed>77</speed>
+			<soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+			<soundExplode>Grain_Drop</soundExplode>
+			<soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+			<soundAmbient>MortarRound_Ambient</soundAmbient>
+		</projectile>
+	</ThingDef>
+	
 	<!-- Lead Ball -->
 
 	<ThingDef ParentName="BaseBullet">

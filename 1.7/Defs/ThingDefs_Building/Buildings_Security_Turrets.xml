@@ -63,7 +63,7 @@
 	</ThingDef>
 	
 	<ThingDef Name="Mousekin_GunpowderTurretBase" ParentName="Mousekin_TurretBase" Abstract="true">
-		<researchPrerequisites>
+		<researchPrerequisites Inherit="false">
 			<li>Mousekin_ResearchGunpowder</li>
 		</researchPrerequisites>
 	</ThingDef>
@@ -347,6 +347,100 @@
 		<modExtensions>
 			<li Class="MousekinRace.StoneChunkThrower" />
 		</modExtensions>
+	</ThingDef>
+	
+	<!-- Independent Town Faction-Exclusive Turrets -->
+	
+	<ThingDef ParentName="Mousekin_GunpowderTurretBase">
+		<defName>Mousekin_TurretSwivelGun</defName>
+		<label>Mousekin swivel gun</label>
+		<description>A small muzzle-loaded cast-iron cannon mounted on a swiveling stand, firing grapeshot at distant targets. These are typically used for point defense of fortification entrances, and can be easily relocated between defensive positions. Once fired, it must be reloaded before it can fire again.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/Mousekin_TurretBaseSmall</texPath>
+		</graphicData>
+		<uiIconPath>Things/Building/Security/Mousekin_TurretSwivelGun_MenuIcon</uiIconPath>		
+		<uiIconScale>1.5</uiIconScale>
+		<costList>
+			<WoodLog>20</WoodLog>
+			<Steel>100</Steel>
+		</costList>
+		<statBases>
+			<WorkToBuild>3600</WorkToBuild>
+			<MaxHitPoints>200</MaxHitPoints>
+			<Mass>70</Mass>
+		</statBases>
+		<thingCategories>
+			<li>BuildingsSecurity</li>
+		</thingCategories>
+		<size>(1,1)</size>
+		<minifiedDef>MinifiedThing</minifiedDef>
+		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
+		<stealable>false</stealable>
+		<inspectorTabs>
+			<li>ITab_Shells</li>
+		</inspectorTabs>
+		<building>
+			<turretGunDef>Mousekin_TurretWeapon_SwivelGun</turretGunDef>
+			<turretBurstCooldownTime>8</turretBurstCooldownTime>
+		</building>
+		<constructionSkillPrerequisite>4</constructionSkillPrerequisite>
+	</ThingDef>
+	
+	<ThingDef ParentName="BaseWeaponTurret">
+		<defName>Mousekin_TurretWeapon_SwivelGun</defName>
+		<label>Mousekin swivel gun</label>
+		<description>Turret weapon of a Mousekin swivel gun.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/Mousekin_TurretSwivelGun</texPath>
+			<drawSize>(2,2)</drawSize>
+		</graphicData>
+		<statBases>
+			<AccuracyTouch>0.9</AccuracyTouch>
+			<AccuracyShort>0.85</AccuracyShort>
+			<AccuracyMedium>0.70</AccuracyMedium>
+			<AccuracyLong>0.65</AccuracyLong>
+			<RangedWeapon_Cooldown>8</RangedWeapon_Cooldown>
+			<Mass>45</Mass>
+		</statBases>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<defaultProjectile>Bullet_Mousekin_Grapeshot</defaultProjectile>
+				<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+				<hasStandardCommand>true</hasStandardCommand>
+				<warmupTime>8</warmupTime>
+				<forcedMissRadius>0.1</forcedMissRadius>
+				<minRange>1.9</minRange>
+				<range>35</range>
+				<burstShotCount>1</burstShotCount>
+				<soundCast>Mousekin_Blunderbuss_Fire</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>16</muzzleFlashScale>
+				<consumeFuelPerShot>1</consumeFuelPerShot>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CompProperties_ChangeableProjectile"/>
+		</comps>
+		<building>
+			<fixedStorageSettings>
+				<filter>
+					<thingDefs>
+						<li>Mousekin_Ammo_Grapeshot</li>
+					</thingDefs>
+				</filter>
+			</fixedStorageSettings>
+			<defaultStorageSettings>
+				<filter>
+					<thingDefs>
+						<li>Mousekin_Ammo_Grapeshot</li>
+					</thingDefs>
+				</filter>
+			</defaultStorageSettings>
+		</building>
 	</ThingDef>
 
 </Defs>
