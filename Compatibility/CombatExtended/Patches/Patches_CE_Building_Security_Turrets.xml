@@ -2,7 +2,9 @@
 <Patch>
 	<Operation Class="PatchOperationSequence">
 		<operations>
-						
+			
+			<!-- Common/Shared -->
+			
 			<li Class="PatchOperationReplace">
 				<xpath>Defs/ThingDef[@Name="Mousekin_TurretBase"]/thingClass</xpath>
 				<value>
@@ -14,6 +16,14 @@
 				<xpath>Defs/ThingDef[
 					defName="Mousekin_TurretBallista"
 				]/comps/li[@Class = "CompProperties_Refuelable"]</xpath>
+			</li>
+			
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[
+					defName="Mousekin_TurretWeapon_Onager" or
+					defName="Mousekin_TurretWeapon_Trebuchet" or
+					defName="Mousekin_TurretWeapon_SwivelGun"
+				]/comps/li[@Class="CompProperties_ChangeableProjectile"]</xpath>
 			</li>
 			
 			<!-- Mousekin ballista -->
@@ -60,13 +70,6 @@
 				<value>
 					<SightsEfficiency>0.5</SightsEfficiency>
 				</value>
-			</li>
-			
-			<li Class="PatchOperationRemove">
-				<xpath>Defs/ThingDef[
-					defName="Mousekin_TurretWeapon_Onager" or
-					defName="Mousekin_TurretWeapon_Trebuchet"
-				]/comps/li[@Class="CompProperties_ChangeableProjectile"]</xpath>
 			</li>
 			
 			<li Class="PatchOperationAdd">
@@ -171,6 +174,56 @@
 						</li>
 					</verbs>
 				</value>
+			</li>
+		
+			<!-- Mousekin swivel gun -->
+						
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[
+					defName="Mousekin_TurretSwivelGun"
+				]/inspectorTabs/li[text()="ITab_Shells"]</xpath>
+			</li>
+			
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[
+					defName="Mousekin_TurretWeapon_SwivelGun"
+				]/building/fixedStorageSettings</xpath>
+			</li>
+			
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[
+					defName="Mousekin_TurretWeapon_SwivelGun"
+				]/building/defaultStorageSettings</xpath>
+			</li>
+			
+			<li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+				<defName>Mousekin_TurretWeapon_SwivelGun</defName>
+				<statBases>
+					<RangedWeapon_Cooldown>2.71</RangedWeapon_Cooldown>
+					<SightsEfficiency>1.00</SightsEfficiency>
+					<ShotSpread>0.3</ShotSpread>
+					<SwayFactor>1.34</SwayFactor>
+					<Bulk>20</Bulk>
+				</statBases>
+				<Properties>
+					<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+					<hasStandardCommand>true</hasStandardCommand>
+					<defaultProjectile>Bullet_MiniCannonBall_Grape</defaultProjectile>
+					<warmupTime>4.5</warmupTime>
+					<range>86</range>
+					<soundCast>Mousekin_Blunderbuss_Fire</soundCast>
+					<soundCastTail>GunTail_Heavy</soundCastTail>
+					<muzzleFlashScale>16</muzzleFlashScale>
+					<recoilPattern>Mounted</recoilPattern>
+				</Properties>
+				<AmmoUser>
+					<magazineSize>1</magazineSize>
+					<reloadTime>8.5</reloadTime>
+					<ammoSet>AmmoSet_MiniCannonBall</ammoSet>
+				</AmmoUser>
+				<FireModes>
+					<aiAimMode>AimedShot</aiAimMode>
+				</FireModes>
 			</li>
 		
 		</operations>
