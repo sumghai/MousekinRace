@@ -75,7 +75,7 @@
 		<label>Mousekin ballista</label>
 		<description>A manually-operated turret that elastically launches multiple large wooden bolts in quick succession at distant targets, using a windlass-cranked wind-up spring mechanism to automatically reload and fire the next shot. These are typically used for point defense of fortification entrances, and can be easily relocated between defensive positions.</description>
 		<graphicData>
-			<texPath>Things/Building/Security/Mousekin_TurretBaseSmall</texPath>
+			<texPath>Things/Building/Security/Mousekin_TurretBasePortable</texPath>
 		</graphicData>
 		<uiIconPath>Things/Building/Security/Mousekin_TurretBallista_MenuIcon</uiIconPath>
 		<uiIconScale>1.5</uiIconScale>
@@ -356,7 +356,7 @@
 		<label>Mousekin swivel gun</label>
 		<description>A small muzzle-loaded cast-iron cannon mounted on a swiveling stand, firing grapeshot at distant targets. These are typically used for point defense of fortification entrances, and can be easily relocated between defensive positions. Once fired, it must be reloaded before it can fire again.</description>
 		<graphicData>
-			<texPath>Things/Building/Security/Mousekin_TurretBaseSmall</texPath>
+			<texPath>Things/Building/Security/Mousekin_TurretBasePortable</texPath>
 		</graphicData>
 		<uiIconPath>Things/Building/Security/Mousekin_TurretSwivelGun_MenuIcon</uiIconPath>		
 		<uiIconScale>1.5</uiIconScale>
