@@ -222,7 +222,7 @@
 				<requireLineOfSight>false</requireLineOfSight>
 				<isMortar>true</isMortar>
 				<minRange>14.9</minRange>
-				<range>199.9</range>
+				<range>75</range>
 				<burstShotCount>1</burstShotCount>
 				<soundCast>Bow_Large</soundCast>
 				<muzzleFlashScale>0</muzzleFlashScale>
