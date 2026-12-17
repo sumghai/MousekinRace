@@ -100,6 +100,7 @@
 		<projectile>
 			<damageDef>Mousekin_GunpowderExplosion</damageDef>
 			<explosionRadius>2.4</explosionRadius>
+			<flyOverhead>true</flyOverhead>
 			<preExplosionSpawnThingDef>Mousekin_Filth_Gunpowder</preExplosionSpawnThingDef>
 			<preExplosionSpawnChance>0.33</preExplosionSpawnChance>
 			<ai_IsIncendiary>true</ai_IsIncendiary>
