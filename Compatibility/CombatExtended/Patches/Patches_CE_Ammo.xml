@@ -16,7 +16,17 @@
 				</value>
 			</li>
 			
-			<!-- Allow Mini Cannon ammo to be crafted at Mousekin Smithies and purchased from Mousekin traders -->
+			<!-- Allow Cannon and Mini Cannon ammo to be crafted at Mousekin Smithies and purchased from Mousekin traders -->
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[
+					@Name="CannonBallBase"
+				]/tradeTags</xpath>
+				<value>
+					<li>CE_AutoEnableCrafting_Mousekin_WorkbenchSmithy</li>
+					<li>CE_TradeTag_Mousekin_Ammo_Cannon</li>
+				</value>
+			</li>
 			
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/ThingDef[
@@ -35,6 +45,23 @@
 				<value>
 					<li>CE_TradeTag_Mousekin_Ammo_CatapultStoneChunks</li>
 				</value>
+			</li>
+			
+			<!-- Remove Mousekin cannonball ammo and associated crafting recipes (superseded by CE standard Mini Cannon ammo) -->
+			
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="Mousekin_Ammo_Cannonball"]</xpath>
+			</li>
+			
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/FactionDef[defName="Mousekin_FactionIndyTown"]/modExtensions/li[@Class="MousekinRace.AlliableFactionExtension"]/factionRestrictedCraftableThingDefs/li[text()="Mousekin_Ammo_Cannonball"]</xpath>
+			</li>
+			
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/RecipeDef[
+					defName="Mousekin_Make_CannonballBulkSmall" or
+					defName="Mousekin_Make_CannonballBulkLarge"
+				]</xpath>
 			</li>
 			
 			<!-- Remove Mousekin grapeshot ammo and associated crafting recipes (superseded by CE standard Mini Cannon ammo) -->

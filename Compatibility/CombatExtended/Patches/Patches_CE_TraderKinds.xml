@@ -72,13 +72,18 @@
 				</value>
 			</li>
 
-			<!-- Patch Mousekin Indy Town faction base and Ironmonger caravan traders to specifically also sell Mini Cannon and Firecracker Rocket ammo -->
+			<!-- Patch Mousekin Indy Town faction base and Ironmonger caravan traders to specifically also sell Cannon, Mini Cannon and Firecracker Rocket ammo -->
 
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/TraderKindDef[defName="Mousekin_TraderSettlement_IndyTown"]/stockGenerators</xpath>
 				<value>
 					<li Class="StockGenerator_Tag">
 						<tradeTag>CE_TradeTag_Mousekin_Ammo_FirecrackerRockets</tradeTag>
+						<countRange>300~300</countRange>
+					</li>
+					
+					<li Class="StockGenerator_Tag">
+						<tradeTag>CE_TradeTag_Mousekin_Ammo_Cannon</tradeTag>
 						<countRange>300~300</countRange>
 					</li>
 					
@@ -94,6 +99,11 @@
 				<value>
 					<li Class="StockGenerator_Tag">
 						<tradeTag>CE_TradeTag_Mousekin_Ammo_FirecrackerRockets</tradeTag>
+						<countRange>75~75</countRange>
+					</li>
+					
+					<li Class="StockGenerator_Tag">
+						<tradeTag>CE_TradeTag_Mousekin_Ammo_Cannon</tradeTag>
 						<countRange>75~75</countRange>
 					</li>
 					

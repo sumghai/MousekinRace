@@ -22,7 +22,8 @@
 				<xpath>Defs/ThingDef[
 					defName="Mousekin_TurretWeapon_Onager" or
 					defName="Mousekin_TurretWeapon_Trebuchet" or
-					defName="Mousekin_TurretWeapon_SwivelGun"
+					defName="Mousekin_TurretWeapon_SwivelGun" or
+					defName="Mousekin_TurretWeapon_Cannon"
 				]/comps/li[@Class="CompProperties_ChangeableProjectile"]</xpath>
 			</li>
 			
@@ -176,23 +177,26 @@
 				</value>
 			</li>
 		
-			<!-- Mousekin swivel gun -->
+			<!-- Mousekin cannon / Mousekin swivel gun -->
 						
 			<li Class="PatchOperationRemove">
 				<xpath>Defs/ThingDef[
-					defName="Mousekin_TurretSwivelGun"
+					defName="Mousekin_TurretSwivelGun" or
+					defName="Mousekin_TurretCannon"
 				]/inspectorTabs/li[text()="ITab_Shells"]</xpath>
 			</li>
 			
 			<li Class="PatchOperationRemove">
 				<xpath>Defs/ThingDef[
-					defName="Mousekin_TurretWeapon_SwivelGun"
+					defName="Mousekin_TurretWeapon_SwivelGun" or
+					defName="Mousekin_TurretWeapon_Cannon"
 				]/building/fixedStorageSettings</xpath>
 			</li>
 			
 			<li Class="PatchOperationRemove">
 				<xpath>Defs/ThingDef[
-					defName="Mousekin_TurretWeapon_SwivelGun"
+					defName="Mousekin_TurretWeapon_SwivelGun" or
+					defName="Mousekin_TurretWeapon_Cannon"
 				]/building/defaultStorageSettings</xpath>
 			</li>
 			
@@ -224,6 +228,41 @@
 				</AmmoUser>
 				<FireModes>
 					<aiAimMode>AimedShot</aiAimMode>
+					<noSnapshot>true</noSnapshot>
+					<noSingleShot>false</noSingleShot>
+				</FireModes>
+			</li>
+			
+			<li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+				<defName>Mousekin_TurretWeapon_Cannon</defName>
+				<statBases>
+					<RangedWeapon_Cooldown>2.71</RangedWeapon_Cooldown>
+					<SightsEfficiency>1.00</SightsEfficiency>
+					<ShotSpread>0.4</ShotSpread>
+					<SwayFactor>1</SwayFactor>
+					<Bulk>40</Bulk>
+				</statBases>
+				<Properties>
+					<verbClass>CombatExtended.Verb_ShootCE</verbClass>
+					<hasStandardCommand>true</hasStandardCommand>
+					<defaultProjectile>Bullet_CannonBall_Round</defaultProjectile>
+					<warmupTime>4.5</warmupTime>
+					<minRange>5</minRange>
+					<range>117.9</range>
+					<soundCast>MortarBomb_Explode</soundCast>
+					<soundCastTail>GunTail_Heavy</soundCastTail>
+					<muzzleFlashScale>20</muzzleFlashScale>
+					<recoilPattern>Mounted</recoilPattern>
+				</Properties>
+				<AmmoUser>
+					<magazineSize>1</magazineSize>
+					<reloadTime>8.5</reloadTime>
+					<ammoSet>AmmoSet_CannonBall</ammoSet>
+				</AmmoUser>
+				<FireModes>
+					<aiAimMode>AimedShot</aiAimMode>
+					<noSnapshot>true</noSnapshot>
+					<noSingleShot>false</noSingleShot>
 				</FireModes>
 			</li>
 		
