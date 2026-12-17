@@ -39,6 +39,7 @@
 		<constructionSkillPrerequisite>8</constructionSkillPrerequisite>
 		<building>
 			<ai_combatDangerous>true</ai_combatDangerous>
+			<playTargetAcquiredSound>false</playTargetAcquiredSound>
 			<destroySound>BuildingDestroyed_Wood_Big</destroySound>
 		</building>
 		<researchPrerequisites>
