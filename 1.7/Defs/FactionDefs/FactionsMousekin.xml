@@ -845,9 +845,11 @@
 				</quittingPawnsWithTraits>
 				<tradePriceFactor>0.8</tradePriceFactor>
 				<factionRestrictedBuildableThingDefs>
+					<li>Mousekin_TurretCannon</li>
 					<li>Mousekin_TurretSwivelGun</li>
 				</factionRestrictedBuildableThingDefs>
 				<factionRestrictedCraftableThingDefs>
+					<li>Mousekin_Ammo_Cannonball</li>
 					<li>Mousekin_Ammo_Grapeshot</li>
 					<li>Mousekin_DrinkRootBeer</li>
 					<li>Mousekin_HatWoodsman</li>

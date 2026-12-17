@@ -70,4 +70,19 @@
 	<!-- EN: Mousekin swivel gun -->
 	<Mousekin_TurretWeapon_SwivelGun.verbs.Verb_Shoot.label>白鼠族回旋炮</Mousekin_TurretWeapon_SwivelGun.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin cannon -->
+	<Mousekin_TurretCannon.label>白鼠族加农炮</Mousekin_TurretCannon.label>
+	
+	<!-- EN: A large muzzle-loaded cast-iron cannon mounted on a rotating turntable, firing heavy iron cannonballs at distant targets. These are typically built into defensive emplacements, and used to break up large enemy formations. Once fired, it must be reloaded before it can fire again. -->
+	<Mousekin_TurretCannon.description>一门大型前装式铸铁炮，安装在可旋转的炮台上，能向远处的目标发射沉重的铁制炮弹。这类火炮通常建造于防御工事内，用于打散大规模的敌军阵形。每次发射后，都必须重新装填才能再次开火。</Mousekin_TurretCannon.description>
+	
+	<!-- EN: Mousekin cannon -->
+	<Mousekin_TurretWeapon_Cannon.label>白鼠族加农炮</Mousekin_TurretWeapon_Cannon.label>
+	
+	<!-- EN: Turret weapon of a Mousekin cannon. -->
+	<Mousekin_TurretWeapon_Cannon.description>白鼠族加农炮的炮塔武器。</Mousekin_TurretWeapon_Cannon.description>
+	
+	<!-- EN: Mousekin cannon -->
+	<Mousekin_TurretWeapon_Cannon.verbs.Verb_Shoot.label>白鼠族加农炮</Mousekin_TurretWeapon_Cannon.verbs.Verb_Shoot.label>
+	
 </LanguageData>

@@ -373,4 +373,66 @@
 		</products>
 	</RecipeDef>
 	
+	<RecipeDef Name="MousekinMakeCannonballBase" Abstract="True">
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Smith</soundWorking>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Steel</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<workSkill>Crafting</workSkill>
+		<skillRequirements>
+			<Crafting>3</Crafting>
+		</skillRequirements>
+		<recipeUsers>
+			<li>Mousekin_WorkbenchSmithy</li>
+		</recipeUsers>
+		<researchPrerequisite>Mousekin_ResearchGunpowder</researchPrerequisite>
+	</RecipeDef>
+	
+	<RecipeDef ParentName="MousekinMakeCannonballBase">
+		<defName>Mousekin_Make_CannonballBulkSmall</defName>
+		<label>Make Mousekin cannonball x25</label>
+		<description>Make a small batch of cannonballs.</description>
+		<jobString>Making Mousekin cannonballs.</jobString>
+		<workAmount>1200</workAmount>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>50</count>
+			</li>
+		</ingredients>
+		<products>
+			<Mousekin_Ammo_Cannonball>25</Mousekin_Ammo_Cannonball>
+		</products>
+	</RecipeDef>
+	
+	<RecipeDef ParentName="MousekinMakeCannonballBase">
+		<defName>Mousekin_Make_CannonballBulkLarge</defName>
+		<label>Make Mousekin cannonball x100</label>
+		<description>Make a large batch of cannonballs.</description>
+		<jobString>Making Mousekin cannonballs.</jobString>
+		<workAmount>4800</workAmount>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>200</count>
+			</li>
+		</ingredients>
+		<products>
+			<Mousekin_Ammo_Cannonball>100</Mousekin_Ammo_Cannonball>
+		</products>
+	</RecipeDef>
+	
 </Defs>

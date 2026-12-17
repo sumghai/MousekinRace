@@ -91,5 +91,23 @@
 	
 	<!-- EN: Making Mousekin grapeshot. -->
 	<Mousekin_Make_GrapeshotBulkLarge.jobString>Создание Мышкинский картечь</Mousekin_Make_GrapeshotBulkLarge.jobString>
+	
+	<!-- EN: Make Mousekin cannonball x25 -->
+	<Mousekin_Make_CannonballBulkSmall.label>Создать 25 Мышкинский пушечное ядро</Mousekin_Make_CannonballBulkSmall.label>
+	
+	<!-- EN: Make a small batch of cannonballs. -->
+	<Mousekin_Make_CannonballBulkSmall.description>Сделайте небольшую партию Мышкинский пушечное ядро.</Mousekin_Make_CannonballBulkSmall.description>
+	
+	<!-- EN: Making Mousekin cannonballs. -->
+	<Mousekin_Make_CannonballBulkSmall.jobString>Создание Мышкинский пушечное ядро</Mousekin_Make_CannonballBulkSmall.jobString>
+	
+	<!-- EN: Make Mousekin cannonball x100 -->
+	<Mousekin_Make_CannonballBulkLarge.label>Создать 100 Мышкинский пушечное ядро</Mousekin_Make_CannonballBulkLarge.label>
+	
+	<!-- EN: Make a large batch of cannonballs. -->
+	<Mousekin_Make_CannonballBulkLarge.description>Сделайте большую партию Мышкинский пушечное ядро.</Mousekin_Make_CannonballBulkLarge.description>
+	
+	<!-- EN: Making Mousekin cannonballs. -->
+	<Mousekin_Make_CannonballBulkLarge.jobString>Создание Мышкинский пушечное ядро</Mousekin_Make_CannonballBulkLarge.jobString>
 
 </LanguageData>

@@ -91,4 +91,22 @@
 	<!-- EN: Making Mousekin grapeshot. -->
 	<Mousekin_Make_GrapeshotBulkLarge.jobString>マウスキンぶどう弾を作成中</Mousekin_Make_GrapeshotBulkLarge.jobString>
 	
+	<!-- EN: Make Mousekin cannonball x25 -->
+	<Mousekin_Make_CannonballBulkSmall.label>マウスキン砲弾を作成する x25</Mousekin_Make_CannonballBulkSmall.label>
+	
+	<!-- EN: Make a small batch of cannonballs. -->
+	<Mousekin_Make_CannonballBulkSmall.description>少量のマウスキン砲弾を作成します.</Mousekin_Make_CannonballBulkSmall.description>
+	
+	<!-- EN: Making Mousekin cannonballs. -->
+	<Mousekin_Make_CannonballBulkSmall.jobString>マウスキン砲弾を作成中</Mousekin_Make_CannonballBulkSmall.jobString>
+	
+	<!-- EN: Make Mousekin cannonball x100 -->
+	<Mousekin_Make_CannonballBulkLarge.label>マウスキン砲弾を作成する x100</Mousekin_Make_CannonballBulkLarge.label>
+	
+	<!-- EN: Make a large batch of cannonballs. -->
+	<Mousekin_Make_CannonballBulkLarge.description>大量のマウスキン砲弾を作成します.</Mousekin_Make_CannonballBulkLarge.description>
+	
+	<!-- EN: Making Mousekin cannonballs. -->
+	<Mousekin_Make_CannonballBulkLarge.jobString>マウスキン砲弾を作成中</Mousekin_Make_CannonballBulkLarge.jobString>
+	
 </LanguageData>

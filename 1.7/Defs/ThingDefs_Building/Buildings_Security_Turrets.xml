@@ -442,5 +442,93 @@
 			</defaultStorageSettings>
 		</building>
 	</ThingDef>
+	
+	<ThingDef ParentName="Mousekin_GunpowderTurretBase">
+		<defName>Mousekin_TurretCannon</defName>
+		<label>Mousekin cannon</label>
+		<description>A large muzzle-loaded cast-iron cannon mounted on a rotating turntable, firing heavy iron cannonballs at distant targets. These are typically built into defensive emplacements, and used to break up large enemy formations. Once fired, it must be reloaded before it can fire again.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/Mousekin_TurretBaseSmall</texPath>
+			<drawSize>(2,2)</drawSize>
+		</graphicData>
+		<uiIconPath>Things/Building/Security/Mousekin_TurretCannon_MenuIcon</uiIconPath>
+		<costList>
+			<WoodLog>50</WoodLog>
+			<Steel>200</Steel>
+		</costList>
+		<statBases>
+			<WorkToBuild>18000</WorkToBuild>
+			<MaxHitPoints>250</MaxHitPoints>
+			<Mass>300</Mass>
+		</statBases>
+		<size>(1,1)</size>
+		<interactionCellOffset>(0,0,-1)</interactionCellOffset>
+		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+		<inspectorTabs>
+			<li>ITab_Shells</li>
+		</inspectorTabs>
+		<building>
+			<turretGunDef>Mousekin_TurretWeapon_Cannon</turretGunDef>
+			<turretBurstCooldownTime>8</turretBurstCooldownTime>
+		</building>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+	</ThingDef>
+	
+	<ThingDef ParentName="BaseWeaponTurret">
+		<defName>Mousekin_TurretWeapon_Cannon</defName>
+		<label>Mousekin cannon</label>
+		<description>Turret weapon of a Mousekin cannon.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/Mousekin_TurretCannon</texPath>
+			<drawSize>(2,2)</drawSize>
+		</graphicData>
+		<statBases>
+			<AccuracyTouch>0.9</AccuracyTouch>
+			<AccuracyShort>0.85</AccuracyShort>
+			<AccuracyMedium>0.70</AccuracyMedium>
+			<AccuracyLong>0.65</AccuracyLong>
+			<RangedWeapon_Cooldown>8</RangedWeapon_Cooldown>
+			<Mass>250</Mass>
+		</statBases>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<defaultProjectile>Bullet_Mousekin_Cannonball</defaultProjectile>
+				<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+				<hasStandardCommand>true</hasStandardCommand>
+				<warmupTime>8</warmupTime>
+				<forcedMissRadius>0.1</forcedMissRadius>
+				<minRange>5</minRange>
+				<range>100</range>
+				<burstShotCount>1</burstShotCount>
+				<soundCast>MortarBomb_Explode</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<muzzleFlashScale>20</muzzleFlashScale>
+				<consumeFuelPerShot>1</consumeFuelPerShot>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
+		<comps>
+			<li Class="CompProperties_ChangeableProjectile"/>
+		</comps>
+		<building>
+			<fixedStorageSettings>
+				<filter>
+					<thingDefs>
+						<li>Mousekin_Ammo_Cannonball</li>
+					</thingDefs>
+				</filter>
+			</fixedStorageSettings>
+			<defaultStorageSettings>
+				<filter>
+					<thingDefs>
+						<li>Mousekin_Ammo_Cannonball</li>
+					</thingDefs>
+				</filter>
+			</defaultStorageSettings>
+		</building>
+	</ThingDef>
 
 </Defs>

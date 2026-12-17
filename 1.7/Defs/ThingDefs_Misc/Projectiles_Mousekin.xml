@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
 
+	<!-- Cannonballs -->
+	
+	<ThingDef ParentName="BaseBullet">
+		<defName>Bullet_Mousekin_Cannonball</defName>
+		<label>cannonball</label>
+		<graphicData>
+			<texPath>Things/Projectile/Mousekin_Cannonball</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<thingClass>Projectile_Explosive</thingClass>
+		<projectile>
+			<damageDef>Bomb</damageDef>
+			<explosionRadius>1</explosionRadius>
+			<speed>50</speed>
+			<soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+			<soundExplode>MortarBomb_Explode</soundExplode>
+			<soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+		</projectile>
+	</ThingDef>
+	
 	<!-- Crossbow bolts -->
 
 	<ThingDef ParentName="BaseProjectileNeolithic">

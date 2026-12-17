@@ -70,4 +70,19 @@
 	<!-- EN: Mousekin swivel gun -->
 	<Mousekin_TurretWeapon_SwivelGun.verbs.Verb_Shoot.label>마우스킨 선회포</Mousekin_TurretWeapon_SwivelGun.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin cannon -->
+	<Mousekin_TurretCannon.label>마우스킨 대포</Mousekin_TurretCannon.label>
+	
+	<!-- EN: A large muzzle-loaded cast-iron cannon mounted on a rotating turntable, firing heavy iron cannonballs at distant targets. These are typically built into defensive emplacements, and used to break up large enemy formations. Once fired, it must be reloaded before it can fire again. -->
+	<Mousekin_TurretCannon.description>회전식 포좌에 장착된 대형 전장식 주철포로, 원거리의 목표물을 향해 무거운 철제 포탄을 발사합니다. 이러한 화포는 주로 방어 진지에 설치되며, 대규모 적 대형을 흩뜨리는 데 사용됩니다. 한 발을 발사한 후에는 다시 발사하기 전에 재장전해야 합니다.</Mousekin_TurretCannon.description>
+	
+	<!-- EN: Mousekin cannon -->
+	<Mousekin_TurretWeapon_Cannon.label>마우스킨 대포</Mousekin_TurretWeapon_Cannon.label>
+	
+	<!-- EN: Turret weapon of a Mousekin cannon. -->
+	<Mousekin_TurretWeapon_Cannon.description>마우스킨 대포의 포탑 무기.</Mousekin_TurretWeapon_Cannon.description>
+	
+	<!-- EN: Mousekin cannon -->
+	<Mousekin_TurretWeapon_Cannon.verbs.Verb_Shoot.label>마우스킨 대포</Mousekin_TurretWeapon_Cannon.verbs.Verb_Shoot.label>
+	
 </LanguageData>

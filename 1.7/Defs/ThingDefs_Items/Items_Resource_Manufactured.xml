@@ -190,5 +190,30 @@
 			<li>Manufactured</li>
 		</thingCategories>
 	</ThingDef>
+	
+	<!-- Mousekin cannonball -->
+	<ThingDef ParentName="ResourceBase">
+		<defName>Mousekin_Ammo_Cannonball</defName>
+		<label>Mousekin cannonball</label>
+		<description>Large-caliber round and heavy steel balls, crafted by Mousekin paws.</description>
+		<graphicData>
+			<texPath>Things/Items/Ammo/Mousekin_Cannonball</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<soundInteract>Metal_Drop</soundInteract>
+		<soundDrop>Standard_Drop</soundDrop>
+		<stackLimit>25</stackLimit>
+		<healthAffectsPrice>false</healthAffectsPrice>
+		<statBases>
+			<MarketValue>30</MarketValue>
+			<Mass>1</Mass>
+			<Flammability>0</Flammability>
+			<DeteriorationRate>0.1</DeteriorationRate>
+		</statBases>
+		<projectileWhenLoaded>Bullet_Mousekin_Cannonball</projectileWhenLoaded>
+		<thingCategories>
+			<li>Manufactured</li>
+		</thingCategories>
+	</ThingDef>
 
 </Defs>

@@ -70,4 +70,19 @@
 	<!-- EN: Mousekin swivel gun -->
 	<Mousekin_TurretWeapon_SwivelGun.verbs.Verb_Shoot.label>Мышкинская вертлюжная пушка</Mousekin_TurretWeapon_SwivelGun.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin cannon -->
+	<Mousekin_TurretCannon.label>Мышкинская пушка</Mousekin_TurretCannon.label>
+	
+	<!-- EN: A large muzzle-loaded cast-iron cannon mounted on a rotating turntable, firing heavy iron cannonballs at distant targets. These are typically built into defensive emplacements, and used to break up large enemy formations. Once fired, it must be reloaded before it can fire again. -->
+	<Mousekin_TurretCannon.description>Крупная дульнозарядная пушка из чугуна, установленная на поворотной платформе и стреляющая тяжёлыми железными ядрами по удалённым целям. Такие орудия обычно встраиваются в оборонительные укрепления и используются для рассеивания крупных вражеских построений. После каждого выстрела пушку необходимо перезарядить, прежде чем стрелять снова.</Mousekin_TurretCannon.description>
+	
+	<!-- EN: Mousekin cannon -->
+	<Mousekin_TurretWeapon_Cannon.label>Мышкинская пушка</Mousekin_TurretWeapon_Cannon.label>
+	
+	<!-- EN: Turret weapon of a Mousekin cannon. -->
+	<Mousekin_TurretWeapon_Cannon.description>Турельное орудие мышкинской пушки.</Mousekin_TurretWeapon_Cannon.description>
+	
+	<!-- EN: Mousekin cannon -->
+	<Mousekin_TurretWeapon_Cannon.verbs.Verb_Shoot.label>Мышкинская пушка</Mousekin_TurretWeapon_Cannon.verbs.Verb_Shoot.label>
+	
 </LanguageData>

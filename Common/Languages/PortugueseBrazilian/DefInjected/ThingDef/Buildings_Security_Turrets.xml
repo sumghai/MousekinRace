@@ -70,4 +70,19 @@
 	<!-- EN: Mousekin swivel gun -->
 	<Mousekin_TurretWeapon_SwivelGun.verbs.Verb_Shoot.label>Canhão giratório Mousekin</Mousekin_TurretWeapon_SwivelGun.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin cannon -->
+	<Mousekin_TurretCannon.label>Canhão Mousekin</Mousekin_TurretCannon.label>
+	
+	<!-- EN: A large muzzle-loaded cast-iron cannon mounted on a rotating turntable, firing heavy iron cannonballs at distant targets. These are typically built into defensive emplacements, and used to break up large enemy formations. Once fired, it must be reloaded before it can fire again. -->
+	<Mousekin_TurretCannon.description>Um grande canhão de ferro fundido, carregado pela boca e montado em uma plataforma giratória, que dispara pesadas balas de ferro contra alvos distantes. Essas peças de artilharia geralmente são instaladas em posições defensivas e usadas para dispersar grandes formações inimigas. Após cada disparo, é necessário recarregá-las antes de atirar novamente.</Mousekin_TurretCannon.description>
+	
+	<!-- EN: Mousekin cannon -->
+	<Mousekin_TurretWeapon_Cannon.label>Canhão Mousekin</Mousekin_TurretWeapon_Cannon.label>
+	
+	<!-- EN: Turret weapon of a Mousekin cannon. -->
+	<Mousekin_TurretWeapon_Cannon.description>Arma da torre de um canhão Mousekin.</Mousekin_TurretWeapon_Cannon.description>
+	
+	<!-- EN: Mousekin cannon -->
+	<Mousekin_TurretWeapon_Cannon.verbs.Verb_Shoot.label>Canhão Mousekin</Mousekin_TurretWeapon_Cannon.verbs.Verb_Shoot.label>
+	
 </LanguageData>

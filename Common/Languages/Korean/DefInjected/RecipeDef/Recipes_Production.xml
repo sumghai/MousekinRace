@@ -91,4 +91,22 @@
 	<!-- EN: Making Mousekin grapeshot. -->
 	<Mousekin_Make_GrapeshotBulkLarge.jobString>마우스킨 포도탄 만들기.</Mousekin_Make_GrapeshotBulkLarge.jobString>
 	
+	<!-- EN: Make Mousekin cannonball x25 -->
+	<Mousekin_Make_CannonballBulkSmall.label>마우스킨 대포알 만들기 x25</Mousekin_Make_CannonballBulkSmall.label>
+	
+	<!-- EN: Make a small batch of cannonballs. -->
+	<Mousekin_Make_CannonballBulkSmall.description>소량의 마우스킨 대포알 만드세요.</Mousekin_Make_CannonballBulkSmall.description>
+	
+	<!-- EN: Making Mousekin cannonballs. -->
+	<Mousekin_Make_CannonballBulkSmall.jobString>마우스킨 대포알 만들기.</Mousekin_Make_CannonballBulkSmall.jobString>
+	
+	<!-- EN: Make Mousekin cannonball x100 -->
+	<Mousekin_Make_CannonballBulkLarge.label>마우스킨 대포알 만들기 x100</Mousekin_Make_CannonballBulkLarge.label>
+	
+	<!-- EN: Make a large batch of cannonballs. -->
+	<Mousekin_Make_CannonballBulkLarge.description>대량의 마우스킨 대포알 만드세요.</Mousekin_Make_CannonballBulkLarge.description>
+	
+	<!-- EN: Making Mousekin cannonballs. -->
+	<Mousekin_Make_CannonballBulkLarge.jobString>마우스킨 대포알 만들기.</Mousekin_Make_CannonballBulkLarge.jobString>
+	
 </LanguageData>
