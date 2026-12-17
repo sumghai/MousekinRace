@@ -183,7 +183,7 @@
 			<MarketValue>20</MarketValue>
 			<Mass>0.5</Mass>
 			<Flammability>0.2</Flammability>
-			<DeteriorationRate>1</DeteriorationRate>
+			<DeteriorationRate>0.1</DeteriorationRate>
 		</statBases>
 		<projectileWhenLoaded>Bullet_Mousekin_Grapeshot</projectileWhenLoaded>
 		<thingCategories>
