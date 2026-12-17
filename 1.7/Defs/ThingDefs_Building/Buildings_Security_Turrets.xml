@@ -316,7 +316,7 @@
 				<requireLineOfSight>false</requireLineOfSight>
 				<isMortar>true</isMortar>
 				<minRange>19.9</minRange>
-				<range>500</range>
+				<range>250</range>
 				<burstShotCount>1</burstShotCount>
 				<soundCast>Bow_Large</soundCast>
 				<muzzleFlashScale>0</muzzleFlashScale>
