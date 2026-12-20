@@ -5,6 +5,13 @@
 			
 			<!-- Common/Shared -->
 			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[@Name="Mousekin_TurretBase"]/statBases</xpath>
+				<value>
+					<AimingAccuracy>1.0</AimingAccuracy>
+				</value>
+			</li>
+			
 			<li Class="PatchOperationReplace">
 				<xpath>Defs/ThingDef[@Name="Mousekin_TurretBase"]/thingClass</xpath>
 				<value>
