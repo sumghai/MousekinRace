@@ -147,6 +147,7 @@
 							<defaultProjectile>Projectile_CatapultBullet_Boulder</defaultProjectile>
 							<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
 							<hasStandardCommand>true</hasStandardCommand>
+							<requireLineOfSight>false</requireLineOfSight>
 							<warmupTime>4.0</warmupTime>
 							<minRange>14.9</minRange>
 							<range>90</range>
@@ -170,6 +171,7 @@
 							<defaultProjectile>Projectile_CatapultBullet_Boulder</defaultProjectile>
 							<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
 							<hasStandardCommand>true</hasStandardCommand>
+							<requireLineOfSight>false</requireLineOfSight>
 							<warmupTime>4.0</warmupTime>
 							<minRange>19.9</minRange>
 							<range>250</range>
