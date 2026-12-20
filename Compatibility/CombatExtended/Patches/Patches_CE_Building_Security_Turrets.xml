@@ -13,7 +13,10 @@
 			</li>
 			
 			<li Class="PatchOperationReplace">
-				<xpath>Defs/ThingDef[@Name="Mousekin_TurretBase"]/thingClass</xpath>
+				<xpath>Defs/ThingDef[
+					@Name="Mousekin_TurretBase" or
+					defName="Mousekin_TurretRocket"
+				]/thingClass</xpath>
 				<value>
 					<thingClass>CombatExtended.Building_TurretGunCE</thingClass>
 				</value>
@@ -21,7 +24,8 @@
 			
 			<li Class="PatchOperationRemove">
 				<xpath>Defs/ThingDef[
-					defName="Mousekin_TurretBallista"
+					defName="Mousekin_TurretBallista" or
+					defName="Mousekin_TurretRocket"
 				]/comps/li[@Class = "CompProperties_Refuelable"]</xpath>
 			</li>
 			
@@ -272,6 +276,76 @@
 					<aiAimMode>AimedShot</aiAimMode>
 					<noSnapshot>true</noSnapshot>
 					<noSingleShot>false</noSingleShot>
+				</FireModes>
+			</li>
+		
+			<!-- Mousekin thunderthrower -->
+			
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/ThingDef[defName="Mousekin_TurretWeapon_Rocket"]/statBases/AccuracyTouch
+					| Defs/ThingDef[defName="Mousekin_TurretWeapon_Rocket"]/statBases/AccuracyShort
+					| Defs/ThingDef[defName="Mousekin_TurretWeapon_Rocket"]/statBases/AccuracyMedium
+					| Defs/ThingDef[defName="Mousekin_TurretWeapon_Rocket"]/statBases/AccuracyLong</xpath>
+			</li>
+			
+			<li Class="PatchOperationConditional">
+				<xpath>Defs/ThingDef[defName="Mousekin_TurretWeapon_Rocket"]/comps</xpath>
+				<nomatch Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName="Mousekin_TurretWeapon_Rocket"]</xpath>
+					<value>
+						<comps />
+					</value>
+				</nomatch>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="Mousekin_TurretWeapon_Rocket"]/comps</xpath>
+				<value>
+					<li Class="CombatExtended.CompProperties_Charges">
+						<chargeSpeeds>
+							<li>30</li>
+							<li>50</li>
+							<li>70</li>
+							<li>90</li>
+						</chargeSpeeds>
+					</li>
+				</value>
+			</li>
+			
+			<li Class="CombatExtended.PatchOperationMakeGunCECompatible">
+				<defName>Mousekin_TurretWeapon_Rocket</defName>
+				<statBases>
+					<RangedWeapon_Cooldown>3.5</RangedWeapon_Cooldown>
+					<SightsEfficiency>0.75</SightsEfficiency>
+					<Bulk>300</Bulk>
+				</statBases>
+				<Properties>
+					<verbClass>CombatExtended.Verb_ShootMortarCE</verbClass>
+					<hasStandardCommand>true</hasStandardCommand>
+					<defaultProjectile>Bullet_Mousekin_FirecrackerRocketTurret</defaultProjectile>
+					<requireLineOfSight>false</requireLineOfSight>
+					<warmupTime>2.5</warmupTime>
+					<minRange>7.5</minRange>
+					<range>600</range>
+					<ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+					<burstShotCount>13</burstShotCount>
+					<soundCast>Mousekin_Firecracker_Launch</soundCast>
+					<soundCastTail>GunTail_Heavy</soundCastTail>
+					<recoilPattern>Mounted</recoilPattern>
+					<circularError>3</circularError>
+					<indirectFirePenalty>0.2</indirectFirePenalty>
+					<targetParams>
+						<canTargetLocations>true</canTargetLocations>
+					</targetParams>
+				</Properties>
+				<AmmoUser>
+					<magazineSize>13</magazineSize>
+					<reloadTime>4</reloadTime>
+					<ammoSet>Mousekin_AmmoSet_FirecrackerRocketTurret</ammoSet>
+				</AmmoUser>
+				<FireModes>
+					<aiAimMode>AimedShot</aiAimMode>
+					<noSingleShot>true</noSingleShot>
 				</FireModes>
 			</li>
 		
