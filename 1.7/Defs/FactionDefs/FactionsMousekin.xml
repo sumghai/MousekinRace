@@ -847,9 +847,11 @@
 				<factionRestrictedBuildableThingDefs>
 					<li>Mousekin_TurretCannon</li>
 					<li>Mousekin_TurretSwivelGun</li>
+					<li>Mousekin_TurretRocket</li>
 				</factionRestrictedBuildableThingDefs>
 				<factionRestrictedCraftableThingDefs>
 					<li>Mousekin_Ammo_Cannonball</li>
+					<li>Mousekin_Ammo_FirecrackerRocket</li>
 					<li>Mousekin_Ammo_Grapeshot</li>
 					<li>Mousekin_DrinkRootBeer</li>
 					<li>Mousekin_HatWoodsman</li>
