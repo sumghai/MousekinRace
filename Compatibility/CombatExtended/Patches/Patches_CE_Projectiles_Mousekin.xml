@@ -31,6 +31,78 @@
 					</projectile>
 				</value>
 			</li>
+			
+			<li Class="PatchOperationAttributeAdd">
+				<xpath>Defs/ThingDef[defName="Bullet_Mousekin_FirecrackerRocket"]</xpath>
+				<attribute>Class</attribute>
+				<value>CombatExtended.AmmoDef</value>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="Bullet_Mousekin_FirecrackerRocket"]</xpath>
+				<value>
+					<thingClass>CombatExtended.ProjectileCE_Explosive</thingClass>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="Bullet_Mousekin_FirecrackerRocket"]/projectile</xpath>
+				<value>
+					<projectile Class="CombatExtended.ProjectilePropertiesCE">
+						<damageDef>Mousekin_GunpowderExplosion</damageDef>
+						<explosionRadius>2.4</explosionRadius>
+						<applyDamageToExplosionCellsNeighbors>true</applyDamageToExplosionCellsNeighbors>
+						<preExplosionSpawnThingDef>Mousekin_Filth_Gunpowder</preExplosionSpawnThingDef>
+						<preExplosionSpawnChance>0.33</preExplosionSpawnChance>
+						<ai_IsIncendiary>true</ai_IsIncendiary>
+						<shadowSize>0.6</shadowSize>
+						<speed>50</speed>
+						<soundHitThickRoof>Artillery_HitThickRoof</soundHitThickRoof>
+						<soundExplode>MortarIncendiary_Explode</soundExplode>
+						<soundImpactAnticipate>MortarRound_PreImpact</soundImpactAnticipate>
+					</projectile>
+				</value>
+			</li>
+			
+			<li Class="PatchOperationConditional">
+				<xpath>Defs/ThingDef[defName="Bullet_Mousekin_FirecrackerRocket"]/comps</xpath>
+				<nomatch Class="PatchOperationAdd">
+					<xpath>Defs/ThingDef[defName="Bullet_Mousekin_FirecrackerRocket"]</xpath>
+					<value>
+						<comps />
+					</value>
+				</nomatch>
+			</li>
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="Bullet_Mousekin_FirecrackerRocket"]/comps</xpath>
+				<value>
+					<li Class="CombatExtended.CompProperties_ProjectileFleck">
+						<FleckDatas>
+							<li>
+								<fleck>Fleck_CERocketFlame</fleck>
+								<emissionsPerTick>7</emissionsPerTick>
+								<flecksPerEmission>3</flecksPerEmission>
+								<cutoffTickRange>60~120</cutoffTickRange>
+							</li>
+							<li>
+								<fleck>Fleck_CERocketSmokeTrail</fleck>
+								<emissionsPerTick>0.5</emissionsPerTick>
+								<rotation>0~360</rotation>
+								<scale>2</scale>
+								<flecksPerEmission>1</flecksPerEmission>
+							</li>
+							<li>
+								<fleck>Fleck_CERocketSmoke</fleck>
+								<emissionsPerTick>0.5</emissionsPerTick>
+								<rotation>0~360</rotation>
+								<flecksPerEmission>1</flecksPerEmission>
+								<cutoffTickRange>120~240</cutoffTickRange>
+							</li>
+						</FleckDatas>
+					</li>
+				</value>
+			</li>
 		
 		</operations>
 	</Operation>

@@ -435,4 +435,83 @@
 		</products>
 	</RecipeDef>
 	
+	<RecipeDef Name="MousekinMakeFirecrackerRocketBase" Abstract="True">
+		<effectWorking>Smith</effectWorking>
+		<soundWorking>Recipe_Smith</soundWorking>
+		<workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+		<unfinishedThingDef>UnfinishedComponent</unfinishedThingDef>
+		<fixedIngredientFilter>
+			<thingDefs>
+				<li>Steel</li>
+				<li>Mousekin_Gunpowder</li>
+			</thingDefs>
+		</fixedIngredientFilter>
+		<workSkill>Crafting</workSkill>
+		<skillRequirements>
+			<Crafting>3</Crafting>
+		</skillRequirements>
+		<recipeUsers>
+			<li>Mousekin_WorkbenchCrafting</li>
+		</recipeUsers>
+		<researchPrerequisite>Mousekin_ResearchGunpowder</researchPrerequisite>
+	</RecipeDef>
+	
+	<RecipeDef ParentName="MousekinMakeFirecrackerRocketBase">
+		<defName>Mousekin_Make_FirecrackerRocketBulkSmall</defName>
+		<label>Make Mousekin firecracker rocket x25</label>
+		<description>Make a small batch of firecracker rockets.</description>
+		<jobString>Making Mousekin firecracker rockets.</jobString>
+		<workAmount>8000</workAmount>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>20</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Mousekin_Gunpowder</li>
+					</thingDefs>
+				</filter>
+				<count>100</count>
+			</li>
+		</ingredients>
+		<products>
+			<Mousekin_Ammo_FirecrackerRocket>25</Mousekin_Ammo_FirecrackerRocket>
+		</products>
+	</RecipeDef>
+	
+	<RecipeDef ParentName="MousekinMakeFirecrackerRocketBase">
+		<defName>Mousekin_Make_FirecrackerRocketBulkLarge</defName>
+		<label>Make Mousekin firecracker rocket x100</label>
+		<description>Make a large batch of firecracker rockets.</description>
+		<jobString>Making Mousekin firecracker rockets.</jobString>
+		<workAmount>32000</workAmount>
+		<ingredients>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Steel</li>
+					</thingDefs>
+				</filter>
+				<count>80</count>
+			</li>
+			<li>
+				<filter>
+					<thingDefs>
+						<li>Mousekin_Gunpowder</li>
+					</thingDefs>
+				</filter>
+				<count>400</count>
+			</li>
+		</ingredients>
+		<products>
+			<Mousekin_Ammo_FirecrackerRocket>100</Mousekin_Ammo_FirecrackerRocket>
+		</products>
+	</RecipeDef>
+	
 </Defs>

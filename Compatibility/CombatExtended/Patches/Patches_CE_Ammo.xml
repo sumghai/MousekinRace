@@ -162,13 +162,52 @@
 					<Bulk>4</Bulk>
 				</value>
 			</li>
+			<!-- Patch Mousekin firecracker rocket ammo item -->
 			
-			<!-- Restrict crafting of Mousekin Firecracker Rocket ammo to players aligned with the Indy Town faction -->
+			<li Class="PatchOperationAttributeAdd">
+				<xpath>Defs/ThingDef[defName="Mousekin_Ammo_FirecrackerRocket"]</xpath>
+				<attribute>Class</attribute>
+				<value>CombatExtended.AmmoDef</value>
+			</li>
+			
+			<li Class="PatchOperationAttributeSet">
+				<xpath>Defs/ThingDef[defName="Mousekin_Ammo_FirecrackerRocket"]</xpath>
+				<attribute>ParentName</attribute>
+				<value>AmmoBase</value>
+			</li>
+			
+			<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="Mousekin_Ammo_FirecrackerRocket"]/stackLimit</xpath>
+				<value>
+					<stackLimit>75</stackLimit>
+				</value>
+			</li>
 			
 			<li Class="PatchOperationAdd">
-				<xpath>Defs/FactionDef[defName="Mousekin_FactionIndyTown"]/modExtensions/li[@Class="MousekinRace.AlliableFactionExtension"]/factionRestrictedCraftableThingDefs</xpath>
+				<xpath>Defs/ThingDef[defName="Mousekin_Ammo_FirecrackerRocket"]</xpath>
 				<value>
-					<li>Mousekin_Ammo_FirecrackerRocket</li>
+					<cookOffFlashScale>25</cookOffFlashScale>
+					<cookOffSound>Mousekin_Firecracker_Launch</cookOffSound>
+					<cookOffProjectile>Bullet_Mousekin_FirecrackerRocket</cookOffProjectile>
+					<ammoClass>Mousekin_AmmoCategory_FirecrackerRocket</ammoClass>
+					<tradeTags>
+						<li>CE_AutoEnableTrade</li>
+						<li>CE_TradeTag_Mousekin_Ammo_FirecrackerRocket</li>
+					</tradeTags>
+				</value>
+			</li>
+
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/ThingDef[defName="Mousekin_Ammo_FirecrackerRocket"]/statBases</xpath>
+				<value>
+					<Bulk>0.25</Bulk>
+				</value>
+			</li>
+
+			<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="Mousekin_Ammo_FirecrackerRocket"]/thingCategories/li[text()="Manufactured"]</xpath>
+				<value>
+					<li>Mousekin_AmmoFirecrackerRockets</li>
 				</value>
 			</li>
 

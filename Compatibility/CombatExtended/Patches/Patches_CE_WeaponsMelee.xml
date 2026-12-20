@@ -464,7 +464,7 @@
 				<Properties>
 					<verbClass>CombatExtended.Verb_ShootCE</verbClass>
 					<hasStandardCommand>True</hasStandardCommand>
-					<defaultProjectile>Mousekin_Projectile_FirecrackerRocket</defaultProjectile>
+					<defaultProjectile>Bullet_Mousekin_FirecrackerRocket</defaultProjectile>
 					<warmupTime>2.5</warmupTime>
 					<minRange>7.5</minRange>
 					<ai_AvoidFriendlyFireRadius>7.5</ai_AvoidFriendlyFireRadius>

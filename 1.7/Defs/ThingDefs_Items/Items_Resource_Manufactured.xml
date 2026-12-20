@@ -215,5 +215,42 @@
 			<li>Manufactured</li>
 		</thingCategories>
 	</ThingDef>
+	
+	<!-- Mousekin firecracker rocket -->
+	<ThingDef ParentName="ResourceBase">
+		<defName>Mousekin_Ammo_FirecrackerRocket</defName>
+		<label>Mousekin firecracker rocket</label>
+		<description>A crude rocket consisting of a cast iron casting filled with gunpowder and coated in red lacquer, crafted by Mousekin paws.</description>
+		<graphicData>
+			<texPath>Things/Items/Ammo/Mousekin_FirecrackerRocket</texPath>
+			<graphicClass>Graphic_StackCount</graphicClass>
+		</graphicData>
+		<soundInteract>Metal_Drop</soundInteract>
+		<soundDrop>Standard_Drop</soundDrop>
+		<stackLimit>25</stackLimit>
+		<healthAffectsPrice>false</healthAffectsPrice>
+		<statBases>
+			<MarketValue>20</MarketValue>
+			<Mass>0.5</Mass>
+			<Flammability>1</Flammability>
+			<DeteriorationRate>0.1</DeteriorationRate>
+		</statBases>
+		<projectileWhenLoaded>Bullet_Mousekin_FirecrackerRocket</projectileWhenLoaded>
+		<thingCategories>
+			<li>Manufactured</li>
+		</thingCategories>
+		<tickerType>Normal</tickerType>
+		<comps>
+			<li Class="CompProperties_Explosive">
+				<explosiveRadius>2.4</explosiveRadius>
+				<explosiveDamageType>Mousekin_GunpowderExplosion</explosiveDamageType>
+				<explosiveExpandPerStackcount>0.2</explosiveExpandPerStackcount>
+				<startWickHitPointsPercent>0.333</startWickHitPointsPercent>
+				<wickTicks>15~30</wickTicks>
+				<preExplosionSpawnThingDef>Mousekin_Filth_Gunpowder</preExplosionSpawnThingDef>
+				<preExplosionSpawnChance>0.33</preExplosionSpawnChance>
+			</li>
+		</comps>
+	</ThingDef>
 
 </Defs>
