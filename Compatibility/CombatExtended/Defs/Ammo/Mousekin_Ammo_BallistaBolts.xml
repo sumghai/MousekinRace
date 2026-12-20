@@ -3,6 +3,13 @@
 
 	<!-- Mousekin ballista bolt ammo and projectiles use existing non-CE defs,
 	with minor tweaks via XML PatchOperation for CE compatibility. -->
+	
+	<ThingCategoryDef>
+		<defName>Mousekin_AmmoBallistaBolts</defName>
+		<label>ballista bolts</label>
+		<parent>AmmoMedieval</parent>
+		<iconPath>Things/Items/Ammo/Mousekin_BallistaBolt/Mousekin_BallistaBolt_a</iconPath>
+	</ThingCategoryDef>
 
 	<CombatExtended.AmmoSetDef>
 		<defName>Mousekin_AmmoSet_BallistaBolt</defName>

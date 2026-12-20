@@ -162,6 +162,14 @@
 					<Bulk>4</Bulk>
 				</value>
 			</li>
+			
+			<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="Mousekin_Ammo_BallistaBolt"]/thingCategories/li[text()="Manufactured"]</xpath>
+				<value>
+					<li>Mousekin_AmmoBallistaBolts</li>
+				</value>
+			</li>
+			
 			<!-- Patch Mousekin firecracker rocket ammo item -->
 			
 			<li Class="PatchOperationAttributeAdd">
