@@ -145,6 +145,13 @@
 				<value>AmmoBase</value>
 			</li>
 			
+			<li Class="PatchOperationReplace">
+				<xpath>Defs/ThingDef[defName="Mousekin_Ammo_BallistaBolt"]/stackLimit</xpath>
+				<value>
+					<stackLimit>75</stackLimit>
+				</value>
+			</li>
+			
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/ThingDef[defName="Mousekin_Ammo_BallistaBolt"]</xpath>
 				<value>
