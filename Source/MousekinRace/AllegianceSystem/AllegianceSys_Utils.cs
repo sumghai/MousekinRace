@@ -336,7 +336,9 @@ namespace MousekinRace
                         foreach (ThingDef def in buildingsUnlockedThingDefs)
                         {
                             Dialog_InfoCard.Hyperlink hyperlink = new(def);
-                            Widgets.HyperlinkWithIcon(new Rect(hyperlinkRowIndent, curY_hyperlinksBuildingsUnlocked, displayWidth, hyperlinkRowHeight), hyperlink);
+                            Rect buildingHyperlinkRect = new(hyperlinkRowIndent, curY_hyperlinksBuildingsUnlocked, displayWidth, hyperlinkRowHeight);
+                            Widgets.HyperlinkWithIcon(buildingHyperlinkRect, hyperlink);
+                            TooltipHandler.TipRegion(buildingHyperlinkRect, def.DescriptionDetailed);
                             curY_hyperlinksBuildingsUnlocked += hyperlinkRowHeight;
                         }
                         curY += rect_BuildingsUnlocked.height + padding;
@@ -355,7 +357,9 @@ namespace MousekinRace
                         foreach (ThingDef def in itemsUnlockedThingDefs)
                         {
                             Dialog_InfoCard.Hyperlink hyperlink = new(def);
-                            Widgets.HyperlinkWithIcon(new Rect(hyperlinkRowIndent, curY_hyperlinksItemsUnlocked, displayWidth, hyperlinkRowHeight), hyperlink);
+                            Rect itemHyperlinkRect = new(hyperlinkRowIndent, curY_hyperlinksItemsUnlocked, displayWidth, hyperlinkRowHeight);
+                            Widgets.HyperlinkWithIcon(itemHyperlinkRect, hyperlink);
+                            TooltipHandler.TipRegion(itemHyperlinkRect, def.DescriptionDetailed);
                             curY_hyperlinksItemsUnlocked += hyperlinkRowHeight;
                         }
                         curY += rect_ItemsUnlocked.height + padding;
