@@ -85,4 +85,19 @@
 	<!-- EN: Mousekin cannon -->
 	<Mousekin_TurretWeapon_Cannon.verbs.Verb_Shoot.label>마우스킨 대포</Mousekin_TurretWeapon_Cannon.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin Thunderthrower -->
+	<Mousekin_TurretRocket.label>마우스킨 우뢰투척기</Mousekin_TurretRocket.label>
+	
+	<!-- EN: A heavy wooden turret designed by ingenious engineers from Independent Mousekin towns to fire barrages of firecracker rockets at large enemy formations. Once fired, it must be reloaded before it can fire again. -->
+	<Mousekin_TurretRocket.description>독립 마우스킨 마을의 뛰어난 기술자들이 설계한 대형 목제 포탑으로, 대규모 적 대형을 향해 폭죽 로켓을 일제히 발사합니다. 한 차례 발사한 후에는 다시 발사하기 전에 재장전해야 합니다.</Mousekin_TurretRocket.description>
+	
+	<!-- EN: Mousekin Thunderthrower -->
+	<Mousekin_TurretWeapon_Rocket.label>마우스킨 우뢰투척기</Mousekin_TurretWeapon_Rocket.label>
+	
+	<!-- EN: Turret weapon of a Mousekin Thunderthrower. -->
+	<Mousekin_TurretWeapon_Rocket.description>마우스킨 우뢰투척기의 포탑 무기.</Mousekin_TurretWeapon_Rocket.description>
+	
+	<!-- EN: Mousekin Thunderthrower -->
+	<Mousekin_TurretWeapon_Rocket.verbs.Verb_Shoot.label>마우스킨 우뢰투척기</Mousekin_TurretWeapon_Rocket.verbs.Verb_Shoot.label>
+	
 </LanguageData>

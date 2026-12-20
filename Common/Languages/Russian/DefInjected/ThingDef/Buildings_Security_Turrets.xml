@@ -85,4 +85,19 @@
 	<!-- EN: Mousekin cannon -->
 	<Mousekin_TurretWeapon_Cannon.verbs.Verb_Shoot.label>Мышкинская пушка</Mousekin_TurretWeapon_Cannon.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin Thunderthrower -->
+	<Mousekin_TurretRocket.label>Мышкинский громомёт</Mousekin_TurretRocket.label>
+	
+	<!-- EN: A heavy wooden turret designed by ingenious engineers from Independent Mousekin towns to fire barrages of firecracker rockets at large enemy formations. Once fired, it must be reloaded before it can fire again. -->
+	<Mousekin_TurretRocket.description>Тяжёлая деревянная турель, разработанная изобретательными инженерами из независимых мышкинских городов и предназначенная для залпового запуска ракет-петард по крупным вражеским построениям. После каждого залпа её необходимо перезарядить, прежде чем стрелять снова.</Mousekin_TurretRocket.description>
+	
+	<!-- EN: Mousekin Thunderthrower -->
+	<Mousekin_TurretWeapon_Rocket.label>Мышкинский громомёт</Mousekin_TurretWeapon_Rocket.label>
+	
+	<!-- EN: Turret weapon of a Mousekin Thunderthrower. -->
+	<Mousekin_TurretWeapon_Rocket.description>Турельное орудие мышкинского громомёта.</Mousekin_TurretWeapon_Rocket.description>
+	
+	<!-- EN: Mousekin Thunderthrower -->
+	<Mousekin_TurretWeapon_Rocket.verbs.Verb_Shoot.label>Мышкинский громомёт</Mousekin_TurretWeapon_Rocket.verbs.Verb_Shoot.label>
+	
 </LanguageData>

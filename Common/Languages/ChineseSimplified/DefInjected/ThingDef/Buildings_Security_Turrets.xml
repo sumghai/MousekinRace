@@ -85,4 +85,19 @@
 	<!-- EN: Mousekin cannon -->
 	<Mousekin_TurretWeapon_Cannon.verbs.Verb_Shoot.label>白鼠族加农炮</Mousekin_TurretWeapon_Cannon.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin Thunderthrower -->
+	<Mousekin_TurretRocket.label>白鼠族轰雷投射器</Mousekin_TurretRocket.label>
+	
+	<!-- EN: A heavy wooden turret designed by ingenious engineers from Independent Mousekin towns to fire barrages of firecracker rockets at large enemy formations. Once fired, it must be reloaded before it can fire again. -->
+	<Mousekin_TurretRocket.description>一座由独立白鼠族城镇的巧思工程师设计的大型木制炮塔，专门向大规模敌军阵形发射成轮齐射的鞭炮火箭。每次发射后，都必须重新装填才能再次开火。</Mousekin_TurretRocket.description>
+	
+	<!-- EN: Mousekin Thunderthrower -->
+	<Mousekin_TurretWeapon_Rocket.label>白鼠族轰雷投射器</Mousekin_TurretWeapon_Rocket.label>
+	
+	<!-- EN: Turret weapon of a Mousekin Thunderthrower. -->
+	<Mousekin_TurretWeapon_Rocket.description>白鼠族轰雷投射器的炮塔武器。</Mousekin_TurretWeapon_Rocket.description>
+	
+	<!-- EN: Mousekin Thunderthrower -->
+	<Mousekin_TurretWeapon_Rocket.verbs.Verb_Shoot.label>白鼠族轰雷投射器</Mousekin_TurretWeapon_Rocket.verbs.Verb_Shoot.label>
+	
 </LanguageData>

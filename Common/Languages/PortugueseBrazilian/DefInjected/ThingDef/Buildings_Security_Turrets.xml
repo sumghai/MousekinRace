@@ -85,4 +85,19 @@
 	<!-- EN: Mousekin cannon -->
 	<Mousekin_TurretWeapon_Cannon.verbs.Verb_Shoot.label>Canhão Mousekin</Mousekin_TurretWeapon_Cannon.verbs.Verb_Shoot.label>
 	
+	<!-- EN: Mousekin Thunderthrower -->
+	<Mousekin_TurretRocket.label>Lançador Trovejante Mousekin</Mousekin_TurretRocket.label>
+	
+	<!-- EN: A heavy wooden turret designed by ingenious engineers from Independent Mousekin towns to fire barrages of firecracker rockets at large enemy formations. Once fired, it must be reloaded before it can fire again. -->
+	<Mousekin_TurretRocket.description>Uma pesada torre de madeira projetada por engenhosos engenheiros das cidades independentes Mousekin, concebida para disparar salvas de foguetes de bombinhas contra grandes formações inimigas. Após cada disparo, é necessário recarregá-la antes de atirar novamente.</Mousekin_TurretRocket.description>
+	
+	<!-- EN: Mousekin Thunderthrower -->
+	<Mousekin_TurretWeapon_Rocket.label>Lançador Trovejante Mousekin</Mousekin_TurretWeapon_Rocket.label>
+	
+	<!-- EN: Turret weapon of a Mousekin Thunderthrower. -->
+	<Mousekin_TurretWeapon_Rocket.description>Arma da torre de um Lançador Trovejante Mousekin.</Mousekin_TurretWeapon_Rocket.description>
+	
+	<!-- EN: Mousekin Thunderthrower -->
+	<Mousekin_TurretWeapon_Rocket.verbs.Verb_Shoot.label>Lançador Trovejante Mousekin</Mousekin_TurretWeapon_Rocket.verbs.Verb_Shoot.label>
+	
 </LanguageData>

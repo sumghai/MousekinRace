@@ -530,6 +530,116 @@
 				</filter>
 			</defaultStorageSettings>
 		</building>
+		<constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+	</ThingDef>
+	
+	<ThingDef ParentName="Mousekin_GunpowderTurretBase">
+		<defName>Mousekin_TurretRocket</defName>
+		<label>Mousekin Thunderthrower</label>
+		<description>A heavy wooden turret designed by ingenious engineers from Independent Mousekin towns to fire barrages of firecracker rockets at large enemy formations. Once fired, it must be reloaded before it can fire again.</description>
+		<thingClass>MousekinRace.Building_TurretRocketMedieval</thingClass>
+		<graphicData>
+			<texPath>Things/Building/Security/Mousekin_TurretBaseMedium</texPath>
+			<drawSize>(4,4)</drawSize>
+			<shadowData>
+				<volume>(2.2, 0.5, 2.2)</volume>
+				<offset>(0, 0, 0)</offset>
+			</shadowData>
+		</graphicData>
+		<uiIconPath>Things/Building/Security/Mousekin_TurretRocket_MenuIcon</uiIconPath>
+		<costList>
+			<WoodLog>250</WoodLog>
+			<Steel>30</Steel>
+			<Mousekin_ClockworkComponent>5</Mousekin_ClockworkComponent>
+		</costList>
+		<statBases>
+			<WorkToBuild>36000</WorkToBuild>
+			<MaxHitPoints>300</MaxHitPoints>
+			<Mass>400</Mass>
+		</statBases>
+		<size>(3,3)</size>
+		<interactionCellOffset>(1,0,-2)</interactionCellOffset>
+		<terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+		<building>
+			<ai_combatDangerous Inherit="false" />
+			<turretGunDef>Mousekin_TurretWeapon_Rocket</turretGunDef>
+			<turretTopDrawSize>2</turretTopDrawSize>
+			<turretBurstCooldownTime>1</turretBurstCooldownTime>
+		</building>
+		<comps>
+			<li Class="CompProperties_Refuelable">
+				<fuelLabel>Firecracker rockets</fuelLabel>
+				<fuelGizmoLabel>Firecracker rockets</fuelGizmoLabel>
+				<outOfFuelMessage>No firecracker rockets</outOfFuelMessage>
+				<fuelConsumptionRate>1</fuelConsumptionRate>
+				<fuelCapacity>13</fuelCapacity>
+				<fuelFilter>
+					<thingDefs>
+						<li>Mousekin_Ammo_FirecrackerRocket</li>
+					</thingDefs>
+				</fuelFilter>
+				<consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+				<showFuelGizmo>true</showFuelGizmo>
+				<autoRefuelPercent>1</autoRefuelPercent>
+				<minimumFueledThreshold>13</minimumFueledThreshold>
+				<fuelMultiplier>1</fuelMultiplier>
+				<factorByDifficulty>true</factorByDifficulty>
+				<fuelIconPath>Things/Items/Ammo/Mousekin_FirecrackerRocket/Mousekin_FirecrackerRocket_a</fuelIconPath>
+				<initialFuelPercent>0</initialFuelPercent>
+			</li>
+		</comps>
+		<placeWorkers Inherit="false">
+			<li>PlaceWorker_PreventInteractionSpotOverlap</li>
+			<li>PlaceWorker_NotUnderRoof</li>
+			<li>PlaceWorker_TurretTop</li>
+		</placeWorkers>
+	</ThingDef>
+	
+	<ThingDef ParentName="BaseWeaponTurret">
+		<defName>Mousekin_TurretWeapon_Rocket</defName>
+		<label>Mousekin Thunderthrower</label>
+		<description>Turret weapon of a Mousekin Thunderthrower.</description>
+		<graphicData>
+			<texPath>Things/Building/Security/Mousekin_TurretRocket_Empty</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<statBases>
+			<AccuracyTouch>0.28</AccuracyTouch>
+			<AccuracyShort>0.72</AccuracyShort>
+			<AccuracyMedium>0.66</AccuracyMedium>
+			<AccuracyLong>0.4</AccuracyLong>
+			<RangedWeapon_Cooldown>3.5</RangedWeapon_Cooldown>
+			<Mass>250</Mass>
+		</statBases>
+		<building>
+			<turretTopLoadedGraphic>
+				<texPath>Things/Building/Security/Mousekin_TurretRocket_Full</texPath>
+				<graphicClass>Graphic_Single</graphicClass>
+			</turretTopLoadedGraphic>
+		</building>
+		<verbs>
+			<li>
+				<verbClass>Verb_Shoot</verbClass>
+				<hasStandardCommand>true</hasStandardCommand>
+				<defaultProjectile>Bullet_Mousekin_FirecrackerRocket</defaultProjectile>
+				<forceNormalTimeSpeed>false</forceNormalTimeSpeed>
+				<warmupTime>2.5</warmupTime>
+				<forcedMissRadius>5.75</forcedMissRadius>
+				<forcedMissEvenDispersal>true</forcedMissEvenDispersal>
+				<requireLineOfSight>false</requireLineOfSight>
+				<isMortar>true</isMortar>
+				<minRange>7.5</minRange>
+				<range>250</range>
+				<ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+				<burstShotCount>13</burstShotCount>
+				<soundCast>Mousekin_Firecracker_Launch</soundCast>
+				<soundCastTail>GunTail_Heavy</soundCastTail>
+				<consumeFuelPerShot>1</consumeFuelPerShot>
+				<targetParams>
+					<canTargetLocations>true</canTargetLocations>
+				</targetParams>
+			</li>
+		</verbs>
 	</ThingDef>
 
 </Defs>
