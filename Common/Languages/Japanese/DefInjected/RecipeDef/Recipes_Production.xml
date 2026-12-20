@@ -109,4 +109,22 @@
 	<!-- EN: Making Mousekin cannonballs. -->
 	<Mousekin_Make_CannonballBulkLarge.jobString>マウスキン砲弾を作成中</Mousekin_Make_CannonballBulkLarge.jobString>
 	
+	<!-- EN: Make Mousekin firecracker rocket x25 -->
+	<Mousekin_Make_FirecrackerRocketBulkSmall.label>マウスキンロケット花火を作成する x25</Mousekin_Make_FirecrackerRocketBulkSmall.label>
+	
+	<!-- EN: Make a small batch of firecracker rockets. -->
+	<Mousekin_Make_FirecrackerRocketBulkSmall.description>少量のマウスキンロケット花火を作成します.</Mousekin_Make_FirecrackerRocketBulkSmall.description>
+	
+	<!-- EN: Making Mousekin firecracker rockets. -->
+	<Mousekin_Make_FirecrackerRocketBulkSmall.jobString>マウスキンロケット花火を作成中</Mousekin_Make_FirecrackerRocketBulkSmall.jobString>
+	
+	<!-- EN: Make Mousekin firecracker rocket x75 -->
+	<Mousekin_Make_FirecrackerRocketBulkLarge.label>マウスキンロケット花火を作成する x75</Mousekin_Make_FirecrackerRocketBulkLarge.label>
+	
+	<!-- EN: Make a large batch of firecracker rockets. -->
+	<Mousekin_Make_FirecrackerRocketBulkLarge.description>大量のマウスキンロケット花火を作成します.</Mousekin_Make_FirecrackerRocketBulkLarge.description>
+	
+	<!-- EN: Making Mousekin firecracker rockets. -->
+	<Mousekin_Make_FirecrackerRocketBulkLarge.jobString>マウスキンロケット花火を作成中</Mousekin_Make_FirecrackerRocketBulkLarge.jobString>
+	
 </LanguageData>

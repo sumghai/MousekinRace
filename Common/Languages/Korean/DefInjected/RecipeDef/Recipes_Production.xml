@@ -109,4 +109,22 @@
 	<!-- EN: Making Mousekin cannonballs. -->
 	<Mousekin_Make_CannonballBulkLarge.jobString>마우스킨 대포알 만들기.</Mousekin_Make_CannonballBulkLarge.jobString>
 	
+	<!-- EN: Make Mousekin firecracker rocket x25 -->
+	<Mousekin_Make_FirecrackerRocketBulkSmall.label>마우스킨 폭죽 로켓 만들기 x25</Mousekin_Make_FirecrackerRocketBulkSmall.label>
+	
+	<!-- EN: Make a small batch of firecracker rockets. -->
+	<Mousekin_Make_FirecrackerRocketBulkSmall.description>소량의 마우스킨 폭죽 로켓 만드세요.</Mousekin_Make_FirecrackerRocketBulkSmall.description>
+	
+	<!-- EN: Making Mousekin firecracker rockets. -->
+	<Mousekin_Make_FirecrackerRocketBulkSmall.jobString>마우스킨 폭죽 로켓 만들기.</Mousekin_Make_FirecrackerRocketBulkSmall.jobString>
+	
+	<!-- EN: Make Mousekin firecracker rocket x75 -->
+	<Mousekin_Make_FirecrackerRocketBulkLarge.label>마우스킨 폭죽 로켓 만들기 x75</Mousekin_Make_FirecrackerRocketBulkLarge.label>
+	
+	<!-- EN: Make a large batch of firecracker rockets. -->
+	<Mousekin_Make_FirecrackerRocketBulkLarge.description>대량의 마우스킨 폭죽 로켓 만드세요.</Mousekin_Make_FirecrackerRocketBulkLarge.description>
+	
+	<!-- EN: Making Mousekin firecracker rockets. -->
+	<Mousekin_Make_FirecrackerRocketBulkLarge.jobString>마우스킨 폭죽 로켓 만들기.</Mousekin_Make_FirecrackerRocketBulkLarge.jobString>
+	
 </LanguageData>

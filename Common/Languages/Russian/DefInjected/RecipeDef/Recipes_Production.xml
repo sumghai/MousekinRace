@@ -32,8 +32,7 @@
 	<Mousekin_Make_ClockworkComponentBulk.label>Создать 5 часовых механизмов</Mousekin_Make_ClockworkComponentBulk.label>
 
 	<!-- EN: Make a batch of Clockwork Mechanisms by forming and trimming steel into intricate metal components. -->
-<Mousekin_Make_ClockworkComponentBulk.description>Сформируйте и обрежьте сталь в сложные металлические компоненты для создания партии часовых механизмов.</Mousekin_Make_ClockworkComponentBulk.description>
-
+	<Mousekin_Make_ClockworkComponentBulk.description>Сформируйте и обрежьте сталь в сложные металлические компоненты для создания партии часовых механизмов.</Mousekin_Make_ClockworkComponentBulk.description>
 
 	<!-- EN: Making Clockwork Mechanisms. -->
 	<Mousekin_Make_ClockworkComponentBulk.jobString>Создание часового механизма</Mousekin_Make_ClockworkComponentBulk.jobString>
@@ -109,5 +108,23 @@
 	
 	<!-- EN: Making Mousekin cannonballs. -->
 	<Mousekin_Make_CannonballBulkLarge.jobString>Создание Мышкинский пушечное ядро</Mousekin_Make_CannonballBulkLarge.jobString>
+	
+	<!-- EN: Make Mousekin firecracker rocket x25 -->
+	<Mousekin_Make_FirecrackerRocketBulkSmall.label>Создать 25 Мышкинский фейерверк</Mousekin_Make_FirecrackerRocketBulkSmall.label>
+	
+	<!-- EN: Make a small batch of firecracker rockets. -->
+	<Mousekin_Make_FirecrackerRocketBulkSmall.description>Сделайте небольшую партию Мышкинский фейерверк.</Mousekin_Make_FirecrackerRocketBulkSmall.description>
+	
+	<!-- EN: Making Mousekin firecracker rockets. -->
+	<Mousekin_Make_FirecrackerRocketBulkSmall.jobString>Создание Мышкинский фейерверк</Mousekin_Make_FirecrackerRocketBulkSmall.jobString>
+	
+	<!-- EN: Make Mousekin firecracker rocket x75 -->
+	<Mousekin_Make_FirecrackerRocketBulkLarge.label>Создать 75 Мышкинский фейерверк</Mousekin_Make_FirecrackerRocketBulkLarge.label>
+	
+	<!-- EN: Make a large batch of firecracker rockets. -->
+	<Mousekin_Make_FirecrackerRocketBulkLarge.description>Сделайте большую партию Мышкинский фейерверк.</Mousekin_Make_FirecrackerRocketBulkLarge.description>
+	
+	<!-- EN: Making Mousekin firecracker rockets. -->
+	<Mousekin_Make_FirecrackerRocketBulkLarge.jobString>Создание Мышкинский фейерверк</Mousekin_Make_FirecrackerRocketBulkLarge.jobString>
 
 </LanguageData>
