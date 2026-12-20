@@ -267,10 +267,10 @@
 	
 	<RecipeDef ParentName="MousekinMakeBallistaBoltBase">
 		<defName>Mousekin_Make_BallistaBoltBulkLarge</defName>
-		<label>Make Mousekin ballista bolt x100</label>
+		<label>Make Mousekin ballista bolt x75</label>
 		<description>Make a large batch of ballista bolts.</description>
 		<jobString>Making Mousekin ballista bolts.</jobString>
-		<workAmount>3600</workAmount>
+		<workAmount>2700</workAmount>
 		<ingredients>
 			<li>
 				<filter>
@@ -278,7 +278,7 @@
 						<li>WoodLog</li>
 					</thingDefs>
 				</filter>
-				<count>64</count>
+				<count>48</count>
 			</li>
 			<li>
 				<filter>
@@ -286,11 +286,11 @@
 						<li>Steel</li>
 					</thingDefs>
 				</filter>
-				<count>12</count>
+				<count>9</count>
 			</li>
 		</ingredients>
 		<products>
-			<Mousekin_Ammo_BallistaBolt>100</Mousekin_Ammo_BallistaBolt>
+			<Mousekin_Ammo_BallistaBolt>75</Mousekin_Ammo_BallistaBolt>
 		</products>
 	</RecipeDef>
 	
@@ -346,10 +346,10 @@
 	
 	<RecipeDef ParentName="MousekinMakeGrapeshotBase">
 		<defName>Mousekin_Make_GrapeshotBulkLarge</defName>
-		<label>Make Mousekin grapeshot x100</label>
+		<label>Make Mousekin grapeshot x75</label>
 		<description>Make a large batch of grapeshot.</description>
 		<jobString>Making Mousekin grapeshot.</jobString>
-		<workAmount>2400</workAmount>
+		<workAmount>1800</workAmount>
 		<ingredients>
 			<li>
 				<filter>
@@ -357,7 +357,7 @@
 						<li>Cloth</li>
 					</thingDefs>
 				</filter>
-				<count>12</count>
+				<count>9</count>
 			</li>
 			<li>
 				<filter>
@@ -365,11 +365,11 @@
 						<li>Steel</li>
 					</thingDefs>
 				</filter>
-				<count>52</count>
+				<count>39</count>
 			</li>
 		</ingredients>
 		<products>
-			<Mousekin_Ammo_Grapeshot>100</Mousekin_Ammo_Grapeshot>
+			<Mousekin_Ammo_Grapeshot>75</Mousekin_Ammo_Grapeshot>
 		</products>
 	</RecipeDef>
 	
@@ -416,10 +416,10 @@
 	
 	<RecipeDef ParentName="MousekinMakeCannonballBase">
 		<defName>Mousekin_Make_CannonballBulkLarge</defName>
-		<label>Make Mousekin cannonball x100</label>
+		<label>Make Mousekin cannonball x75</label>
 		<description>Make a large batch of cannonballs.</description>
 		<jobString>Making Mousekin cannonballs.</jobString>
-		<workAmount>4800</workAmount>
+		<workAmount>3600</workAmount>
 		<ingredients>
 			<li>
 				<filter>
@@ -427,11 +427,11 @@
 						<li>Steel</li>
 					</thingDefs>
 				</filter>
-				<count>200</count>
+				<count>150</count>
 			</li>
 		</ingredients>
 		<products>
-			<Mousekin_Ammo_Cannonball>100</Mousekin_Ammo_Cannonball>
+			<Mousekin_Ammo_Cannonball>75</Mousekin_Ammo_Cannonball>
 		</products>
 	</RecipeDef>
 	
@@ -487,10 +487,10 @@
 	
 	<RecipeDef ParentName="MousekinMakeFirecrackerRocketBase">
 		<defName>Mousekin_Make_FirecrackerRocketBulkLarge</defName>
-		<label>Make Mousekin firecracker rocket x100</label>
+		<label>Make Mousekin firecracker rocket x75</label>
 		<description>Make a large batch of firecracker rockets.</description>
 		<jobString>Making Mousekin firecracker rockets.</jobString>
-		<workAmount>32000</workAmount>
+		<workAmount>24000</workAmount>
 		<ingredients>
 			<li>
 				<filter>
@@ -498,7 +498,7 @@
 						<li>Steel</li>
 					</thingDefs>
 				</filter>
-				<count>80</count>
+				<count>60</count>
 			</li>
 			<li>
 				<filter>
@@ -506,11 +506,11 @@
 						<li>Mousekin_Gunpowder</li>
 					</thingDefs>
 				</filter>
-				<count>400</count>
+				<count>300</count>
 			</li>
 		</ingredients>
 		<products>
-			<Mousekin_Ammo_FirecrackerRocket>100</Mousekin_Ammo_FirecrackerRocket>
+			<Mousekin_Ammo_FirecrackerRocket>75</Mousekin_Ammo_FirecrackerRocket>
 		</products>
 	</RecipeDef>
 	
