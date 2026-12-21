@@ -6,7 +6,7 @@
 	<ThingDef ParentName="IdeoBuildingConsumableBase">
 		<defName>Mousekin_IdeoXmasTree</defName>
 		<label>great pine</label>
-		<description>A giant pine tree, traditionally decorated with ribbons and ornaments as part of Tree Festival celebrations. Can be placed directly on a Mousekin Town Square without obstructing it.</description>
+		<description>A giant pine tree, traditionally decorated with ribbons and ornaments as part of Tree Festival celebrations. Can be placed directly on a Mousekin town square without obstructing it.</description>
 		<ideoBuildingNamerBase>NamerIdeoBuildingMousekinPlaceholder</ideoBuildingNamerBase>
 		<graphicData>
 			<graphicClass>Graphic_Single</graphicClass>
@@ -70,7 +70,7 @@
 	<ThingDef ParentName="IdeoBuildingConsumableBase">
 		<defName>Mousekin_IdeoFlowerDanceOfferings</defName>
 		<label>Ancestral offerings</label>
-		<description>Food, candles and flowers offered in veneration to Mousekin ancestors as part of the Ancestral Flower Dance ritual. Can be placed directly on a Mousekin Town Square without obstructing it.</description>
+		<description>Food, candles and flowers offered in veneration to Mousekin ancestors as part of the Ancestral Flower Dance ritual. Can be placed directly on a Mousekin town square without obstructing it.</description>
 		<ideoBuildingNamerBase>NamerIdeoBuildingMousekinPlaceholder</ideoBuildingNamerBase>
 		<drawerType>MapMeshAndRealTime</drawerType>
 		<tickerType>Normal</tickerType>
@@ -176,7 +176,7 @@
 	<ThingDef ParentName="IdeoBuildingConsumableBase">
 		<defName>Mousekin_IdeoBarbecueTable</defName>
 		<label>Barbecue table</label>
-		<description>A gridiron over a hot fire, accompanied by a wooden table filled with various grilled meats, corn and potatoes, collectively serving as the centerpiece of Countryside Cookout celebrations. Can be placed directly on a Mousekin Town Square without obstructing it.</description>
+		<description>A gridiron over a hot fire, accompanied by a wooden table filled with various grilled meats, corn and potatoes, collectively serving as the centerpiece of Countryside Cookout celebrations. Can be placed directly on a Mousekin town square without obstructing it.</description>
 		<ideoBuildingNamerBase>NamerIdeoBuildingMousekinPlaceholder</ideoBuildingNamerBase>
 		<graphicData>
 			<graphicClass>Graphic_Multi</graphicClass>

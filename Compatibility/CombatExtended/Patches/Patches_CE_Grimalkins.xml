@@ -301,7 +301,7 @@
 			
 			<!-- ========== WEAPONS ========== -->
 			
-			<!-- Yaong-58 Assault Rifle (AK-47) -->
+			<!-- Yaong-58 assault rifle (AK-47) -->
 			
 			<li Class="CombatExtended.PatchOperationMakeGunCECompatible">
 				<defName>Grimalkin_RangedWeapon_Rifle</defName>
@@ -339,7 +339,7 @@
 				<!-- use existing weaponTags -->
 			</li>
 			
-			<!-- Yaong-59 Light Machine Gun (RPK) -->
+			<!-- Yaong-59 light machine gun (RPK) -->
 			
 			<li Class="CombatExtended.PatchOperationMakeGunCECompatible">
 				<defName>Grimalkin_RangedWeapon_Lmg</defName>
@@ -377,7 +377,7 @@
 				<!-- use existing weaponTags -->
 			</li>
 			
-			<!-- Yaong-61 Grenade Launcher (RG-6 design, Milkor MGL stats) -->
+			<!-- Yaong-61 grenade launcher (RG-6 design, Milkor MGL stats) -->
 			
 			<li Class="CombatExtended.PatchOperationMakeGunCECompatible">
 				<defName>Grimalkin_RangedWeapon_GrenadeLauncher</defName>
@@ -421,7 +421,7 @@
 				<!-- use existing weaponTags -->
 			</li>
 			
-			<!-- Yaong-75 Sniper Rifle (Dragunov sniper rifle / SVD) -->
+			<!-- Yaong-75 sniper rifle (Dragunov sniper rifle / SVD) -->
 			
 			<li Class="CombatExtended.PatchOperationMakeGunCECompatible">
 				<defName>Grimalkin_RangedWeapon_Sniper</defName>
@@ -494,7 +494,7 @@
 				<!-- use existing weaponTags -->
 			</li>
 			
-			<!-- Yaong-23 Shotgun (KS-23M) -->
+			<!-- Yaong-23 shotgun (KS-23M) -->
 			
 			<li Class="CombatExtended.PatchOperationMakeGunCECompatible">
 				<defName>Grimalkin_RangedWeapon_Shotgun</defName>
@@ -568,7 +568,7 @@
 				<!-- use existing weaponTags -->
 			</li>
 						
-			<!-- Yaong-66 Service Pistol (Makarov) --> 
+			<!-- Yaong-66 service pistol (Makarov) --> 
 			
 			<li Class="CombatExtended.PatchOperationMakeGunCECompatible">
 				<defName>Grimalkin_RangedWeapon_Pistol</defName>

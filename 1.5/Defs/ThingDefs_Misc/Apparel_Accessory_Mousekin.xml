@@ -5,7 +5,7 @@
 
 	<ThingDef ParentName="Mousekin_AccessoryMakeableBase">
 		<defName>Mousekin_GlassesSmall</defName>
-		<label>Mousekin Pince-Nez Glasses</label>
+		<label>Mousekin Pince-Nez glasses</label>
 		<description>A pair of spectacles with small round lenses, designed to sit directly on the wearer’s nose. Often worn by elderly Mousekins to compensate for their poor eyesight in old age - or to inspire respect from younger Mousekins.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinGlassesSmall/MousekinGlassesSmall</texPath>
@@ -55,7 +55,7 @@
 
 	<ThingDef ParentName="Mousekin_AccessoryMakeableBase">
 		<defName>Mousekin_GlassesLarge</defName>
-		<label>Mousekin Research Glasses</label>
+		<label>Mousekin research glasses</label>
 		<description>A pair of spectacles with large round lenses, designed to specifically fit the unique head and ear anatomy of Mousekins. Often worn by Mousekins with myopia, these glasses help increase research speed and are required to unlock high level Mousekin research projects - as well as making the wearer look and feel smarter.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinGlassesLarge/MousekinGlassesLarge</texPath>
@@ -108,7 +108,7 @@
 
 	<ThingDef ParentName="Mousekin_AccessoryMakeableBase">
 		<defName>Mousekin_BackpackWicker</defName>
-		<label>Mousekin Wicker Backpack</label>
+		<label>Mousekin wicker backpack</label>
 		<description>A wicker basket with shoulder straps, often used by Mousekin peasants to transport crops to storehouses. Has a large carrying capacity but is less durable than a leather backpack.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinBackpackWicker/MousekinBackpackWicker</texPath>
@@ -160,7 +160,7 @@
 	
 	<ThingDef ParentName="Mousekin_AccessoryMakeableBase">
 		<defName>Mousekin_BackpackLeather</defName>
-		<label>Mousekin Leather Backpack</label>
+		<label>Mousekin leather backpack</label>
 		<description>A durable leather bag with shoulder straps, multiple compartments and a simple canteen tankard, ideal for Mousekins undertaking long journeys through the wilderness.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinBackpackLeather/MousekinBackpackLeather</texPath>

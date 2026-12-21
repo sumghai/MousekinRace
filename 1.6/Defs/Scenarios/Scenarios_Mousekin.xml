@@ -128,42 +128,42 @@
 					<count>2</count>
 				</li>
 				
-				<!-- Mousekin Axe, for cutting down trees -->
+				<!-- Mousekin axe, for cutting down trees -->
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
 					<thingDef>Mousekin_MeleeWeapon_Axe</thingDef>
 					<count>1</count>
 				</li>
 				
-				<!-- Mousekin Dagger, for early self-defense -->
+				<!-- Mousekin dagger, for early self-defense -->
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
 					<thingDef>Mousekin_MeleeWeapon_Dagger</thingDef>
 					<count>1</count>
 				</li>
 				
-				<!-- Mousekin Hammer, for blacksmithing -->
+				<!-- Mousekin hammer, for blacksmithing -->
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
 					<thingDef>Mousekin_MeleeWeapon_HammerMetal</thingDef>
 					<count>1</count>
 				</li>
 				
-				<!-- Mousekin Mallet, for wood and stoneworking -->
+				<!-- Mousekin mallet, for wood and stoneworking -->
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
 					<thingDef>Mousekin_MeleeWeapon_HammerWood</thingDef>
 					<count>1</count>
 				</li>
 				
-				<!-- Mousekin Hoe, for cultivating crops -->
+				<!-- Mousekin hoe, for cultivating crops -->
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
 					<thingDef>Mousekin_MeleeWeapon_Hoe</thingDef>
 					<count>1</count>
 				</li>
 				
-				<!-- Mousekin Pickaxe, for mining -->
+				<!-- Mousekin pickaxe, for mining -->
 				<li Class="ScenPart_StartingThing_Defined">
 					<def>StartingThing_Defined</def>
 					<thingDef>Mousekin_MeleeWeapon_Pickaxe</thingDef>

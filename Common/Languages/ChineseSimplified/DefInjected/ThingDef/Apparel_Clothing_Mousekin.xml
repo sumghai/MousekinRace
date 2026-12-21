@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LanguageData>		<!-- EN: Mousekin Settler’s Outfit -->
+<LanguageData>		<!-- EN: Mousekin settler’s outfit -->
 	<Mousekin_ApparelSettlerOutfit.label>白鼠族殖民服装</Mousekin_ApparelSettlerOutfit.label>
 	
 	<!-- EN: A simple shirt, pair of trousers and a vest, typically worn by Mousekin settlers and homesteaders. -->
 	<Mousekin_ApparelSettlerOutfit.description>一件简单的衬衫、一条裤子和一件背心，通常由白鼠族定居者和自耕农穿着。</Mousekin_ApparelSettlerOutfit.description>
 	
-	<!-- EN: Mousekin Settler’s Dress -->
+	<!-- EN: Mousekin settler’s dress -->
 	<Mousekin_ApparelSettlerDress.label>白鼠族殖民裙装</Mousekin_ApparelSettlerDress.label>
 	
 	<!-- EN: A simple full-body dress with an apron and shawl, typically worn by Mousekin settlers and homesteaders. -->
 	<Mousekin_ApparelSettlerDress.description>一种带有围裙和披肩的简单全身裙，通常由白鼠族定居者和自耕农穿着。</Mousekin_ApparelSettlerDress.description>
 	
-	<!-- EN: Mousekin Worker’s Outfit -->
+	<!-- EN: Mousekin worker’s outfit -->
 	<Mousekin_ApparelWorkerOutfit.label>白鼠族劳工服装</Mousekin_ApparelWorkerOutfit.label>
 	
 	<!-- EN: A simple shirt, pair of trousers and a brown vest, typically worn by Mousekin peasants and laborers. -->
 	<Mousekin_ApparelWorkerOutfit.description>一件简单的衬衫、一条裤子和一件棕色背心，通常由白鼠族农民和劳工穿的。</Mousekin_ApparelWorkerOutfit.description>
 	
-	<!-- EN: Mousekin Worker’s Dress -->
+	<!-- EN: Mousekin worker’s dress -->
 	<Mousekin_ApparelWorkerDress.label>白鼠族劳工裙装</Mousekin_ApparelWorkerDress.label>
 	
 	<!-- EN: A blouse and bodice paired with a dress, typically worn by Mousekin peasants, laborers and domestic servants. -->
 	<Mousekin_ApparelWorkerDress.description>一件与连衣裙搭配的衬衫和紧身胸衣，通常由白鼠族农民、劳工和家庭佣人穿着。</Mousekin_ApparelWorkerDress.description>
 	
-	<!-- EN: Mousekin Craftsman’s Outfit -->
+	<!-- EN: Mousekin craftsman’s outfit -->
 	<Mousekin_ApparelCraftsmanOutfit.label>白鼠族工匠服装</Mousekin_ApparelCraftsmanOutfit.label>
 	
 	<!-- EN: A loose shirt and trousers protected by a hard-wearing craftsman's apron, practical for all sorts of crafting. Increases the wearer's general labor speed. -->
 	<Mousekin_ApparelCraftsmanOutfit.description>一件宽松的衬衫、一条裤子和耐磨的工匠围裙，适合各种工艺。可提升佩戴者的一般工作速度。</Mousekin_ApparelCraftsmanOutfit.description>
 	
-	<!-- EN: Mousekin Cloak -->
+	<!-- EN: Mousekin cloak -->
 	<Mousekin_ApparelCloak.label>白鼠族披风</Mousekin_ApparelCloak.label>
 	
 	<!-- EN: A simple hooded cloak worn by Mousekin villagers or travellers in colder climates. -->
@@ -38,7 +38,7 @@
 	<!-- EN: hood -->
 	<Mousekin_ApparelCloak.comps.CompApparelWithAttachedHeadgear.attachedHeadgearLabel>兜帽</Mousekin_ApparelCloak.comps.CompApparelWithAttachedHeadgear.attachedHeadgearLabel>
 	
-	<!-- EN: Mousekin Frontier Jacket -->
+	<!-- EN: Mousekin frontier jacket -->
 	<Mousekin_ApparelFrontierJacket.label>白鼠族边疆夹克</Mousekin_ApparelFrontierJacket.label>
 	
 	<!-- EN: A hard-wearing jacket, ideal for those travelling through the wilderness without attracting too much attention from predators and opportunistic pirates. -->
@@ -59,25 +59,25 @@
 	<!-- EN: hood -->
 	<Mousekin_ApparelGuardenerRobe.comps.CompApparelWithAttachedHeadgear.attachedHeadgearLabel>兜帽</Mousekin_ApparelGuardenerRobe.comps.CompApparelWithAttachedHeadgear.attachedHeadgearLabel>
 	
-	<!-- EN: Mousekin Nun’s Habit -->
+	<!-- EN: Mousekin nun’s habit -->
 	<Mousekin_ApparelNunHabit.label>白鼠族修女袍</Mousekin_ApparelNunHabit.label>
 	
 	<!-- EN: A demure habit, practical for administering religious rites as well as caring for the sick and orphaned. -->
 	<Mousekin_ApparelNunHabit.description>一种端庄的长袍，适用于主持宗教仪式以及照顾病人和孤儿。</Mousekin_ApparelNunHabit.description>
 	
-	<!-- EN: Mousekin Priest’s Cassock -->
+	<!-- EN: Mousekin priest’s cassock -->
 	<Mousekin_ApparelPriestCassock.label>白鼠族牧师法衣</Mousekin_ApparelPriestCassock.label>
 	
 	<!-- EN: An ankle-length tunic with the distinctive cleric collar, which inspires respect for its wearer. -->
 	<Mousekin_ApparelPriestCassock.description>一件长及脚踝的牧师领长袍，可激发对穿著者的尊重。</Mousekin_ApparelPriestCassock.description>
 	
-	<!-- EN: Mousekin Gambeson -->
+	<!-- EN: Mousekin gambeson -->
 	<Mousekin_ApparelGambeson.label>白鼠族填充布甲</Mousekin_ApparelGambeson.label>
 	
 	<!-- EN: A thick, padded defensive jacket and pair of trousers worn by Mousekin soldiers, squires and knights, designed to cushion blows to plate armor. Comfortable to wear in cold climates. -->
 	<Mousekin_ApparelGambeson.description>一件厚实的带衬垫的防御夹克和一条裤子，旨在缓冲对板甲的打击，由白鼠族士兵、侍从和骑士穿着。在寒冷的气候下穿着舒适。</Mousekin_ApparelGambeson.description>
 	
-	<!-- EN: Mousekin Slave Rags -->
+	<!-- EN: Mousekin slave rags -->
 	<Mousekin_ApparelSlave.label>白鼠族奴隶烂布衣</Mousekin_ApparelSlave.label>
 	
 	<!-- EN: A worn old flour sack with crude holes cut for the arms and the head, worn by Mousekin slaves to protect what little dignity they have left in their short, miserable lives. -->

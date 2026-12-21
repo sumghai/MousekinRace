@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-	<!-- EN: Mousekin Hunter’s Crossbow -->
+	<!-- EN: Mousekin hunter’s crossbow -->
 	<Mousekin_RangedWeapon_Crossbow.label>마우스킨 사냥꾼의 석궁</Mousekin_RangedWeapon_Crossbow.label>
 	
 	<!-- EN: A ranged weapon that elastically launches wooden bolts at distant targets.\n\nThis particular crossbow is mainly used for hunting or self-defense, firing one bolt at a time using fiber or sinew strings under tension, and comes with a miniature crank wheel to allow the relatively weak Mousekins to quickly and easily draw the bow after firing. Its grip and trigger are too small for a human to wield and operate properly. -->
@@ -10,10 +10,10 @@
 	<!-- EN: stirrup -->
 	<Mousekin_RangedWeapon_Crossbow.tools.0.label>등자</Mousekin_RangedWeapon_Crossbow.tools.0.label>
 	
-	<!-- EN: Mousekin Hunter’s Crossbow -->
+	<!-- EN: Mousekin hunter’s crossbow -->
 	<Mousekin_RangedWeapon_Crossbow.verbs.Verb_Shoot.label>마우스킨 사냥꾼의 석궁</Mousekin_RangedWeapon_Crossbow.verbs.Verb_Shoot.label>
 	
-	<!-- EN: Mousekin Automatic Crossbow -->
+	<!-- EN: Mousekin automatic crossbow -->
 	<Mousekin_RangedWeapon_CrossbowAuto.label>마우스킨 자동 석궁</Mousekin_RangedWeapon_CrossbowAuto.label>
 	
 	<!-- EN: A ranged weapon that elastically launches wooden bolts at distant targets.\n\nThis particular crossbow is mainly used in combat, firing multiple bolts in quick succession from a removable drum magazine using fiber or sinew strings under tension, and uses a wind-up spring mechanism to automatically reload and fire the next shot. Its grip and trigger are too small for a human to wield and operate properly. -->
@@ -22,10 +22,10 @@
 	<!-- EN: stirrup -->
 	<Mousekin_RangedWeapon_CrossbowAuto.tools.0.label>등자</Mousekin_RangedWeapon_CrossbowAuto.tools.0.label>
 	
-	<!-- EN: Mousekin Automatic Crossbow -->
+	<!-- EN: Mousekin automatic crossbow -->
 	<Mousekin_RangedWeapon_CrossbowAuto.verbs.Verb_Shoot.label>마우스킨 자동 석궁</Mousekin_RangedWeapon_CrossbowAuto.verbs.Verb_Shoot.label>
 	
-	<!-- EN: Mousekin Musket -->
+	<!-- EN: Mousekin musket -->
 	<Mousekin_RangedWeapon_MusketLong.label>마우스킨 머스킷</Mousekin_RangedWeapon_MusketLong.label>
 	
 	<!-- EN: A slow-firing firearm that propels small, smooth cast iron balls at distant targets, with a longer effective range and greater damage than crossbows. Its grip and trigger are too small for a human to wield and operate properly. -->
@@ -37,13 +37,13 @@
 	<!-- EN: barrel -->
 	<Mousekin_RangedWeapon_MusketLong.tools.1.label>총열</Mousekin_RangedWeapon_MusketLong.tools.1.label>
 	
-	<!-- EN: Mousekin Musket -->
+	<!-- EN: Mousekin musket -->
 	<Mousekin_RangedWeapon_MusketLong.verbs.Verb_ShootWithSmoke.label>마우스킨 머스킷</Mousekin_RangedWeapon_MusketLong.verbs.Verb_ShootWithSmoke.label>
 	
-	<!-- EN: Mousekin Blunderbuss -->
+	<!-- EN: Mousekin blunderbuss -->
 	<Mousekin_RangedWeapon_MusketShort.label>마우스킨 나팔총</Mousekin_RangedWeapon_MusketShort.label>
 	
-	<!-- EN: A slow-firing firearm shorter than the regular Mousekin Musket, with a comparably shorter effective range but capable of great damage against armored targets. Its grip and trigger are too small for a human to wield and operate properly. -->
+	<!-- EN: A slow-firing firearm shorter than the regular Mousekin musket, with a comparably shorter effective range but capable of great damage against armored targets. Its grip and trigger are too small for a human to wield and operate properly. -->
 	<Mousekin_RangedWeapon_MusketShort.description>일반 마우스킨 머스킷보다 발사 속도가 짧은 총기로 유효 사거리가 비교적 짧지만 장갑을 낀 표적에 큰 피해를 줄 수 있습니다. 손잡이와 방아쇠는 사람이 제대로 휘두르고 작동하기에는 너무 작습니다.</Mousekin_RangedWeapon_MusketShort.description>
 	
 	<!-- EN: stock -->
@@ -52,7 +52,7 @@
 	<!-- EN: barrel -->
 	<Mousekin_RangedWeapon_MusketShort.tools.1.label>총열</Mousekin_RangedWeapon_MusketShort.tools.1.label>
 	
-	<!-- EN: Mousekin Blunderbuss -->
+	<!-- EN: Mousekin blunderbuss -->
 	<Mousekin_RangedWeapon_MusketShort.verbs.Verb_ShootWithSmoke.label>마우스킨 나팔총</Mousekin_RangedWeapon_MusketShort.verbs.Verb_ShootWithSmoke.label>
 	
 	<!-- EN: Mousekin Acorn Grenade -->

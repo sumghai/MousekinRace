@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 	
-	<!-- EN: Yaong-58 Assault Rifle -->
+	<!-- EN: Yaong-58 assault rifle -->
 	<Grimalkin_RangedWeapon_Rifle.label>야옹-58 돌격소총</Grimalkin_RangedWeapon_Rifle.label>
 	
 	<!-- EN: A robust, durable assault rifle manufactured by the Grimalkin Dominion as a reproduction of the Old Earth Soviet AK-47 design, and the standard-issue weapon of Grimalkin riflemen. -->	
@@ -13,10 +13,10 @@
 	<!-- EN: barrel -->
 	<Grimalkin_RangedWeapon_Rifle.tools.1.label>총열</Grimalkin_RangedWeapon_Rifle.tools.1.label>
 	
-	<!-- EN: Yaong-59 Light Machine Gun -->
+	<!-- EN: Yaong-59 light machine gun -->
 	<Grimalkin_RangedWeapon_Lmg.label>야옹-59 경기관총</Grimalkin_RangedWeapon_Lmg.label>
 	
-	<!-- EN: A light machine gun based on the Grimalkin Yaong-58 Assault Rifle, with a strengthened receiver and drum magazine allowing Grimalkin machine gunners to effectively suppress enemy formations. -->
+	<!-- EN: A light machine gun based on the Grimalkin Yaong-58 assault rifle, with a strengthened receiver and drum magazine allowing Grimalkin machine gunners to effectively suppress enemy formations. -->
 	<Grimalkin_RangedWeapon_Lmg.description>그리말킨 야옹-58 돌격소총을 기반으로 한 경기관총으로, 강화된 리시버와 드럼 탄창을 장착하여 그리말킨 기관총 사수들이 적 부대를 효과적으로 제압할 수 있게 한다.</Grimalkin_RangedWeapon_Lmg.description>
 	
 	<!-- EN: stock -->
@@ -25,7 +25,7 @@
 	<!-- EN: barrel -->
 	<Grimalkin_RangedWeapon_Lmg.tools.1.label>총열</Grimalkin_RangedWeapon_Lmg.tools.1.label>
 	
-	<!-- EN: Yaong-61 Grenade Launcher -->
+	<!-- EN: Yaong-61 grenade launcher -->
 	<Grimalkin_RangedWeapon_GrenadeLauncher.label>야옹-61 유탄 발사기</Grimalkin_RangedWeapon_GrenadeLauncher.label>
 	
 	<!-- EN: A six-shot, revolver-type grenade launcher with a retractable stock for compact storage, used by Grimalkin grenadiers to break up enemy formations or destroy light walls and barricades. -->
@@ -37,10 +37,10 @@
 	<!-- EN: barrel -->
 	<Grimalkin_RangedWeapon_GrenadeLauncher.tools.1.label>총열</Grimalkin_RangedWeapon_GrenadeLauncher.tools.1.label>
 	
-	<!-- EN: Yaong-75 Sniper Rifle -->
+	<!-- EN: Yaong-75 sniper rifle -->
 	<Grimalkin_RangedWeapon_Sniper.label>야옹-75 저격소총</Grimalkin_RangedWeapon_Sniper.label>
 	
-	<!-- EN: A semi-automatic sniper rifle based on the Grimalkin Yaong-58 Assault Rifle and equipped with 4x20 optics, allowing Grimalkin snipers to engage high-value targets at range with impunity. -->
+	<!-- EN: A semi-automatic sniper rifle based on the Grimalkin Yaong-58 assault rifle and equipped with 4x20 optics, allowing Grimalkin snipers to engage high-value targets at range with impunity. -->
 	<Grimalkin_RangedWeapon_Sniper.description>그림알킨 야옹-58 돌격소총을 기반으로 한 반자동 저격소총으로, 4배율 20mm 광학 장치를 장착하여 그림알킨 저격수들이 원거리에서 고가치 표적을 안전하게 사격할 수 있게 한다.</Grimalkin_RangedWeapon_Sniper.description>
 	
 	<!-- EN: stock -->
@@ -61,7 +61,7 @@
 	<!-- EN: barrel -->
 	<Grimalkin_RangedWeapon_Smg.tools.1.label>총열</Grimalkin_RangedWeapon_Smg.tools.1.label>
 	
-	<!-- EN: Yaong-23 Shotgun -->
+	<!-- EN: Yaong-23 shotgun -->
 	<Grimalkin_RangedWeapon_Shotgun.label>야옹-23 산탄총</Grimalkin_RangedWeapon_Shotgun.label>
 	
 	<!-- EN: A large caliber pump-action shotgun used by elite Grimalkin stormtroopers for close-quarters combat. -->
@@ -82,7 +82,7 @@
 	<!-- EN: barrel -->
 	<Grimalkin_RangedWeapon_Rpg.tools.0.label>총열</Grimalkin_RangedWeapon_Rpg.tools.0.label>
 	
-	<!-- EN: Yaong-66 Service Pistol -->
+	<!-- EN: Yaong-66 service pistol -->
 	<Grimalkin_RangedWeapon_Pistol.label>야옹-66 권총</Grimalkin_RangedWeapon_Pistol.label>
 	
 	<!-- EN: A compact semi-automatic pistol manufactured by the Grimalkin Dominion as a reproduction of the Old Earth Soviet Makarov design, carried by Grimalkin generals, officers and support staff. -->

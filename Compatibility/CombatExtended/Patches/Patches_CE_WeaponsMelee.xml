@@ -21,7 +21,7 @@
 				</value>
 			</li>
 
-			<!-- Mousekin Axe -->
+			<!-- Mousekin axe -->
 
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/ThingDef[defName="Mousekin_MeleeWeapon_Axe"]/statBases</xpath>
@@ -72,7 +72,7 @@
 				</value>
 			</li>
 
-			<!-- Mousekin Cleaver -->
+			<!-- Mousekin cleaver -->
 
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/ThingDef[defName="Mousekin_MeleeWeapon_Cleaver"]/statBases</xpath>
@@ -121,7 +121,7 @@
 				</value>
 			</li>
 
-			<!-- Mousekin Dagger -->
+			<!-- Mousekin dagger -->
 
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/ThingDef[defName="Mousekin_MeleeWeapon_Dagger"]/statBases</xpath>
@@ -170,7 +170,7 @@
 				</value>
 			</li>
 
-			<!-- Mousekin Hammer -->
+			<!-- Mousekin hammer -->
 
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/ThingDef[defName="Mousekin_MeleeWeapon_HammerMetal"]/statBases</xpath>
@@ -219,7 +219,7 @@
 				</value>
 			</li>
 
-			<!-- Mousekin Mallet -->
+			<!-- Mousekin mallet -->
 
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/ThingDef[defName="Mousekin_MeleeWeapon_HammerWood"]/statBases</xpath>
@@ -268,7 +268,7 @@
 				</value>
 			</li>
 
-			<!-- Mousekin Hoe -->
+			<!-- Mousekin hoe -->
 
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/ThingDef[defName="Mousekin_MeleeWeapon_Hoe"]/statBases</xpath>
@@ -329,7 +329,7 @@
 				</value>
 			</li>
 
-			<!-- Mousekin Pickaxe -->
+			<!-- Mousekin pickaxe -->
 
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/ThingDef[defName="Mousekin_MeleeWeapon_Pickaxe"]/statBases</xpath>
@@ -389,7 +389,7 @@
 				</value>
 			</li>
 
-			<!-- Mousekin Pike (base abstract) -->
+			<!-- Mousekin pike (base abstract) -->
 
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/ThingDef[@Name="Mousekin_MeleeWeapon_PikeBase"]/statBases</xpath>
@@ -488,7 +488,7 @@
 			</li>
 
 
-			<!-- Mousekin Pitchfork -->
+			<!-- Mousekin pitchfork -->
 
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/ThingDef[defName="Mousekin_MeleeWeapon_Pitchfork"]/statBases</xpath>

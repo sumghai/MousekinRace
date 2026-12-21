@@ -1,43 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-	<!-- EN: Mousekin Straw Hat -->
+	<!-- EN: Mousekin straw hat -->
 	<Mousekin_HatStraw.label>白鼠族草帽</Mousekin_HatStraw.label>
 
 	<!-- EN: A wide-brimmed hat woven from straw, worn by Mousekin peasants and laborers as sun protection. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HatStraw.description>一种用稻草编织的宽边帽，由白鼠族农民和劳工用来防晒戴的。有可容纳白鼠族耳朵的孔。</Mousekin_HatStraw.description>
 
-	<!-- EN: Mousekin Headscarf -->
+	<!-- EN: Mousekin headscarf -->
 	<Mousekin_HatHeadscarf.label>白鼠族头巾</Mousekin_HatHeadscarf.label>
 
 	<!-- EN: A piece of cloth that covers the top, sides and back of the head, worn by female Mousekin peasants and laborers to keep hair out of the way during work. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HatHeadscarf.description>一种盖住头顶、两侧和后脑勺的布，由白鼠族女性农民和劳工戴在头上，以防止头发在工作时遮住脸。有可容纳白鼠族耳朵的孔。</Mousekin_HatHeadscarf.description>
 	
-	<!-- EN: Mousekin Frontier Hat -->
+	<!-- EN: Mousekin frontier hat -->
 	<Mousekin_HatFrontier.label>白鼠族边疆帽</Mousekin_HatFrontier.label>
 	
 	<!-- EN: A hard-wearing leather hat with a wide brim that offers protection from both sunlight and rain - as well as making the wearer look more mysterious and tough. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HatFrontier.description>一顶耐磨的皮帽，帽沿宽阔，既能防晒又能防雨，还能让配戴者看起来更加神秘坚毅。有可容纳白鼠族耳朵的孔。</Mousekin_HatFrontier.description>
 
-	<!-- EN: Mousekin Nun’s Veil -->
+	<!-- EN: Mousekin nun’s veil -->
 	<Mousekin_HatNunVeil.label>白鼠族修女头巾</Mousekin_HatNunVeil.label>
 
 	<!-- EN: A demure veil worn by Mousekin nuns to keep hair out of their faces while administering rites, as well as caring for the sick and orphaned. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HatNunVeil.description>一种端庄的头巾，由白鼠族修女佩戴，以防止头发在主持仪式或照顾病人和孤儿时遮住脸。有可容纳白鼠族耳朵的孔。</Mousekin_HatNunVeil.description>
 
-	<!-- EN: Mousekin Kettle Hat -->
+	<!-- EN: Mousekin kettle hat -->
 	<Mousekin_HelmetKettle.label>白鼠族锅盖盔</Mousekin_HelmetKettle.label>
 
 	<!-- EN: A wide-brimmed steel helmet that protects the top of the head from most injuries, while leaving the lower head and face exposed to maximise visibility and comfort. Worn by Mousekin crossbowmen, it is named for its resemblance to a type of common cooking vessel. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HelmetKettle.description>一种宽边钢制头盔，可保护头顶免受大多数伤害，同时让下部头部和面部暴露在外，以最大限度地提高视野和舒适度。由白鼠族弩手所佩戴，因形似普通炊具而得名。有可容纳白鼠族耳朵的孔。</Mousekin_HelmetKettle.description>
 
-	<!-- EN: Mousekin Morion Helmet -->
+	<!-- EN: Mousekin morion helmet -->
 	<Mousekin_HelmetMorion.label>白鼠族莫里恩头盔</Mousekin_HelmetMorion.label>
 
 	<!-- EN: A flat-brimmed and crested steel helmet that protects the top of the head from most injuries, while leaving the lower head and face exposed to maximise visibility and comfort. Worn by Mousekin pikemen and Mouseketeers. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HelmetMorion.description>一种平边带顶饰钢制头盔，可保护头顶免受大多数伤害，同时让下部头部和脸部暴露在外，以最大限度地提高视野和舒适度。由白鼠族长枪兵和鸟铳手佩戴。有可容纳白鼠族耳朵的孔。</Mousekin_HelmetMorion.description>
 
-	<!-- EN: Mousekin Knight's Helmet -->
+	<!-- EN: Mousekin knight's helmet -->
 	<Mousekin_HelmetKnight.label>白鼠族骑士头盔</Mousekin_HelmetKnight.label>
 
 	<!-- EN: A medieval plate helmet worn by Mousekin knights, with a pivoting visor offering visibility without compromising protection. Has holes to accommodate Mousekin ears. -->
@@ -49,7 +49,7 @@
 	<!-- EN: Open or close the helmet's visor. -->
 	<Mousekin_HelmetKnight.comps.CompApparelWithAltStateGraphics.toggleDesc>打开或关上头盔的面罩。</Mousekin_HelmetKnight.comps.CompApparelWithAltStateGraphics.toggleDesc>
 
-	<!-- EN: Mousekin Woodsman’s Bycocket -->
+	<!-- EN: Mousekin Woodsman’s bycocket -->
 	<Mousekin_HatWoodsman.label>白鼠族樵夫尖帽</Mousekin_HatWoodsman.label>
 
 	<!-- EN: A fabric hat with a pointed front and a wide, upturned brim at the back, often adorned with feathers. Originally worn by Mousekin woodsmen, these have now been adopted by Mousekin revolutionaries. -->
@@ -70,7 +70,7 @@
 	<!-- EN: Veil Back -->
 	<Mousekin_HatNunVeilBack.label>白鼠族修女头巾(背层)</Mousekin_HatNunVeilBack.label>
 
-	<!-- EN: Back of the Mousekin Nun’s Veil. -->
+	<!-- EN: Back of the Mousekin nun’s veil. -->
 	<Mousekin_HatNunVeilBack.description>白鼠族修女头巾的背层</Mousekin_HatNunVeilBack.description>
 	
 </LanguageData>

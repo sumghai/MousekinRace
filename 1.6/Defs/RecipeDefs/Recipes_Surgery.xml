@@ -40,13 +40,13 @@
 
 	<RecipeDef ParentName="MousekinSurgeryInstallBodyPartProstheticBase">
 		<defName>Mousekin_InstallProstheticClothEar</defName>
-		<label>Install Cloth Mousekin Ear</label>
-		<description>Install a cloth Mousekin ear.</description>
+		<label>Install Cloth Mousekin ear</label>
+		<description>Install a Cloth Mousekin ear.</description>
 		<descriptionHyperlinks>
 			<ThingDef>Mousekin_ProstheticClothEar</ThingDef>
 			<HediffDef>Mousekin_ProstheticClothEar</HediffDef>
 		</descriptionHyperlinks>
-		<jobString>Installing Cloth Mousekin Ear.</jobString>
+		<jobString>Installing Cloth Mousekin ear.</jobString>
 		<workAmount>2000</workAmount>
 		<ingredients>
 			<li>
@@ -71,13 +71,13 @@
 
 	<RecipeDef ParentName="MousekinSurgeryInstallBodyPartProstheticBase">
 		<defName>Mousekin_InstallProstheticClothTail</defName>
-		<label>Install Cloth Mousekin Tail</label>
-		<description>Install a cloth Mousekin tail.</description>
+		<label>Install Cloth Mousekin tail</label>
+		<description>Install a Cloth Mousekin tail.</description>
 		<descriptionHyperlinks>
 			<ThingDef>Mousekin_ProstheticClothTail</ThingDef>
 			<HediffDef>Mousekin_ProstheticClothTail</HediffDef>
 		</descriptionHyperlinks>
-		<jobString>Installing Cloth Mousekin Tail.</jobString>
+		<jobString>Installing Cloth Mousekin tail.</jobString>
 		<workAmount>2000</workAmount>
 		<ingredients>
 			<li>
@@ -104,12 +104,12 @@
 
 	<RecipeDef ParentName="MousekinSurgeryInstallBodyPartNaturalBase">
 		<defName>Mousekin_InstallNaturalEar</defName>
-		<label>Install Mousekin Ear</label>
+		<label>Install Mousekin ear</label>
 		<description>Install a biological Mousekin ear.</description>
 		<descriptionHyperlinks>
 			<ThingDef>Mousekin_BodyPartEar</ThingDef>
 		</descriptionHyperlinks>
-		<jobString>Installing Mousekin Ear</jobString>
+		<jobString>Installing Mousekin ear</jobString>
 		<workAmount>2000</workAmount>
 		<ingredients>
 			<li>
@@ -133,12 +133,12 @@
 
 	<RecipeDef ParentName="MousekinSurgeryInstallBodyPartNaturalBase">
 		<defName>Mousekin_InstallNaturalTail</defName>
-		<label>Install Mousekin Tail</label>
+		<label>Install Mousekin tail</label>
 		<description>Install a biological Mousekin tail.</description>
 		<descriptionHyperlinks>
 			<ThingDef>Mousekin_BodyPartTail</ThingDef>
 		</descriptionHyperlinks>
-		<jobString>Installing Mousekin Tail</jobString>
+		<jobString>Installing Mousekin tail</jobString>
 		<workAmount>2000</workAmount>
 		<ingredients>
 			<li>

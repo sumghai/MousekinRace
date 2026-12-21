@@ -754,7 +754,7 @@
 	<ThingDef ParentName="Mousekin_ProductionBuildingBase">
 		<defName>Mousekin_CheesePress</defName>
 		<label>Mousekin cheese press</label>
-		<description>A wooden device for pressing whey from milk curds to make wheels of Cloverbury Cheese.</description>
+		<description>A wooden device for pressing whey from milk curds to make wheels of Cloverbury cheese.</description>
 		<drawerType>MapMeshAndRealTime</drawerType>
 		<tickerType>Rare</tickerType>
 		<graphicData>

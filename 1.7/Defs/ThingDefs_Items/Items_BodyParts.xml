@@ -43,7 +43,7 @@
 
 	<ThingDef ParentName="MousekinBodyPartProstheticBase">
 		<defName>Mousekin_ProstheticClothEar</defName>
-		<label>Cloth Mousekin Ear</label>
+		<label>Cloth Mousekin ear</label>
 		<description>A fake Mousekin ear sewn from cloth.\n\nMousekins take great pride in their large rounded ears, as their presence (or absence) greatly affects their standing in Mousekin society. Those who have lost their natural ears through injury or disease wear fake ears to hide their humiliating disfigurement.</description>
 		<graphicData>
 			<texPath>Things/Items/BodyPartsArtificial/Mousekin_ProstheticClothEar</texPath>
@@ -65,7 +65,7 @@
 
 	<ThingDef ParentName="MousekinBodyPartProstheticBase">
 		<defName>Mousekin_ProstheticClothTail</defName>
-		<label>Cloth Mousekin Tail</label>
+		<label>Cloth Mousekin tail</label>
 		<description>A fake Mousekin tail made from cloth twisted and braided into rope.\n\nLike ordinary non-humanoid mice, Mousekins use their tails for balance while moving. Those who have lost their natural tails through injury and disease wear fake tails, and while the non-living rope tail does not fully restore their loss of balancing ability, it at least attracts less attention than a stump.</description>
 		<graphicData>
 			<texPath>Things/Items/BodyPartsArtificial/Mousekin_ProstheticClothTail</texPath>
@@ -89,7 +89,7 @@
 
 	<ThingDef ParentName="MousekinBodyPartNaturalBase">
 		<defName>Mousekin_BodyPartEar</defName>
-		<label>Mousekin Ear</label>
+		<label>Mousekin ear</label>
 		<description>A biological Mousekin ear, most likely harvested from a dead or unwilling Mousekin.\n\nBesides allowing Mousekins to pick up quiet, distant sounds, large rounded ears represent a Mousekin’s personal honor, dignity and standing in their society, and this replacement ear fully restores their loss of hearing ability as well as their social status.</description>
 		<graphicData>
 			<texPath>Things/Items/BodyPartsOrganic/Mousekin_BodyPartEar</texPath>
@@ -105,7 +105,7 @@
 
 	<ThingDef ParentName="MousekinBodyPartNaturalBase">
 		<defName>Mousekin_BodyPartTail</defName>
-		<label>Mousekin Tail</label>
+		<label>Mousekin tail</label>
 		<description>A biological Mousekin tail, most likely harvested from a dead or unwilling Mousekin.\n\nLike ordinary non-humanoid mice, Mousekins use their tails for balance while moving, and this replacement tail fully restores their loss of balancing ability.</description>
 		<graphicData>
 			<texPath>Things/Items/BodyPartsOrganic/Mousekin_BodyPartTail</texPath>

@@ -1,43 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-	<!-- EN: Mousekin Straw Hat -->
+	<!-- EN: Mousekin straw hat -->
 	<Mousekin_HatStraw.label>マウスキン麦わら帽子</Mousekin_HatStraw.label>
 
 	<!-- EN: A wide-brimmed hat woven from straw, worn by Mousekin peasants and laborers as sun protection. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HatStraw.description>麦わらで編まれたつばの広い帽子で、マウスキンの農民や労働者が日よけとしてかぶっていた.マウスキンの耳を収納する穴があります.</Mousekin_HatStraw.description>
 
-	<!-- EN: Mousekin Headscarf -->
+	<!-- EN: Mousekin headscarf -->
 	<Mousekin_HatHeadscarf.label>マウスキンヘッドスカーフ</Mousekin_HatHeadscarf.label>
 
 	<!-- EN: A piece of cloth that covers the top, sides and back of the head, worn by female Mousekin peasants and laborers to keep hair out of the way during work. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HatHeadscarf.description>女性マウスキン農民や労働者が、作業中に髪が邪魔にならないように着用する、頭の上部、側面、後頭部を覆う布のこと.マウスキンの耳を収納する穴があります.</Mousekin_HatHeadscarf.description>
 	
-	<!-- EN: Mousekin Frontier Hat -->
+	<!-- EN: Mousekin frontier hat -->
 	<Mousekin_HatFrontier.label>マウスキンフロンティア帽子</Mousekin_HatFrontier.label>
 	
 	<!-- EN: A hard-wearing leather hat with a wide brim that offers protection from both sunlight and rain - as well as making the wearer look more mysterious and tough. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HatFrontier.description>日差しと雨の両方から身を守り、かぶる人をよりミステリアスでタフに見せてくれる.マウスキンの耳を収納する穴があります.</Mousekin_HatFrontier.description>
 
-	<!-- EN: Mousekin Nun’s Veil -->
+	<!-- EN: Mousekin nun’s veil -->
 	<Mousekin_HatNunVeil.label>マウスキン修道女のベール</Mousekin_HatNunVeil.label>
 
 	<!-- EN: A demure veil worn by Mousekin nuns to keep hair out of their faces while administering rites, as well as caring for the sick and orphaned. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HatNunVeil.description>マウスキンの修道女が、儀式を行う際や、病人や孤児の世話をする際に、髪が顔にかからないようにするために被る控えめなベールのことです.マウスキンの耳を収納する穴があります.</Mousekin_HatNunVeil.description>
 
-	<!-- EN: Mousekin Kettle Hat -->
+	<!-- EN: Mousekin kettle hat -->
 	<Mousekin_HelmetKettle.label>マウスキンケトルハット</Mousekin_HelmetKettle.label>
 
 	<!-- EN: A wide-brimmed steel helmet that protects the top of the head from most injuries, while leaving the lower head and face exposed to maximise visibility and comfort. Worn by Mousekin crossbowmen, it is named for its resemblance to a type of common cooking vessel. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HelmetKettle.description>つばの広い鋼鉄製のヘルメットで、ほとんどの怪我から頭頂部を保護し、下頭部と顔面は露出させて視界と快適性を最大化する.マウスキン弩手が着用し、一般的な調理器具の一種に似ていることからこの名がついた.マウスキンの耳を収納する穴があります.</Mousekin_HelmetKettle.description>
 
-	<!-- EN: Mousekin Morion Helmet -->
+	<!-- EN: Mousekin morion helmet -->
 	<Mousekin_HelmetMorion.label>マウスキンモリオンヘルメット</Mousekin_HelmetMorion.label>
 
 	<!-- EN: A flat-brimmed and crested steel helmet that protects the top of the head from most injuries, while leaving the lower head and face exposed to maximise visibility and comfort. Worn by Mousekin pikemen and Mouseketeers. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HelmetMorion.description>平らなつばと紋章の入った鋼鉄製のヘルメットで、ほとんどの怪我から頭頂部を保護し、下頭部と顔面は露出させて視界と快適さを最大化する.マウスキンパイク兵と銃士が着用する.マウスキンの耳を収納する穴があります.</Mousekin_HelmetMorion.description>
 
-	<!-- EN: Mousekin Knight's Helmet -->
+	<!-- EN: Mousekin knight's helmet -->
 	<Mousekin_HelmetKnight.label>マウスキン騎士の兜</Mousekin_HelmetKnight.label>
 
 	<!-- EN: A medieval plate helmet worn by Mousekin knights, with a pivoting visor offering visibility without compromising protection. Has holes to accommodate Mousekin ears. -->
@@ -49,7 +49,7 @@
 	<!-- EN: Open or close the helmet's visor. -->
 	<Mousekin_HelmetKnight.comps.CompApparelWithAltStateGraphics.toggleDesc>ヘルメットのバイザーを開閉します.</Mousekin_HelmetKnight.comps.CompApparelWithAltStateGraphics.toggleDesc>
 
-	<!-- EN: Mousekin Woodsman’s Bycocket -->
+	<!-- EN: Mousekin Woodsman’s bycocket -->
 	<Mousekin_HatWoodsman.label>マウスキン羽の帽子</Mousekin_HatWoodsman.label>
 
 	<!-- EN: A fabric hat with a pointed front and a wide, upturned brim at the back, often adorned with feathers. Originally worn by Mousekin woodsmen, these have now been adopted by Mousekin revolutionaries. -->
@@ -70,7 +70,7 @@
 	<!-- EN: Veil Back -->
 	<Mousekin_HatNunVeilBack.label>マウスキン修道女のベール(裏層)</Mousekin_HatNunVeilBack.label>
 
-	<!-- EN: Back of the Mousekin Nun’s Veil. -->
+	<!-- EN: Back of the Mousekin nun’s veil. -->
 	<Mousekin_HatNunVeilBack.description>マウスキン修道女のベールの裏層.</Mousekin_HatNunVeilBack.description>
 	
 </LanguageData>

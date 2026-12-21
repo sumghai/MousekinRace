@@ -1,35 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LanguageData>		<!-- EN: Mousekin Settler’s Outfit -->
+<LanguageData>		<!-- EN: Mousekin settler’s outfit -->
 	<Mousekin_ApparelSettlerOutfit.label>マウスキン入植者の服装</Mousekin_ApparelSettlerOutfit.label>
 	
 	<!-- EN: A simple shirt, pair of trousers and a vest, typically worn by Mousekin settlers and homesteaders. -->
 	<Mousekin_ApparelSettlerOutfit.description>シンプルなシャツ、ズボン、ベストで、マウスキンの入植者やホームステディが着用するのが一般的です.</Mousekin_ApparelSettlerOutfit.description>
 	
-	<!-- EN: Mousekin Settler’s Dress -->
+	<!-- EN: Mousekin settler’s dress -->
 	<Mousekin_ApparelSettlerDress.label>マウスキン入植者のドレス</Mousekin_ApparelSettlerDress.label>
 	
 	<!-- EN: A simple full-body dress with an apron and shawl, typically worn by Mousekin settlers and homesteaders. -->
 	<Mousekin_ApparelSettlerDress.description>エプロンとショールの付いたシンプルな全身ドレスで、マウスキンの入植者やホームステディが着用するのが一般的です.</Mousekin_ApparelSettlerDress.description>
 	
-	<!-- EN: Mousekin Worker’s Outfit -->
+	<!-- EN: Mousekin worker’s outfit -->
 	<Mousekin_ApparelWorkerOutfit.label>マウスキン労働者の服装</Mousekin_ApparelWorkerOutfit.label>
 	
 	<!-- EN: A simple shirt, pair of trousers and a brown vest, typically worn by Mousekin peasants and laborers. -->
 	<Mousekin_ApparelWorkerOutfit.description>シンプルなシャツとズボン、茶色のベストで、マウスキンの農民や労働者が着用するのが一般的です.</Mousekin_ApparelWorkerOutfit.description>
 	
-	<!-- EN: Mousekin Worker’s Dress -->
+	<!-- EN: Mousekin worker’s dress -->
 	<Mousekin_ApparelWorkerDress.label>マウスキン労働者のドレス</Mousekin_ApparelWorkerDress.label>
 	
 	<!-- EN: A blouse and bodice paired with a dress, typically worn by Mousekin peasants, laborers and domestic servants. -->
 	<Mousekin_ApparelWorkerDress.description>ブラウスとボディスを組み合わせたドレスで、マウスキンの農民、労働者、家事使用人などが着用するのが一般的です.</Mousekin_ApparelWorkerDress.description>
 	
-	<!-- EN: Mousekin Craftsman’s Outfit -->
+	<!-- EN: Mousekin craftsman’s outfit -->
 	<Mousekin_ApparelCraftsmanOutfit.label>マウスキン職人の衣装</Mousekin_ApparelCraftsmanOutfit.label>
 	
 	<!-- EN: A loose shirt and trousers protected by a hard-wearing craftsman's apron, practical for all sorts of crafting. Increases the wearer's general labor speed. -->
 	<Mousekin_ApparelCraftsmanOutfit.description>ゆったりとしたシャツとズボンを、丈夫な職人用エプロンで保護したもので、あらゆる工作に実用的です.一般的な作業速度が向上する.</Mousekin_ApparelCraftsmanOutfit.description>
 	
-	<!-- EN: Mousekin Cloak -->
+	<!-- EN: Mousekin cloak -->
 	<Mousekin_ApparelCloak.label>マウスキンクローク</Mousekin_ApparelCloak.label>
 	
 	<!-- EN: A simple hooded cloak worn by Mousekin villagers or travellers in colder climates. -->
@@ -38,7 +38,7 @@
 	<!-- EN: hood -->
 	<Mousekin_ApparelCloak.comps.CompApparelWithAttachedHeadgear.attachedHeadgearLabel>フード</Mousekin_ApparelCloak.comps.CompApparelWithAttachedHeadgear.attachedHeadgearLabel>
 	
-	<!-- EN: Mousekin Frontier Jacket -->
+	<!-- EN: Mousekin frontier jacket -->
 	<Mousekin_ApparelFrontierJacket.label>マウスキンフロンティアジャケット</Mousekin_ApparelFrontierJacket.label>
 	
 	<!-- EN: A hard-wearing jacket, ideal for those travelling through the wilderness without attracting too much attention from predators and opportunistic pirates. -->
@@ -59,25 +59,25 @@
 	<!-- EN: hood -->
 	<Mousekin_ApparelGuardenerRobe.comps.CompApparelWithAttachedHeadgear.attachedHeadgearLabel>フード</Mousekin_ApparelGuardenerRobe.comps.CompApparelWithAttachedHeadgear.attachedHeadgearLabel>
 	
-	<!-- EN: Mousekin Nun’s Habit -->
+	<!-- EN: Mousekin nun’s habit -->
 	<Mousekin_ApparelNunHabit.label>マウスキン修道女服</Mousekin_ApparelNunHabit.label>
 	
 	<!-- EN: A demure habit, practical for administering religious rites as well as caring for the sick and orphaned. -->
 	<Mousekin_ApparelNunHabit.description>宗教儀式や病人、孤児の世話に実用的な、控えめなガウンです.</Mousekin_ApparelNunHabit.description>
 	
-	<!-- EN: Mousekin Priest’s Cassock -->
+	<!-- EN: Mousekin priest’s cassock -->
 	<Mousekin_ApparelPriestCassock.label>マウスキン司祭のキャソック</Mousekin_ApparelPriestCassock.label>
 	
 	<!-- EN: An ankle-length tunic with the distinctive cleric collar, which inspires respect for its wearer. -->
 	<Mousekin_ApparelPriestCassock.description>クレリックカラーが特徴的なアンクル丈のチュニックで、着る人への尊敬の念を抱かせる.</Mousekin_ApparelPriestCassock.description>
 	
-	<!-- EN: Mousekin Gambeson -->
+	<!-- EN: Mousekin gambeson -->
 	<Mousekin_ApparelGambeson.label>マウスキンギャンベゾン</Mousekin_ApparelGambeson.label>
 	
 	<!-- EN: A thick, padded defensive jacket and pair of trousers worn by Mousekin soldiers, squires and knights, designed to cushion blows to plate armor. Comfortable to wear in cold climates. -->
 	<Mousekin_ApparelGambeson.description>マウスキンの兵士、従者、騎士が着用する、厚手のパッド入りの防御用ジャケットとズボンです.寒冷地でも快適に着用できる.</Mousekin_ApparelGambeson.description>
 	
-	<!-- EN: Mousekin Slave Rags -->
+	<!-- EN: Mousekin slave rags -->
 	<Mousekin_ApparelSlave.label>マウスキン奴隷の雑巾</Mousekin_ApparelSlave.label>
 	
 	<!-- EN: A worn old flour sack with crude holes cut for the arms and the head, worn by Mousekin slaves to protect what little dignity they have left in their short, miserable lives. -->

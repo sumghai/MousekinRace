@@ -19,10 +19,10 @@
 	
 	<!-- ========================= Infantry weapons (non-craftable) ========================== -->
 	
-	<!-- Yaong-58 Assault Rifle (AK-47) -->
+	<!-- Yaong-58 assault rifle (AK-47) -->
 	<ThingDef ParentName="Grimalkin_RangedWeapon_Base">
 		<defName>Grimalkin_RangedWeapon_Rifle</defName>
-		<label>Yaong-58 Assault Rifle</label>
+		<label>Yaong-58 assault rifle</label>
 		<description>A robust, durable assault rifle manufactured by the Grimalkin Dominion as a reproduction of the Old Earth Soviet AK-47 design, and the standard-issue weapon of Grimalkin riflemen.</description>
 		<graphicData>
 			<texPath>Things/Items/WeaponRanged/Grimalkin_Rifle</texPath>
@@ -78,11 +78,11 @@
 		</smeltProducts>
 	</ThingDef>
 	
-	<!-- Yaong-59 Light Machine Gun (RPK) -->
+	<!-- Yaong-59 light machine gun (RPK) -->
 	<ThingDef ParentName="Grimalkin_RangedWeapon_Base">
 		<defName>Grimalkin_RangedWeapon_Lmg</defName>
-		<label>Yaong-59 Light Machine Gun</label>
-		<description>A light machine gun based on the Grimalkin Yaong-58 Assault Rifle, with a strengthened receiver and drum magazine allowing Grimalkin machine gunners to effectively suppress enemy formations.</description>
+		<label>Yaong-59 light machine gun</label>
+		<description>A light machine gun based on the Grimalkin Yaong-58 assault rifle, with a strengthened receiver and drum magazine allowing Grimalkin machine gunners to effectively suppress enemy formations.</description>
 		<graphicData>
 			<texPath>Things/Items/WeaponRanged/Grimalkin_LMG</texPath>
 		</graphicData>
@@ -141,10 +141,10 @@
 		</smeltProducts>
 	</ThingDef>
 	
-	<!-- Yaong-61 Grenade Launcher (RG-6 design, Milkor MGL stats) -->
+	<!-- Yaong-61 grenade launcher (RG-6 design, Milkor MGL stats) -->
 	<ThingDef ParentName="Grimalkin_RangedWeapon_Base">
 		<defName>Grimalkin_RangedWeapon_GrenadeLauncher</defName>
-		<label>Yaong-61 Grenade Launcher</label>
+		<label>Yaong-61 grenade launcher</label>
 		<description>A six-shot, revolver-type grenade launcher with a retractable stock for compact storage, used by Grimalkin grenadiers to break up enemy formations or destroy light walls and barricades.</description>
 		<graphicData>
 			<texPath>Things/Items/WeaponRanged/Grimalkin_GrenadeLauncher</texPath>
@@ -213,11 +213,11 @@
 		</smeltProducts>
 	</ThingDef>
 	
-	<!-- Yaong-75 Sniper Rifle (Dragunov sniper rifle / SVD) -->
+	<!-- Yaong-75 sniper rifle (Dragunov sniper rifle / SVD) -->
 	<ThingDef ParentName="Grimalkin_RangedWeapon_Base">
 		<defName>Grimalkin_RangedWeapon_Sniper</defName>
-		<label>Yaong-75 Sniper Rifle</label>
-		<description>A semi-automatic sniper rifle based on the Grimalkin Yaong-58 Assault Rifle and equipped with 4x20 optics, allowing Grimalkin snipers to engage high-value targets at range with impunity.</description>
+		<label>Yaong-75 sniper rifle</label>
+		<description>A semi-automatic sniper rifle based on the Grimalkin Yaong-58 assault rifle and equipped with 4x20 optics, allowing Grimalkin snipers to engage high-value targets at range with impunity.</description>
 		<graphicData>
 			<texPath>Things/Items/WeaponRanged/Grimalkin_SniperRifle</texPath>
 			<drawSize>1.5</drawSize>
@@ -340,10 +340,10 @@
 		</smeltProducts>
 	</ThingDef>
 	
-	<!-- Yaong-23 Shotgun (KS-23M) -->
+	<!-- Yaong-23 shotgun (KS-23M) -->
 	<ThingDef ParentName="Grimalkin_RangedWeapon_Base">
 		<defName>Grimalkin_RangedWeapon_Shotgun</defName>
-		<label>Yaong-23 Shotgun</label>
+		<label>Yaong-23 shotgun</label>
 		<description>A large caliber pump-action shotgun used by elite Grimalkin stormtroopers for close-quarters combat.</description>
 		<graphicData>
 			<texPath>Things/Items/WeaponRanged/Grimalkin_Shotgun</texPath>
@@ -464,10 +464,10 @@
 	
 	<!-- ========================= Officer weapons (non-craftable) ========================== -->
 	
-	<!-- Yaong-66 Service Pistol (Makarov) --> 
+	<!-- Yaong-66 service pistol (Makarov) --> 
 	<ThingDef ParentName="Grimalkin_RangedWeapon_Base">
 		<defName>Grimalkin_RangedWeapon_Pistol</defName>
-		<label>Yaong-66 Service Pistol</label>
+		<label>Yaong-66 service pistol</label>
 		<description>A compact semi-automatic pistol manufactured by the Grimalkin Dominion as a reproduction of the Old Earth Soviet Makarov design, carried by Grimalkin generals, officers and support staff.</description>
 		<graphicData>
 			<texPath>Things/Items/WeaponRanged/Grimalkin_Pistol</texPath>

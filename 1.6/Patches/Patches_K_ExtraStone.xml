@@ -7,7 +7,7 @@
 		<match Class="PatchOperationSequence">
 			<operations>
 				
-				<!-- Allow additional stone tiles and flagstone terrain to be used for the Mousekin Town Square -->
+				<!-- Allow additional stone tiles and flagstone terrain to be used for the Mousekin town square -->
 				
 				<li Class="PatchOperationAdd">
 					<xpath>Defs/ThingDef[defName="Mousekin_TownSquare"]/comps/li[@Class="MousekinRace.CompProperties_TownSquare"]/acceptablePavedTerrainDefs</xpath>
@@ -78,7 +78,7 @@
 		<match Class="PatchOperationSequence">
 			<operations>
 				
-				<!-- Allow additional stone tiles and flagstone terrain to be used for the Mousekin Town Square -->
+				<!-- Allow additional stone tiles and flagstone terrain to be used for the Mousekin town square -->
 				
 				<li Class="PatchOperationAdd">
 					<xpath>Defs/ThingDef[defName="Mousekin_TownSquare"]/comps/li[@Class="MousekinRace.CompProperties_TownSquare"]/acceptablePavedTerrainDefs</xpath>

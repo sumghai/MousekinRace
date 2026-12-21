@@ -5,7 +5,7 @@
 	
 	<ThingDef ParentName="Mousekin_HatCommonerMakeableBase">
 		<defName>Mousekin_HatStraw</defName>
-		<label>Mousekin Straw Hat</label>
+		<label>Mousekin straw hat</label>
 		<description>A wide-brimmed hat woven from straw, worn by Mousekin peasants and laborers as sun protection. Has holes to accommodate Mousekin ears.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinHatStraw/MousekinHatStraw</texPath>
@@ -56,7 +56,7 @@
 	
 	<ThingDef ParentName="Mousekin_HatCommonerMakeableBase">
 		<defName>Mousekin_HatHeadscarf</defName>
-		<label>Mousekin Headscarf</label>
+		<label>Mousekin headscarf</label>
 		<description>A piece of cloth that covers the top, sides and back of the head, worn by female Mousekin peasants and laborers to keep hair out of the way during work. Has holes to accommodate Mousekin ears.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinHatHeadscarf/MousekinHatHeadscarf</texPath>
@@ -108,7 +108,7 @@
 	
 	<ThingDef ParentName="Mousekin_HatMiddleMakeableBase">
 		<defName>Mousekin_HatFrontier</defName>
-		<label>Mousekin Frontier Hat</label>
+		<label>Mousekin frontier hat</label>
 		<description>A hard-wearing leather hat with a wide brim that offers protection from both sunlight and rain - as well as making the wearer look more mysterious and tough. Has holes to accommodate Mousekin ears.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinHatFrontier/MousekinHatFrontier</texPath>
@@ -163,7 +163,7 @@
 	
 	<ThingDef ParentName="Mousekin_HatMiddleMakeableBase">
 		<defName>Mousekin_HatNunVeil</defName>
-		<label>Mousekin Nun’s Veil</label>
+		<label>Mousekin nun’s veil</label>
 		<description>A demure veil worn by Mousekin nuns to keep hair out of their faces while administering rites, as well as caring for the sick and orphaned. Has holes to accommodate Mousekin ears.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinHatNunVeil/MousekinHatNunVeil</texPath>
@@ -232,7 +232,7 @@
 	
 	<ThingDef ParentName="Mousekin_HatMiddleMakeableBase">
 		<defName>Mousekin_HatWoodsman</defName>
-		<label>Mousekin Woodsman’s Bycocket</label>
+		<label>Mousekin Woodsman’s bycocket</label>
 		<description>A fabric hat with a pointed front and a wide, upturned brim at the back, often adorned with feathers. Originally worn by Mousekin woodsmen, these have now been adopted by Mousekin revolutionaries.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinHatWoodsman/MousekinHatWoodsman</texPath>
@@ -294,7 +294,7 @@
 	
 	<ThingDef ParentName="Mousekin_HelmetMilitarySmithableBase">
 		<defName>Mousekin_HelmetKettle</defName>
-		<label>Mousekin Kettle Hat</label>
+		<label>Mousekin kettle hat</label>
 		<description>A wide-brimmed steel helmet that protects the top of the head from most injuries, while leaving the lower head and face exposed to maximise visibility and comfort. Worn by Mousekin crossbowmen, it is named for its resemblance to a type of common cooking vessel. Has holes to accommodate Mousekin ears.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinHelmetKettle/MousekinHelmetKettle</texPath>
@@ -358,7 +358,7 @@
 	
 	<ThingDef ParentName="Mousekin_HelmetMilitarySmithableBase">
 		<defName>Mousekin_HelmetMorion</defName>
-		<label>Mousekin Morion Helmet</label>
+		<label>Mousekin morion helmet</label>
 		<description>A flat-brimmed and crested steel helmet that protects the top of the head from most injuries, while leaving the lower head and face exposed to maximise visibility and comfort. Worn by Mousekin pikemen and Mouseketeers. Has holes to accommodate Mousekin ears.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinHelmetMorion/MousekinHelmetMorion</texPath>
@@ -423,7 +423,7 @@
 	
 	<ThingDef ParentName="Mousekin_HelmetMilitarySmithableBase">
 		<defName>Mousekin_HelmetKnight</defName>
-		<label>Mousekin Knight's Helmet</label>
+		<label>Mousekin knight's helmet</label>
 		<description>A medieval plate helmet worn by Mousekin knights, with a pivoting visor offering visibility without compromising protection. Has holes to accommodate Mousekin ears.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinHelmetKnight/MousekinHelmetKnight</texPath>
@@ -565,7 +565,7 @@
 	<ThingDef ParentName="HatBase">
 		<defName>Mousekin_HatNunVeilBack</defName>
 		<label>Veil Back</label>
-		<description>Back of the Mousekin Nun’s Veil.</description>
+		<description>Back of the Mousekin nun’s veil.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinHatNunVeil/MousekinHatNunVeilBack_south</texPath>
 			<graphicClass>Graphic_Single</graphicClass>

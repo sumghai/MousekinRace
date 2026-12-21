@@ -108,10 +108,10 @@
 		</modExtensions>
 	</ThingDef>
 
-	<!-- Mousekin Axe -->
+	<!-- Mousekin axe -->
 	<ThingDef ParentName="Mousekin_MeleeWeaponSharp_Base">
 		<defName>Mousekin_MeleeWeapon_Axe</defName>
-		<label>Mousekin Axe</label>
+		<label>Mousekin axe</label>
 		<description>A bladed implement with a handle typically used to cut down trees, hew logs into timber and split firewood, but in a pinch can also be used as a crude but deadly weapon. Its handle is too small and thin for a human to wield properly.</description>
 		<graphicData>
 			<texPath>Things/Items/WeaponMelee/Mousekin_Axe</texPath>
@@ -169,10 +169,10 @@
 		</modExtensions>
 	</ThingDef>
 
-	<!-- Mousekin Cleaver -->
+	<!-- Mousekin cleaver -->
 	<ThingDef ParentName="Mousekin_MeleeWeaponSharp_Base">
 		<defName>Mousekin_MeleeWeapon_Cleaver</defName>
-		<label>Mousekin Cleaver</label>
+		<label>Mousekin cleaver</label>
 		<description>A large knife with a rectangular blade typically used to split large, thick pieces of meat. While it helps increase the amount of meat harvested when butchering animals, it is not a particularly good weapon. Its handle is too small and thin for a human to wield properly.</description>
 		<graphicData>
 			<texPath>Things/Items/WeaponMelee/Mousekin_Cleaver</texPath>
@@ -230,10 +230,10 @@
 		</modExtensions>
 	</ThingDef>
 
-	<!-- Mousekin Dagger -->
+	<!-- Mousekin dagger -->
 	<ThingDef ParentName="Mousekin_MeleeWeaponSharp_Base">
 		<defName>Mousekin_MeleeWeapon_Dagger</defName>
-		<label>Mousekin Dagger</label>
+		<label>Mousekin dagger</label>
 		<description>A cute little dagger, good for quick stabbing attacks and easily concealed under most Mousekin clothing. Its handle is too small and thin for a human to wield properly.</description>
 		<graphicData>
 			<texPath>Things/Items/WeaponMelee/Mousekin_Dagger</texPath>
@@ -288,10 +288,10 @@
 		</modExtensions>
 	</ThingDef>
 
-	<!-- Mousekin Hammer -->
+	<!-- Mousekin hammer -->
 	<ThingDef ParentName="Mousekin_MeleeWeaponBlunt_Base">
 		<defName>Mousekin_MeleeWeapon_HammerMetal</defName>
-		<label>Mousekin Hammer</label>
+		<label>Mousekin hammer</label>
 		<description>A hammer with a small metal head, used to beat and form metals into shape, as well as general construction work. Despite its small size, a Mousekin armed with a hammer can still easily smash the fingers of an adult human. Its handle is too small and thin for a human to wield properly.</description>
 		<graphicData>
 			<texPath>Things/Items/WeaponMelee/Mousekin_HammerMetal</texPath>
@@ -348,10 +348,10 @@
 		</modExtensions>
 	</ThingDef>
 
-	<!-- Mousekin Mallet -->
+	<!-- Mousekin mallet -->
 	<ThingDef ParentName="Mousekin_MeleeWeaponBlunt_Base">
 		<defName>Mousekin_MeleeWeapon_HammerWood</defName>
-		<label>Mousekin Mallet</label>
+		<label>Mousekin mallet</label>
 		<description>A hammer with a large wooden head, used in carpentry and general construction work. Despite its small size, a Mousekin armed with a mallet can still easily smash the fingers of an adult human. Its handle is too small and thin for a human to wield properly.</description>
 		<graphicData>
 			<texPath>Things/Items/WeaponMelee/Mousekin_HammerWood</texPath>
@@ -415,10 +415,10 @@
 		</modExtensions>
 	</ThingDef>
 
-	<!-- Mousekin Hoe -->
+	<!-- Mousekin hoe -->
 	<ThingDef ParentName="Mousekin_MeleeWeaponSharp_Base">
 		<defName>Mousekin_MeleeWeapon_Hoe</defName>
-		<label>Mousekin Hoe</label>
+		<label>Mousekin hoe</label>
 		<description>A common agricultural hand tool used to break up soil, remove weeds and harvest root vegetables. Its handle is too small and thin for a human to wield properly.</description>
 		<graphicData>
 			<texPath>Things/Items/WeaponMelee/Mousekin_Hoe</texPath>
@@ -478,10 +478,10 @@
 		</tools>
 	</ThingDef>
 
-	<!-- Mousekin Pickaxe -->
+	<!-- Mousekin pickaxe -->
 	<ThingDef ParentName="Mousekin_MeleeWeaponSharp_Base">
 		<defName>Mousekin_MeleeWeapon_Pickaxe</defName>
-		<label>Mousekin Pickaxe</label>
+		<label>Mousekin pickaxe</label>
 		<description>A hand tool with a large, curved metal blade, used to quickly dig at compacted soil and break up rocks. Its handle is too small and thin for a human to wield properly.</description>
 		<graphicData>
 			<texPath>Things/Items/WeaponMelee/Mousekin_Pickaxe</texPath>
@@ -546,11 +546,11 @@
 		</modExtensions>
 	</ThingDef>
 
-	<!-- Mousekin Pike -->
+	<!-- Mousekin pike -->
 	<ThingDef ParentName="Mousekin_MeleeWeapon_PikeBase">
 		<defName>Mousekin_MeleeWeapon_PikeRegular</defName>
-		<label>Mousekin Pike</label>
-		<description>A long polearm weapon, the Mousekin Pike is technically a pike-halberd hybrid, with a spear tip for fending off enemy cavalry charges, a hooked blade to pull enemy knights off their mounts, and an axe-like blade to deliver the final killing blow. It is also one of the few Mousekin weapons that humans can wield properly.</description>
+		<label>Mousekin pike</label>
+		<description>A long polearm weapon, the Mousekin pike is technically a pike-halberd hybrid, with a spear tip for fending off enemy cavalry charges, a hooked blade to pull enemy knights off their mounts, and an axe-like blade to deliver the final killing blow. It is also one of the few Mousekin weapons that humans can wield properly.</description>
 		<graphicData>
 			<texPath>Things/Items/WeaponMelee/Mousekin_PikeRegular</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
@@ -581,7 +581,7 @@
 	<ThingDef ParentName="Mousekin_MeleeWeapon_PikeBase">
 		<defName>Mousekin_MeleeWeapon_PikeThunder</defName>
 		<label>Mousekin Thunderpike</label>
-		<description>A variant of the standard Mousekin Pike used by soldiers from Independent Mousekin towns, with a large firecracker tied to its spear end capable of blasting enemy Mousekin knights or setting them on fire. It is also one of the few Mousekin weapons that humans can wield properly.</description>
+		<description>A variant of the standard Mousekin pike used by soldiers from Independent Mousekin towns, with a large firecracker tied to its spear end capable of blasting enemy Mousekin knights or setting them on fire. It is also one of the few Mousekin weapons that humans can wield properly.</description>
 		<graphicData>
 			<texPath>Things/Items/WeaponMelee/Mousekin_PikeThunder</texPath>
 			<graphicClass>Graphic_Single</graphicClass>
@@ -628,10 +628,10 @@
 
 	</ThingDef>
 
-	<!-- Mousekin Pitchfork -->
+	<!-- Mousekin pitchfork -->
 	<ThingDef ParentName="Mousekin_MeleeWeaponSharp_Base">
 		<defName>Mousekin_MeleeWeapon_Pitchfork</defName>
-		<label>Mousekin Pitchfork</label>
+		<label>Mousekin pitchfork</label>
 		<description>An agricultural hand tool with a long handle and three tines, used to pitch and pile straw. Its handle is too small and thin for a human to wield properly.</description>
 		<graphicData>
 			<texPath>Things/Items/WeaponMelee/Mousekin_Pitchfork</texPath>

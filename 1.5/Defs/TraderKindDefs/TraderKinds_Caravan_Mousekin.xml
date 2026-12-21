@@ -115,7 +115,7 @@
 				<price>Cheap</price>
 			</li>
 			
-			<!-- Processed Food / Ingredients (e.g. Mousekin Honey, Cloverbury Cheese) -->
+			<!-- Processed Food / Ingredients (e.g. Mousekin honey, Cloverbury cheese) -->
 			
 			<li Class="StockGenerator_Tag">
 				<tradeTag>Mousekin_TradeGoods_FoodProcessed</tradeTag>
@@ -604,7 +604,7 @@
 				<tag>Mousekin_TradeGoods_Beverages</tag>
 			</li>
 			
-			<!-- Buy Processed Food / Ingredients (e.g. Mousekin Honey, Cloverbury Cheese) only, as they cannot make it themselves -->
+			<!-- Buy Processed Food / Ingredients (e.g. Mousekin honey, Cloverbury cheese) only, as they cannot make it themselves -->
 			
 			<li Class="StockGenerator_BuyTradeTag">
 				<tag>Mousekin_TradeGoods_FoodProcessed</tag>

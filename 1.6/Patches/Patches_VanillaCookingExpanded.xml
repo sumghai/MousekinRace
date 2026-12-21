@@ -7,7 +7,7 @@
 		<match Class="PatchOperationSequence">
 			<operations>
 
-				<!-- Move Cloverbury Cheese to VCE Cheese category -->
+				<!-- Move Cloverbury cheese to VCE Cheese category -->
 
 				<li Class="PatchOperationReplace">
 					<xpath>Defs/ThingDef[defName="Mousekin_FoodCheese"]/thingCategories</xpath>

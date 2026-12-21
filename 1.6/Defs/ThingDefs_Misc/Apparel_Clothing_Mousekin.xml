@@ -5,7 +5,7 @@
 
 	<ThingDef ParentName="Mousekin_ApparelCommonerMakeableBase">
 		<defName>Mousekin_ApparelSettlerOutfit</defName>
-		<label>Mousekin Settler’s Outfit</label>
+		<label>Mousekin settler’s outfit</label>
 		<description>A simple shirt, pair of trousers and a vest, typically worn by Mousekin settlers and homesteaders.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinSettlerOutfit/MousekinSettlerOutfit</texPath>
@@ -82,7 +82,7 @@
 
 	<ThingDef ParentName="Mousekin_ApparelCommonerMakeableBase">
 		<defName>Mousekin_ApparelSettlerDress</defName>
-		<label>Mousekin Settler’s Dress</label>
+		<label>Mousekin settler’s dress</label>
 		<description>A simple full-body dress with an apron and shawl, typically worn by Mousekin settlers and homesteaders.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinSettlerDress/MousekinSettlerDress</texPath>
@@ -163,7 +163,7 @@
 
 	<ThingDef ParentName="Mousekin_ApparelCommonerMakeableBase">
 		<defName>Mousekin_ApparelWorkerOutfit</defName>
-		<label>Mousekin Worker’s Outfit</label>
+		<label>Mousekin worker’s outfit</label>
 		<description>A simple shirt, pair of trousers and a brown vest, typically worn by Mousekin peasants and laborers.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinWorkerOutfit/MousekinWorkerOutfit</texPath>
@@ -224,7 +224,7 @@
 
 	<ThingDef ParentName="Mousekin_ApparelCommonerMakeableBase">
 		<defName>Mousekin_ApparelWorkerDress</defName>
-		<label>Mousekin Worker’s Dress</label>
+		<label>Mousekin worker’s dress</label>
 		<description>A blouse and bodice paired with a dress, typically worn by Mousekin peasants, laborers and domestic servants.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinWorkerDress/MousekinWorkerDress</texPath>
@@ -305,7 +305,7 @@
 	
 	<ThingDef ParentName="Mousekin_ApparelCommonerMakeableBase">
 		<defName>Mousekin_ApparelCraftsmanOutfit</defName>
-		<label>Mousekin Craftsman’s Outfit</label>
+		<label>Mousekin craftsman’s outfit</label>
 		<description>A loose shirt and trousers protected by a hard-wearing craftsman's apron, practical for all sorts of crafting. Increases the wearer's general labor speed.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinCraftsmanOutfit/MousekinCraftsmanOutfit</texPath>
@@ -364,7 +364,7 @@
 
 	<ThingDef ParentName="Mousekin_ApparelCommonerMakeableBase">
 		<defName>Mousekin_ApparelCloak</defName>
-		<label>Mousekin Cloak</label>
+		<label>Mousekin cloak</label>
 		<description>A simple hooded cloak worn by Mousekin villagers or travellers in colder climates.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinCloak/MousekinCloak</texPath>
@@ -468,7 +468,7 @@
 	
 	<ThingDef ParentName="Mousekin_ApparelMiddleMakeableBase">
 		<defName>Mousekin_ApparelFrontierJacket</defName>
-		<label>Mousekin Frontier Jacket</label>
+		<label>Mousekin frontier jacket</label>
 		<description>A hard-wearing jacket, ideal for those travelling through the wilderness without attracting too much attention from predators and opportunistic pirates.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinFrontierJacket/MousekinFrontierJacket</texPath>
@@ -653,7 +653,7 @@
 		
 	<ThingDef ParentName="Mousekin_ApparelMiddleMakeableBase">
 		<defName>Mousekin_ApparelNunHabit</defName>
-		<label>Mousekin Nun’s Habit</label>
+		<label>Mousekin nun’s habit</label>
 		<description>A demure habit, practical for administering religious rites as well as caring for the sick and orphaned.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinNunHabit/MousekinNunHabit</texPath>
@@ -715,7 +715,7 @@
 	
 	<ThingDef ParentName="Mousekin_ApparelMiddleMakeableBase">
 		<defName>Mousekin_ApparelPriestCassock</defName>
-		<label>Mousekin Priest’s Cassock</label>
+		<label>Mousekin priest’s cassock</label>
 		<description>An ankle-length tunic with the distinctive cleric collar, which inspires respect for its wearer.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinPriestCassock/MousekinPriestCassock</texPath>
@@ -778,7 +778,7 @@
 	
 	<ThingDef ParentName="Mousekin_ApparelMilitaryMakeableBase">
 		<defName>Mousekin_ApparelGambeson</defName>
-		<label>Mousekin Gambeson</label>
+		<label>Mousekin gambeson</label>
 		<description>A thick, padded defensive jacket and pair of trousers worn by Mousekin soldiers, squires and knights, designed to cushion blows to plate armor. Comfortable to wear in cold climates.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinGambeson/MousekinGambeson</texPath>
@@ -856,7 +856,7 @@
 	
 	<ThingDef ParentName="Mousekin_ApparelCommonerMakeableBase">
 		<defName>Mousekin_ApparelSlave</defName>
-		<label>Mousekin Slave Rags</label>
+		<label>Mousekin slave rags</label>
 		<description>A worn old flour sack with crude holes cut for the arms and the head, worn by Mousekin slaves to protect what little dignity they have left in their short, miserable lives.</description>
 		<graphicData>
 			<texPath>Things/Pawn/Humanlike/Apparel/MousekinSlave/MousekinSlave</texPath>

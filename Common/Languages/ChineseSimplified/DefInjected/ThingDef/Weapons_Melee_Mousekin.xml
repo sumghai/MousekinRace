@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LanguageData>		<!-- EN: Mousekin Axe -->
+<LanguageData>		<!-- EN: Mousekin axe -->
 	<Mousekin_MeleeWeapon_Axe.label>白鼠族斧头</Mousekin_MeleeWeapon_Axe.label>
 	
 	<!-- EN: A bladed implement with a handle typically used to cut down trees, hew logs into timber and split firewood, but in a pinch can also be used as a crude but deadly weapon. Its handle is too small and thin for a human to wield properly. -->
@@ -11,7 +11,7 @@
 	<!-- EN: blade -->
 	<Mousekin_MeleeWeapon_Axe.tools.1.label>斧刃</Mousekin_MeleeWeapon_Axe.tools.1.label>
 	
-	<!-- EN: Mousekin Cleaver -->
+	<!-- EN: Mousekin cleaver -->
 	<Mousekin_MeleeWeapon_Cleaver.label>白鼠族菜刀</Mousekin_MeleeWeapon_Cleaver.label>
 	
 	<!-- EN: A large knife with a rectangular blade typically used to split large, thick pieces of meat. While it helps increase the amount of meat harvested when butchering animals, it is not a particularly good weapon. Its handle is too small and thin for a human to wield properly. -->
@@ -23,7 +23,7 @@
 	<!-- EN: blade -->
 	<Mousekin_MeleeWeapon_Cleaver.tools.1.label>刀身</Mousekin_MeleeWeapon_Cleaver.tools.1.label>
 	
-	<!-- EN: Mousekin Dagger -->
+	<!-- EN: Mousekin dagger -->
 	<Mousekin_MeleeWeapon_Dagger.label>白鼠族匕首</Mousekin_MeleeWeapon_Dagger.label>
 	
 	<!-- EN: A cute little dagger, good for quick stabbing attacks and easily concealed under most Mousekin clothing. Its handle is too small and thin for a human to wield properly. -->
@@ -35,7 +35,7 @@
 	<!-- EN: point -->
 	<Mousekin_MeleeWeapon_Dagger.tools.1.label>刀尖</Mousekin_MeleeWeapon_Dagger.tools.1.label>
 	
-	<!-- EN: Mousekin Hammer -->
+	<!-- EN: Mousekin hammer -->
 	<Mousekin_MeleeWeapon_HammerMetal.label>白鼠族锤子</Mousekin_MeleeWeapon_HammerMetal.label>
 	
 	<!-- EN: A hammer with a small metal head, used to beat and form metals into shape, as well as general construction work. Despite its small size, a Mousekin armed with a hammer can still easily smash the fingers of an adult human. Its handle is too small and thin for a human to wield properly. -->
@@ -47,7 +47,7 @@
 	<!-- EN: head -->
 	<Mousekin_MeleeWeapon_HammerMetal.tools.1.label>锤头</Mousekin_MeleeWeapon_HammerMetal.tools.1.label>
 	
-	<!-- EN: Mousekin Mallet -->
+	<!-- EN: Mousekin mallet -->
 	<Mousekin_MeleeWeapon_HammerWood.label>白鼠族木槌</Mousekin_MeleeWeapon_HammerWood.label>
 	
 	<!-- EN: A hammer with a large wooden head, used in carpentry and general construction work. Despite its small size, a Mousekin armed with a mallet can still easily smash the fingers of an adult human. Its handle is too small and thin for a human to wield properly. -->
@@ -59,7 +59,7 @@
 	<!-- EN: head -->
 	<Mousekin_MeleeWeapon_HammerWood.tools.1.label>锤头</Mousekin_MeleeWeapon_HammerWood.tools.1.label>
 	
-	<!-- EN: Mousekin Hoe -->
+	<!-- EN: Mousekin hoe -->
 	<Mousekin_MeleeWeapon_Hoe.label>白鼠族锄头</Mousekin_MeleeWeapon_Hoe.label>
 	
 	<!-- EN: A common agricultural hand tool used to break up soil, remove weeds and harvest root vegetables. Its handle is too small and thin for a human to wield properly. -->
@@ -72,7 +72,7 @@
 	<Mousekin_MeleeWeapon_Hoe.tools.1.label>锄头</Mousekin_MeleeWeapon_Hoe.tools.1.label>
 	
 	<!-- EN: hoe blade -->
-	<Mousekin_MeleeWeapon_Hoe.tools.2.label>锋刃</Mousekin_MeleeWeapon_Hoe.tools.2.label>		<!-- EN: Mousekin Pickaxe -->
+	<Mousekin_MeleeWeapon_Hoe.tools.2.label>锋刃</Mousekin_MeleeWeapon_Hoe.tools.2.label>		<!-- EN: Mousekin pickaxe -->
 	<Mousekin_MeleeWeapon_Pickaxe.label>白鼠族十字镐</Mousekin_MeleeWeapon_Pickaxe.label>
 	
 	<!-- EN: A hand tool with a large, curved metal blade, used to quickly dig at compacted soil and break up rocks. Its handle is too small and thin for a human to wield properly. -->
@@ -87,10 +87,10 @@
 	<!-- EN: pick -->
 	<Mousekin_MeleeWeapon_Pickaxe.tools.2.label>镐刃</Mousekin_MeleeWeapon_Pickaxe.tools.2.label>
 	
-	<!-- EN: Mousekin Pike -->
+	<!-- EN: Mousekin pike -->
 	<Mousekin_MeleeWeapon_PikeRegular.label>白鼠族长柄枪</Mousekin_MeleeWeapon_PikeRegular.label>
 	
-	<!-- EN: A long polearm weapon, the Mousekin Pike is technically a pike-halberd hybrid, with a spear tip for fending off enemy cavalry charges, a hooked blade to pull enemy knights off their mounts, and an axe-like blade to deliver the final killing blow. It is also one of the few Mousekin weapons that humans can wield properly. -->
+	<!-- EN: A long polearm weapon, the Mousekin pike is technically a pike-halberd hybrid, with a spear tip for fending off enemy cavalry charges, a hooked blade to pull enemy knights off their mounts, and an axe-like blade to deliver the final killing blow. It is also one of the few Mousekin weapons that humans can wield properly. -->
 	<Mousekin_MeleeWeapon_PikeRegular.description>一种长柄武器，白鼠族长柄枪实际上是长矛和斧枪的混合体，长矛尖用于抵御敌方骑兵的冲锋，带钩的刀刃用于将敌方骑士从骑乘动物拉下来，斧头状的刀刃用来进行最后的致命一击。也是人类唯一可用的白鼠族武器之一。</Mousekin_MeleeWeapon_PikeRegular.description>
 	
 	<!-- EN: shaft -->
@@ -105,7 +105,7 @@
 	<!-- EN: Mousekin Thunderpike -->
 	<Mousekin_MeleeWeapon_PikeThunder.label>白鼠族轰雷长柄枪</Mousekin_MeleeWeapon_PikeThunder.label>
 	
-	<!-- EN: A variant of the standard Mousekin Pike used by soldiers from Independent Mousekin towns, with a large firecracker tied to its spear end capable of blasting enemy Mousekin knights or setting them on fire. It is also one of the few Mousekin weapons that humans can wield properly. -->
+	<!-- EN: A variant of the standard Mousekin pike used by soldiers from Independent Mousekin towns, with a large firecracker tied to its spear end capable of blasting enemy Mousekin knights or setting them on fire. It is also one of the few Mousekin weapons that humans can wield properly. -->
 	<Mousekin_MeleeWeapon_PikeThunder.description>白鼠族长柄枪的变种，由独立白鼠族城镇的士兵使用。它的长矛末端绑着一个大鞭炮，能够炸毁敌方白鼠族骑士或点燃他们。也是人类唯一可用的白鼠族武器之一。</Mousekin_MeleeWeapon_PikeThunder.description>
 	
 	<!-- EN: shaft -->
@@ -120,7 +120,7 @@
 	<!-- EN: Mousekin Thunderpike -->
 	<Mousekin_MeleeWeapon_PikeThunder.verbs.Verb_Shoot.label>白鼠族轰雷长柄枪</Mousekin_MeleeWeapon_PikeThunder.verbs.Verb_Shoot.label>
 	
-	<!-- EN: Mousekin Pitchfork -->
+	<!-- EN: Mousekin pitchfork -->
 	<Mousekin_MeleeWeapon_Pitchfork.label>白鼠族草叉</Mousekin_MeleeWeapon_Pitchfork.label>
 	
 	<!-- EN: An agricultural hand tool with a long handle and three tines, used to pitch and pile straw. Its handle is too small and thin for a human to wield properly. -->

@@ -1,43 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-	<!-- EN: Mousekin Straw Hat -->
+	<!-- EN: Mousekin straw hat -->
 	<Mousekin_HatStraw.label>Chapéu de Palha Mousekin</Mousekin_HatStraw.label>
 
 	<!-- EN: A wide-brimmed hat woven from straw, worn by Mousekin peasants and laborers as sun protection. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HatStraw.description>Um chapéu de aba larga trançado de palha, usado por camponeses e trabalhadores Mousekin como proteção contra o sol. Possui furos para acomodar as orelhas.</Mousekin_HatStraw.description>
 
-	<!-- EN: Mousekin Headscarf -->
+	<!-- EN: Mousekin headscarf -->
 	<Mousekin_HatHeadscarf.label>Lenço de Cabeça Mousekin</Mousekin_HatHeadscarf.label>
 
 	<!-- EN: A piece of cloth that covers the top, sides and back of the head, worn by female Mousekin peasants and laborers to keep hair out of the way during work. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HatHeadscarf.description>Um pedaço de tecido que cobre o topo, os lados e a nuca, usado por camponesas Mousekin para manter o cabelo afastado durante o trabalho. Possui furos para acomodar as orelhas.</Mousekin_HatHeadscarf.description>
 	
-	<!-- EN: Mousekin Frontier Hat -->
+	<!-- EN: Mousekin frontier hat -->
 	<Mousekin_HatFrontier.label>Chapéu de Fronteira Mousekin</Mousekin_HatFrontier.label>
 	
 	<!-- EN: A hard-wearing leather hat with a wide brim that offers protection from both sunlight and rain - as well as making the wearer look more mysterious and tough. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HatFrontier.description>Um resistente chapéu de couro de aba larga que protege do sol e da chuva, além de dar ao usuário uma aparência mais misteriosa e firme. Possui furos para acomodar as orelhas.</Mousekin_HatFrontier.description>
 
-	<!-- EN: Mousekin Nun’s Veil -->
+	<!-- EN: Mousekin nun’s veil -->
 	<Mousekin_HatNunVeil.label>Véu de Freira Mousekin</Mousekin_HatNunVeil.label>
 
 	<!-- EN: A demure veil worn by Mousekin nuns to keep hair out of their faces while administering rites, as well as caring for the sick and orphaned. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HatNunVeil.description>Um véu modesto usado por freiras Mousekin para manter o cabelo afastado enquanto conduzem ritos, cuidam dos doentes e dos órfãos. Possui furos para acomodar as orelhas.</Mousekin_HatNunVeil.description>
 
-	<!-- EN: Mousekin Kettle Hat -->
+	<!-- EN: Mousekin kettle hat -->
 	<Mousekin_HelmetKettle.label>Capacete de Panela Mousekin</Mousekin_HelmetKettle.label>
 
 	<!-- EN: A wide-brimmed steel helmet that protects the top of the head from most injuries, while leaving the lower head and face exposed to maximise visibility and comfort. Worn by Mousekin crossbowmen, it is named for its resemblance to a type of common cooking vessel. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HelmetKettle.description>Um capacete de aço de aba larga que protege o topo da cabeça contra a maioria dos ferimentos, deixando a parte inferior exposta para melhor visão e conforto. Usado por besteiratos, recebeu esse nome por se assemelhar a um utensílio de cozinha comum. Possui aberturas para as orelhas.</Mousekin_HelmetKettle.description>
 
-	<!-- EN: Mousekin Morion Helmet -->
+	<!-- EN: Mousekin morion helmet -->
 	<Mousekin_HelmetMorion.label>Capacete Morion Mousekin</Mousekin_HelmetMorion.label>
 
 	<!-- EN: A flat-brimmed and crested steel helmet that protects the top of the head from most injuries, while leaving the lower head and face exposed to maximise visibility and comfort. Worn by Mousekin pikemen and Mouseketeers. Has holes to accommodate Mousekin ears. -->
 	<Mousekin_HelmetMorion.description>Um capacete de aço com aba plana e crista, que protege o topo da cabeça contra a maioria dos ferimentos, mantendo a parte inferior exposta para máxima visão e conforto. Usado por piqueiratos e mosqueratos. Possui aberturas para as orelhas.</Mousekin_HelmetMorion.description>
 
-	<!-- EN: Mousekin Knight's Helmet -->
+	<!-- EN: Mousekin knight's helmet -->
 	<Mousekin_HelmetKnight.label>Capacete de Cavaleiro Mousekin</Mousekin_HelmetKnight.label>
 
 	<!-- EN: A medieval plate helmet worn by Mousekin knights, with a pivoting visor offering visibility without compromising protection. Has holes to accommodate Mousekin ears. -->
@@ -49,7 +49,7 @@
 	<!-- EN: Open or close the helmet's visor. -->
 	<Mousekin_HelmetKnight.comps.CompApparelWithAltStateGraphics.toggleDesc>Abrir ou fechar a viseira do capacete.</Mousekin_HelmetKnight.comps.CompApparelWithAltStateGraphics.toggleDesc>
 
-	<!-- EN: Mousekin Woodsman’s Bycocket -->
+	<!-- EN: Mousekin Woodsman’s bycocket -->
 	<Mousekin_HatWoodsman.label>Chapéu Bicorne do Lenhador Mousekin</Mousekin_HatWoodsman.label>
 
 	<!-- EN: A fabric hat with a pointed front and a wide, upturned brim at the back, often adorned with feathers. Originally worn by Mousekin woodsmen, these have now been adopted by Mousekin revolutionaries. -->
@@ -70,7 +70,7 @@
 	<!-- EN: Veil Back -->
 	<Mousekin_HatNunVeilBack.label>Véu de Freira Mousekin (Traseira)</Mousekin_HatNunVeilBack.label>
 
-	<!-- EN: Back of the Mousekin Nun’s Veil. -->
+	<!-- EN: Back of the Mousekin nun’s veil. -->
 	<Mousekin_HatNunVeilBack.description>Parte traseira do véu da freira Mousekin.</Mousekin_HatNunVeilBack.description>
 	
 </LanguageData>

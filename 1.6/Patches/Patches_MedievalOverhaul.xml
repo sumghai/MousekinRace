@@ -7,7 +7,7 @@
 		<match Class="PatchOperationSequence">
 			<operations>
 
-				<!-- Move Cloverbury Cheese to MO cheese category -->
+				<!-- Move Cloverbury cheese to MO cheese category -->
 
 				<li Class="PatchOperationReplace">
 					<xpath>Defs/ThingDef[defName="Mousekin_FoodCheese"]/thingCategories</xpath>
@@ -191,7 +191,7 @@
 					</value>
 				</li>
 				
-				<!-- Allow additional stone tiles and cobblestone terrain from MO to be used for the Mousekin Town Square -->
+				<!-- Allow additional stone tiles and cobblestone terrain from MO to be used for the Mousekin town square -->
 				
 				<li Class="PatchOperationAdd">
 					<xpath>Defs/ThingDef[defName="Mousekin_TownSquare"]/comps/li[@Class="MousekinRace.CompProperties_TownSquare"]/acceptablePavedTerrainDefs</xpath>
