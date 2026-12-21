@@ -25,7 +25,7 @@
 			<PrivateAssets>all</PrivateAssets>
 			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
-		<PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.4985-unstable" />
+		<PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5041" />
 		<PackageReference Include="Lib.Harmony" Version="3.0.0-rc.3" />
 	</ItemGroup>
 	<ItemGroup>
