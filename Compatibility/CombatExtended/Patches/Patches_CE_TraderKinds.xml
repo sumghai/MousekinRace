@@ -2,21 +2,51 @@
 <Patch>
 	<Operation Class="PatchOperationSequence">
 		<operations>
+		
+			<!-- Remove non-CE ammo from Mousekin settlement and Ironmonger caravan traders -->
+			
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/TraderKindDef[
+					defName="Mousekin_TraderCaravan_MilitaryKingdom" or
+					defName="Mousekin_TraderSettlement_Kingdom"
+				]/stockGenerators/li[thingDef="Mousekin_Ammo_BallistaBolt"]</xpath>
+			</li>
+			
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/TraderKindDef[
+					defName="Mousekin_TraderCaravan_MilitaryIndyTown" or
+					defName="Mousekin_TraderSettlement_IndyTown"
+				]/stockGenerators/li[thingDef="Mousekin_Ammo_Grapeshot"]</xpath>
+			</li>
+			
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/TraderKindDef[
+					defName="Mousekin_TraderCaravan_MilitaryIndyTown" or
+					defName="Mousekin_TraderSettlement_IndyTown"
+				]/stockGenerators/li[thingDef="Mousekin_Ammo_Cannonball"]</xpath>
+			</li>
+			
+			<li Class="PatchOperationRemove">
+				<xpath>Defs/TraderKindDef[
+					defName="Mousekin_TraderCaravan_MilitaryIndyTown" or
+					defName="Mousekin_TraderSettlement_IndyTown"
+				]/stockGenerators/li[thingDef="Mousekin_Ammo_FirecrackerRocket"]</xpath>
+			</li>
 
-			<!-- Patch Mousekin faction base and Ironmonger caravan traders to stock up on medieval ammo familiar to Mousekins -->
+			<!-- Add CE ammo to Mousekin faction base and Ironmonger caravan traders -->
 
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/TraderKindDef[@Name="Mousekin_TraderCaravanMilitaryBase"]/stockGenerators</xpath>
 				<value>
 					<li Class="StockGenerator_Tag">
 						<tradeTag>CE_TradeTag_Mousekin_Ammo_CrossbowBolts</tradeTag>
-						<countRange>200~200</countRange>
+						<countRange>200~300</countRange>
 						<price>Cheap</price>
 					</li>
 
 					<li Class="StockGenerator_Tag">
 						<tradeTag>CE_TradeTag_Mousekin_Ammo_MusketBall</tradeTag>
-						<countRange>400~400</countRange>
+						<countRange>400~600</countRange>
 						<price>Cheap</price>
 					</li>
 				</value>
@@ -27,93 +57,86 @@
 				<value>
 					<li Class="StockGenerator_Tag">
 						<tradeTag>CE_TradeTag_Mousekin_Ammo_CrossbowBolts</tradeTag>
-						<countRange>4000~4000</countRange>
+						<countRange>2000~4000</countRange>
 						<price>Cheap</price>
 					</li>
 
 					<li Class="StockGenerator_Tag">
 						<tradeTag>CE_TradeTag_Mousekin_Ammo_MusketBall</tradeTag>
-						<countRange>5000~5000</countRange>
+						<countRange>4000~6000</countRange>
 						<price>Cheap</price>
 					</li>
 				</value>
 			</li>
 			
-			<li Class="PatchOperationAdd">
-				<xpath>Defs/TraderKindDef[defName="Mousekin_TraderSettlement_Kingdom"]/stockGenerators</xpath>
-				<value>
-					<li Class="StockGenerator_Tag">
-						<tradeTag>CE_TradeTag_Mousekin_Ammo_CatapultStoneChunks</tradeTag>
-						<countRange>200~200</countRange>
-						<price>Cheap</price>
-					</li>
-				</value>
-			</li>
-			
-			<!-- Patch Mousekin Kingdom faction base and Ironmonger caravan traders to specifically also sell Mousekin ballista bolt ammo -->
-
-			<li Class="PatchOperationAdd">
-				<xpath>Defs/TraderKindDef[defName="Mousekin_TraderSettlement_Kingdom"]/stockGenerators</xpath>
-				<value>
-					<li Class="StockGenerator_Tag">
-						<tradeTag>CE_TradeTag_Mousekin_Ammo_BallistaBolts</tradeTag>
-						<countRange>300~300</countRange>
-					</li>
-				</value>
-			</li>
-
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/TraderKindDef[defName="Mousekin_TraderCaravan_MilitaryKingdom"]/stockGenerators</xpath>
 				<value>
 					<li Class="StockGenerator_Tag">
 						<tradeTag>CE_TradeTag_Mousekin_Ammo_BallistaBolts</tradeTag>
-						<countRange>75~75</countRange>
+						<countRange>50~75</countRange>
+						<price>Cheap</price>
 					</li>
 				</value>
 			</li>
-
-			<!-- Patch Mousekin Indy Town faction base and Ironmonger caravan traders to specifically also sell Cannon, Mini Cannon and Firecracker Rocket ammo -->
-
+			
 			<li Class="PatchOperationAdd">
-				<xpath>Defs/TraderKindDef[defName="Mousekin_TraderSettlement_IndyTown"]/stockGenerators</xpath>
+				<xpath>Defs/TraderKindDef[defName="Mousekin_TraderSettlement_Kingdom"]/stockGenerators</xpath>
 				<value>
 					<li Class="StockGenerator_Tag">
-						<tradeTag>CE_TradeTag_Mousekin_Ammo_FirecrackerRockets</tradeTag>
-						<countRange>300~300</countRange>
+						<tradeTag>CE_TradeTag_Mousekin_Ammo_BallistaBolts</tradeTag>
+						<countRange>200~300</countRange>
+						<price>Cheap</price>
 					</li>
-					
+				
 					<li Class="StockGenerator_Tag">
-						<tradeTag>CE_TradeTag_Mousekin_Ammo_Cannon</tradeTag>
-						<countRange>300~300</countRange>
-					</li>
-					
-					<li Class="StockGenerator_Tag">
-						<tradeTag>CE_TradeTag_Mousekin_Ammo_MiniCannon</tradeTag>
-						<countRange>600~600</countRange>
+						<tradeTag>CE_TradeTag_Mousekin_Ammo_CatapultStoneChunks</tradeTag>
+						<countRange>150~200</countRange>
+						<price>Cheap</price>
 					</li>
 				</value>
 			</li>
-
+			
 			<li Class="PatchOperationAdd">
 				<xpath>Defs/TraderKindDef[defName="Mousekin_TraderCaravan_MilitaryIndyTown"]/stockGenerators</xpath>
 				<value>
 					<li Class="StockGenerator_Tag">
 						<tradeTag>CE_TradeTag_Mousekin_Ammo_FirecrackerRockets</tradeTag>
-						<countRange>75~75</countRange>
+						<countRange>50~75</countRange>
 					</li>
 					
 					<li Class="StockGenerator_Tag">
 						<tradeTag>CE_TradeTag_Mousekin_Ammo_Cannon</tradeTag>
-						<countRange>75~75</countRange>
+						<countRange>50~75</countRange>
 					</li>
 					
 					<li Class="StockGenerator_Tag">
 						<tradeTag>CE_TradeTag_Mousekin_Ammo_MiniCannon</tradeTag>
-						<countRange>150~150</countRange>
+						<countRange>100~150</countRange>
 					</li>
 				</value>
 			</li>
-
+			
+			<li Class="PatchOperationAdd">
+				<xpath>Defs/TraderKindDef[defName="Mousekin_TraderSettlement_IndyTown"]/stockGenerators</xpath>
+				<value>
+					<li Class="StockGenerator_Tag">
+						<tradeTag>CE_TradeTag_Mousekin_Ammo_FirecrackerRockets</tradeTag>
+						<countRange>200~300</countRange>
+					</li>
+					
+					<li Class="StockGenerator_Tag">
+						<tradeTag>CE_TradeTag_Mousekin_Ammo_Cannon</tradeTag>
+						<countRange>200~300</countRange>
+					</li>
+					
+					<li Class="StockGenerator_Tag">
+						<tradeTag>CE_TradeTag_Mousekin_Ammo_MiniCannon</tradeTag>
+						<countRange>300~400</countRange>
+					</li>
+				</value>
+			</li>
+			
 		</operations>
 	</Operation>
 </Patch>

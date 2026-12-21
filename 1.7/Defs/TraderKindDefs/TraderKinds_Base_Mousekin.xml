@@ -352,6 +352,14 @@
 				<price>Cheap</price>
 			</li>
 			
+			<!-- Turret ammunition (ballista) -->
+			
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Mousekin_Ammo_BallistaBolt</thingDef>
+				<countRange>200~300</countRange>
+				<price>Cheap</price>
+			</li>
+			
 			<!-- Mid-tier military apparel (knight helmet, armor, shields) -->
 			
 			<li Class="StockGenerator_MarketValue">
@@ -415,10 +423,31 @@
 			</li>
 			
 			<!-- Thunderpikes -->
+			
 			<li Class="StockGenerator_SingleDef">
 				<thingDef>Mousekin_MeleeWeapon_PikeThunder</thingDef>
 				<countRange>10~15</countRange>
 				<price>Expensive</price>
+			</li>
+			
+			<!-- Turret ammunition (swivel gun, cannon, Thunderthrower) -->
+			
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Mousekin_Ammo_Grapeshot</thingDef>
+				<countRange>300~500</countRange>
+				<price>Cheap</price>
+			</li>
+			
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Mousekin_Ammo_Cannonball</thingDef>
+				<countRange>200~300</countRange>
+				<price>Cheap</price>
+			</li>
+			
+			<li Class="StockGenerator_SingleDef">
+				<thingDef>Mousekin_Ammo_FirecrackerRocket</thingDef>
+				<countRange>200~300</countRange>
+				<price>Cheap</price>
 			</li>
 			
 			<!-- Mid-tier military apparel (knight helmet and armor, buying for material value only) -->
