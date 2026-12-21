@@ -1,4 +1,5 @@
-﻿using RimWorld;
+﻿using CommunityToolkit.HighPerformance;
+using RimWorld;
 using RimWorld.Planet;
 using System;
 using System.Collections.Generic;
@@ -380,18 +381,22 @@ namespace MousekinRace
                     List<Faction> enemiesOfAllegianceFaction = [.. Find.FactionManager.AllFactionsVisible.Where(f => allegianceFaction.def.GetModExtension<AlliableFactionExtension>().hostileToFactionTypes.Contains(f.def))];
                     if (enemiesOfAllegianceFaction.Count > 0)
                     {
-                        TaggedString enemyFactionsListString = TaggedString.Empty;
-                        foreach (Faction faction in enemiesOfAllegianceFaction)
-                        {
-                            // faction.Name.Colorize(faction.Color) ensures we get the original faction color
-                            // (and not the automatic allied/hostile green/red overrides)
-                            enemyFactionsListString += "- " + faction.Name.Colorize(faction.Color) + "\n";
-                        }
-                        TaggedString enemiesListText = "MousekinRace_AllegianceSys_ViewExtraInfoDialog_PartEnemyFactions".Translate(FactionNameWithDefiniteArticle(allegianceFaction.Name.Colorize(allegianceFaction.Color)), enemyFactionsListString).Trim();
+                        // Empty list of faction enemies, to ensure backwards compatibility for translation strings
+                        TaggedString enemiesListText = "MousekinRace_AllegianceSys_ViewExtraInfoDialog_PartEnemyFactions".Translate(FactionNameWithDefiniteArticle(allegianceFaction.Name.Colorize(allegianceFaction.Color)), String.Empty).Trim();
                         float textBlockHeight_FactionEnemies = Text.CalcHeight(enemiesListText, displayWidth);
-                        Rect rect_FactionEnemies = new(0, curY, displayWidth, textBlockHeight_FactionEnemies + 2 * padding);
+                        float hyperlinksBlockHeight_FactionEnemies = hyperlinkRowHeight * enemiesOfAllegianceFaction.Count;
+                        Rect rect_FactionEnemies = new(0, curY, displayWidth, textBlockHeight_FactionEnemies + hyperlinksBlockHeight_FactionEnemies + 2 * padding);
                         DrawBenefitCostInfoRow(rect_FactionEnemies, invertBackground);
                         Widgets.Label(new Rect(padding, curY + padding, displayWidth, textBlockHeight_FactionEnemies), enemiesListText);
+                        float curY_hyperlinksFactionEnemies = curY + padding + textBlockHeight_FactionEnemies;
+                        foreach (Faction faction in enemiesOfAllegianceFaction)
+                        {
+                            Dialog_InfoCard.Hyperlink hyperlink = new(faction);
+                            Rect itemHyperlinkRect = new(hyperlinkRowIndent, curY_hyperlinksFactionEnemies, displayWidth, hyperlinkRowHeight);
+                            Widgets.HyperlinkWithIcon(itemHyperlinkRect, hyperlink, color: faction.Color);
+                            TooltipHandler.TipRegion(itemHyperlinkRect, faction.def.Description);
+                            curY_hyperlinksFactionEnemies += hyperlinkRowHeight;
+                        }
                         curY += rect_FactionEnemies.height + padding;
                     }
                     // Royalty quests disabled
